@@ -120,13 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Custom Compound Assignment Operators in C# 14 / .NET 10](https://dev.to/maayurdahake/custom-compound-assignment-operators-in-c-14-net-10-55ap)
-- [A Laser SDK plugin for coding agents](https://dev.to/laserdatainc/a-laser-sdk-plugin-for-coding-agents-137h)
-- [Building Blue Ice, a local privacy gateway for AI coding agents. Seeking contributors for security reviews, integrations, testing, and documentation.
-
-https://github.com/EliisWilis/blue-ice-project](https://dev.to/pixel63737/building-blue-ice-a-local-privacy-gateway-for-ai-coding-agents-seeking-contributors-for-security-4i23)
-- [n8n Tutorial for Beginners: Build Your First Workflow in 6 Steps](https://dev.to/fun_fun_19313eced54af3c68/n8n-tutorial-for-beginners-build-your-first-workflow-in-6-steps-4p10)
-- [Spotter MCP: Spotter now runs inside your AI coding agent](https://dev.to/xlab_steampunk/spotter-mcp-spotter-now-runs-inside-your-ai-coding-agent-c7f)
+- [How Does a Neural Network Actually Learn?](https://dev.to/mili_hazra/how-does-a-neural-network-actually-learn-15jm)
+- [Slack Bolt without AWS Lambda: HTTP mode on a host that scales to zero, inside Slack&#39;s 3 seconds](https://dev.to/hpoyrazk/slack-bolt-without-aws-lambda-http-mode-on-a-host-that-scales-to-zero-inside-slacks-3-seconds-1ggb)
+- [Your Code Works on Your Laptop. It Fails on Your Customer&#39;s Phone.](https://dev.to/getdropflow/your-code-works-on-your-laptop-it-fails-on-your-customers-phone-1jef)
+- [x402 on npm, 4 weeks of real numbers: seller installs keep climbing, buyers wobble](https://dev.to/penny24x7/x402-on-npm-4-weeks-of-real-numbers-seller-installs-keep-climbing-buyers-wobble-1bb7)
+- [Running Only the Affected Playwright Tests on a Pull Request: 4 Bugs That Exited 0](https://dev.to/garyparker/running-only-the-affected-playwright-tests-on-a-pull-request-4-bugs-that-exited-0-4nbb)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
