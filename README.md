@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [How Does a Neural Network Actually Learn?](https://dev.to/mili_hazra/how-does-a-neural-network-actually-learn-15jm)
-- [Slack Bolt without AWS Lambda: HTTP mode on a host that scales to zero, inside Slack&#39;s 3 seconds](https://dev.to/hpoyrazk/slack-bolt-without-aws-lambda-http-mode-on-a-host-that-scales-to-zero-inside-slacks-3-seconds-1ggb)
-- [Your Code Works on Your Laptop. It Fails on Your Customer&#39;s Phone.](https://dev.to/getdropflow/your-code-works-on-your-laptop-it-fails-on-your-customers-phone-1jef)
-- [x402 on npm, 4 weeks of real numbers: seller installs keep climbing, buyers wobble](https://dev.to/penny24x7/x402-on-npm-4-weeks-of-real-numbers-seller-installs-keep-climbing-buyers-wobble-1bb7)
-- [Running Only the Affected Playwright Tests on a Pull Request: 4 Bugs That Exited 0](https://dev.to/garyparker/running-only-the-affected-playwright-tests-on-a-pull-request-4-bugs-that-exited-0-4nbb)
+- [把已有 WordPress 企业展示站迁到自己的云主机](https://dev.to/9904099/ba-yi-you-wordpress-qi-ye-zhan-shi-zhan-qian-dao-zi-ji-de-yun-zhu-ji-le9)
+- [Your last prompt tweak broke something. You just didn&#39;t find out until a user did.](https://dev.to/vikram1318/your-last-prompt-tweak-broke-something-you-just-didnt-find-out-until-a-user-did-4ji)
+- [Your page isn&#39;t indexed? Check three files before you touch the page](https://dev.to/lane_ilands/your-page-isnt-indexed-check-three-files-before-you-touch-the-page-1g78)
+- [How I Keep a Brand Character&#39;s Face and Wardrobe Locked Across a 10-Frame Lookbook](https://dev.to/kling4ai-production/how-i-keep-a-brand-characters-face-and-wardrobe-locked-across-a-10-frame-lookbook-392o)
+- [Get every open job from a company careers page as JSON &lpar;even when the page has no job markup&rpar;](https://dev.to/volkangunay/get-every-open-job-from-a-company-careers-page-as-json-even-when-the-page-has-no-job-markup-40m5)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
