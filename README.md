@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [把已有 WordPress 企业展示站迁到自己的云主机](https://dev.to/9904099/ba-yi-you-wordpress-qi-ye-zhan-shi-zhan-qian-dao-zi-ji-de-yun-zhu-ji-le9)
-- [Your last prompt tweak broke something. You just didn&#39;t find out until a user did.](https://dev.to/vikram1318/your-last-prompt-tweak-broke-something-you-just-didnt-find-out-until-a-user-did-4ji)
-- [Your page isn&#39;t indexed? Check three files before you touch the page](https://dev.to/lane_ilands/your-page-isnt-indexed-check-three-files-before-you-touch-the-page-1g78)
-- [How I Keep a Brand Character&#39;s Face and Wardrobe Locked Across a 10-Frame Lookbook](https://dev.to/kling4ai-production/how-i-keep-a-brand-characters-face-and-wardrobe-locked-across-a-10-frame-lookbook-392o)
-- [Get every open job from a company careers page as JSON &lpar;even when the page has no job markup&rpar;](https://dev.to/volkangunay/get-every-open-job-from-a-company-careers-page-as-json-even-when-the-page-has-no-job-markup-40m5)
+- [Shipping eleven AI apps at $0: the rules that made it possible](https://dev.to/rudraattripandey/shipping-eleven-ai-apps-at-0-the-rules-that-made-it-possible-5eaj)
+- [Free Microsoft Certification Exam Vouchers – Data Days: AI @ Work](https://dev.to/dayaleeswaran/free-microsoft-certification-exam-vouchers-data-days-ai-work-5fn9)
+- [Pohyb po čtyřicítce, když jste pořád na cestách: plán, který přežije nepravidelný týden](https://dev.to/jpuidev/pohyb-po-ctyricitce-kdyz-jste-porad-na-cestach-plan-ktery-prezije-nepravidelny-tyden-13gk)
+- [From prompt to live app: the pipeline behind eleven AI products](https://dev.to/rudraattripandey/from-prompt-to-live-app-the-pipeline-behind-eleven-ai-products-3bcn)
+- [The performance conversation you keep postponing, and how to start it](https://dev.to/sascha-ms/the-performance-conversation-you-keep-postponing-and-how-to-start-it-2ppj)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
