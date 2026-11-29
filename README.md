@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Shipping eleven AI apps at $0: the rules that made it possible](https://dev.to/rudraattripandey/shipping-eleven-ai-apps-at-0-the-rules-that-made-it-possible-5eaj)
-- [Free Microsoft Certification Exam Vouchers – Data Days: AI @ Work](https://dev.to/dayaleeswaran/free-microsoft-certification-exam-vouchers-data-days-ai-work-5fn9)
-- [Pohyb po čtyřicítce, když jste pořád na cestách: plán, který přežije nepravidelný týden](https://dev.to/jpuidev/pohyb-po-ctyricitce-kdyz-jste-porad-na-cestach-plan-ktery-prezije-nepravidelny-tyden-13gk)
-- [From prompt to live app: the pipeline behind eleven AI products](https://dev.to/rudraattripandey/from-prompt-to-live-app-the-pipeline-behind-eleven-ai-products-3bcn)
-- [The performance conversation you keep postponing, and how to start it](https://dev.to/sascha-ms/the-performance-conversation-you-keep-postponing-and-how-to-start-it-2ppj)
+- [Slugify Strings in JavaScript Without Breaking on Accents, Emoji, or Apostrophes](https://dev.to/snappy_tools/slugify-strings-in-javascript-without-breaking-on-accents-emoji-or-apostrophes-3np5)
+- [Hiring trends by stock ticker: daily job postings for NVDA, AMZN, WMT and 920 more US companies](https://dev.to/glitchbound/hiring-trends-by-stock-ticker-daily-job-postings-for-nvda-amzn-wmt-and-920-more-us-companies-3kgn)
+- [A harmless refactor changed a total from 33.75 to 33.80. Here&#39;s how I catch that in SQL Server](https://dev.to/jheyson_jhr/a-harmless-refactor-changed-a-total-from-3375-to-3380-heres-how-i-catch-that-in-sql-server-32bp)
+- [Before you upgrade: what a declaration-layer card can and cannot tell you](https://dev.to/jjjjjjjjnnjnn/before-you-upgrade-what-a-declaration-layer-card-can-and-cannot-tell-you-1a54)
+- [Does a note in the prompt change how Claude Code works? I reran a small version of the study](https://dev.to/ahmad_dogar_7d098f5e48f72/does-a-note-in-the-prompt-change-how-claude-code-works-i-reran-a-small-version-of-the-study-3ikp)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
