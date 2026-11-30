@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Why AI subscriptions get restricted &lpar;a payment-risk explanation&rpar;](https://dev.to/riskprepnotes/why-ai-subscriptions-get-restricted-a-payment-risk-explanation-2d0j)
-- [Use a running balance to find the line where numbers drift](https://dev.to/thienkrik/use-a-running-balance-to-find-the-line-where-numbers-drift-20j5)
-- [Putting the judge model in shadow mode: free tier only, never blocking](https://dev.to/ai_measured/putting-the-judge-model-in-shadow-mode-free-tier-only-never-blocking-207c)
-- [Identifying Cloud Drive Sync Folders and Applying Differentiated Control Policies on Endpoints](https://dev.to/nsecsoft-filelink/identifying-cloud-drive-sync-folders-and-applying-differentiated-control-policies-on-endpoints-5db5)
-- [ufw says the port is closed. Docker says otherwise: why published container ports skip your firewall, and 4 ways to fix it](https://dev.to/moonjikwang/ufw-says-the-port-is-closed-docker-says-otherwise-why-published-container-ports-skip-your-10bi)
+- [Skild AI S1 Turns a Robot Demonstration Into a New Task](https://dev.to/neticslabs/skild-ai-s1-turns-a-robot-demonstration-into-a-new-task-5cep)
+- [Is Claude Sabotaging ML Research? Claims Checked](https://dev.to/mihai_leanzero/is-claude-sabotaging-ml-research-claims-checked-oij)
+- [AI 챗봇 비교: ChatGPT, Claude, Gemini, 당신에게 맞는 선택은?](https://dev.to/briefold/ai-caesbos-bigyo-chatgpt-claude-gemini-dangsinege-majneun-seontaegeun-1d6b)
+- [Core Web Vitals on Framer: How to Hit 90+ in 2026](https://dev.to/pavlozhydkykh/core-web-vitals-on-framer-how-to-hit-90-in-2026-1b91)
+- [لماذا يكلّف متابع سناب شات أكثر بعشر مرات من متابع إنستغرام؟ قراءة في مؤشر أسعار لوحات SMM](https://dev.to/azorkai/lmdh-yklwf-mtb-snb-sht-kthr-bshr-mrt-mn-mtb-nstgrm-qr-fy-mwshr-sr-lwht-smm-4mjc)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
