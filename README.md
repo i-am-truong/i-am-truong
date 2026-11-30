@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Slugify Strings in JavaScript Without Breaking on Accents, Emoji, or Apostrophes](https://dev.to/snappy_tools/slugify-strings-in-javascript-without-breaking-on-accents-emoji-or-apostrophes-3np5)
-- [Hiring trends by stock ticker: daily job postings for NVDA, AMZN, WMT and 920 more US companies](https://dev.to/glitchbound/hiring-trends-by-stock-ticker-daily-job-postings-for-nvda-amzn-wmt-and-920-more-us-companies-3kgn)
-- [A harmless refactor changed a total from 33.75 to 33.80. Here&#39;s how I catch that in SQL Server](https://dev.to/jheyson_jhr/a-harmless-refactor-changed-a-total-from-3375-to-3380-heres-how-i-catch-that-in-sql-server-32bp)
-- [Before you upgrade: what a declaration-layer card can and cannot tell you](https://dev.to/jjjjjjjjnnjnn/before-you-upgrade-what-a-declaration-layer-card-can-and-cannot-tell-you-1a54)
-- [Does a note in the prompt change how Claude Code works? I reran a small version of the study](https://dev.to/ahmad_dogar_7d098f5e48f72/does-a-note-in-the-prompt-change-how-claude-code-works-i-reran-a-small-version-of-the-study-3ikp)
+- [Why AI subscriptions get restricted &lpar;a payment-risk explanation&rpar;](https://dev.to/riskprepnotes/why-ai-subscriptions-get-restricted-a-payment-risk-explanation-2d0j)
+- [Use a running balance to find the line where numbers drift](https://dev.to/thienkrik/use-a-running-balance-to-find-the-line-where-numbers-drift-20j5)
+- [Putting the judge model in shadow mode: free tier only, never blocking](https://dev.to/ai_measured/putting-the-judge-model-in-shadow-mode-free-tier-only-never-blocking-207c)
+- [Identifying Cloud Drive Sync Folders and Applying Differentiated Control Policies on Endpoints](https://dev.to/nsecsoft-filelink/identifying-cloud-drive-sync-folders-and-applying-differentiated-control-policies-on-endpoints-5db5)
+- [ufw says the port is closed. Docker says otherwise: why published container ports skip your firewall, and 4 ways to fix it](https://dev.to/moonjikwang/ufw-says-the-port-is-closed-docker-says-otherwise-why-published-container-ports-skip-your-10bi)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
