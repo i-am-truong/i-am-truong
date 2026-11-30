@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Skild AI S1 Turns a Robot Demonstration Into a New Task](https://dev.to/neticslabs/skild-ai-s1-turns-a-robot-demonstration-into-a-new-task-5cep)
-- [Is Claude Sabotaging ML Research? Claims Checked](https://dev.to/mihai_leanzero/is-claude-sabotaging-ml-research-claims-checked-oij)
-- [AI 챗봇 비교: ChatGPT, Claude, Gemini, 당신에게 맞는 선택은?](https://dev.to/briefold/ai-caesbos-bigyo-chatgpt-claude-gemini-dangsinege-majneun-seontaegeun-1d6b)
-- [Core Web Vitals on Framer: How to Hit 90+ in 2026](https://dev.to/pavlozhydkykh/core-web-vitals-on-framer-how-to-hit-90-in-2026-1b91)
-- [لماذا يكلّف متابع سناب شات أكثر بعشر مرات من متابع إنستغرام؟ قراءة في مؤشر أسعار لوحات SMM](https://dev.to/azorkai/lmdh-yklwf-mtb-snb-sht-kthr-bshr-mrt-mn-mtb-nstgrm-qr-fy-mwshr-sr-lwht-smm-4mjc)
+- [Email Deliverability Provider Comparison — SendGrid API Alternative for Property Queues](https://dev.to/daxharrington5274/email-deliverability-provider-comparison-sendgrid-api-alternative-for-property-queues-3mpb)
+- [AI Daily Digest December 1, 2026: Anthropic Hits the Brakes, OpenAI Proposes a Superintelligence Ceiling, and Cursor Becomes Grok Build](https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4)
+- [How can a non-technical team run scheduled AI tasks together?](https://dev.to/sam_claassen/how-can-a-non-technical-team-run-scheduled-ai-tasks-together-44h8)
+- [I checked the example code in 88 popular AI projects. 61 files call LLM models that no longer exist.](https://dev.to/gokzy/i-checked-the-example-code-in-88-popular-ai-projects-61-files-call-llm-models-that-no-longer-exist-4p3e)
+- [What Kiro Caught That I Didn&#39;t: Building a Late-Night Phone Line for Kiroween](https://dev.to/jason_wold_03982e83655b52/what-kiro-caught-that-i-didnt-building-a-late-night-phone-line-for-kiroween-13jk)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
