@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Email Deliverability Provider Comparison — SendGrid API Alternative for Property Queues](https://dev.to/daxharrington5274/email-deliverability-provider-comparison-sendgrid-api-alternative-for-property-queues-3mpb)
-- [AI Daily Digest December 1, 2026: Anthropic Hits the Brakes, OpenAI Proposes a Superintelligence Ceiling, and Cursor Becomes Grok Build](https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4)
-- [How can a non-technical team run scheduled AI tasks together?](https://dev.to/sam_claassen/how-can-a-non-technical-team-run-scheduled-ai-tasks-together-44h8)
-- [I checked the example code in 88 popular AI projects. 61 files call LLM models that no longer exist.](https://dev.to/gokzy/i-checked-the-example-code-in-88-popular-ai-projects-61-files-call-llm-models-that-no-longer-exist-4p3e)
-- [What Kiro Caught That I Didn&#39;t: Building a Late-Night Phone Line for Kiroween](https://dev.to/jason_wold_03982e83655b52/what-kiro-caught-that-i-didnt-building-a-late-night-phone-line-for-kiroween-13jk)
+- [What Is Binary Coded Decimal &lpar;BCD&rpar; and Why Do Hardware Systems Still Use It?](https://dev.to/farhan_adil1/what-is-binary-coded-decimal-bcd-and-why-do-hardware-systems-still-use-it-49if)
+- [Site Context Pipelines: Halfmaps, TopoExport, GenAnywhere, Archshaper and CityEngine](https://dev.to/aimodelingdaily/site-context-pipelines-halfmaps-topoexport-genanywhere-archshaper-and-cityengine-19d)
+- [Dev News Digest: 1 Dec 2026, 12:00](https://dev.to/magnus_ferm/dev-news-digest-1-dec-2026-1200-3ldb)
+- [Finding your first customers: turn growth channels into small, useful experiments](https://dev.to/cerohq/finding-your-first-customers-turn-growth-channels-into-small-useful-experiments-22a)
+- [Track 39 body points in a React Native app with PoseTrackerNet](https://dev.to/posetracker/track-39-body-points-in-a-react-native-app-with-posetrackernet-4o5g)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
