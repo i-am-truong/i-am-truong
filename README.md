@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [What Is Binary Coded Decimal &lpar;BCD&rpar; and Why Do Hardware Systems Still Use It?](https://dev.to/farhan_adil1/what-is-binary-coded-decimal-bcd-and-why-do-hardware-systems-still-use-it-49if)
-- [Site Context Pipelines: Halfmaps, TopoExport, GenAnywhere, Archshaper and CityEngine](https://dev.to/aimodelingdaily/site-context-pipelines-halfmaps-topoexport-genanywhere-archshaper-and-cityengine-19d)
-- [Dev News Digest: 1 Dec 2026, 12:00](https://dev.to/magnus_ferm/dev-news-digest-1-dec-2026-1200-3ldb)
-- [Finding your first customers: turn growth channels into small, useful experiments](https://dev.to/cerohq/finding-your-first-customers-turn-growth-channels-into-small-useful-experiments-22a)
-- [Track 39 body points in a React Native app with PoseTrackerNet](https://dev.to/posetracker/track-39-body-points-in-a-react-native-app-with-posetrackernet-4o5g)
+- [From Kubernetes to OpenJDK: Investigating a timing issue on Windows](https://dev.to/flrnd/from-kubernetes-to-openjdk-investigating-a-timing-issue-on-windows-1b4p)
+- [GitLab&#39;s 28% night: the ARR curve jumped, the P&amp;L didn&#39;t](https://dev.to/dicaria_data/gitlabs-28-night-the-arr-curve-jumped-the-pl-didnt-88p)
+- [ClamAV&#39;s phishing URL parser can overrun a stack buffer](https://dev.to/jeffreyciend/clamavs-phishing-url-parser-can-overrun-a-stack-buffer-2e61)
+- [Windows REN Command: Rename Files and Change Extensions From CMD](https://dev.to/arnostorg/windows-ren-command-rename-files-and-change-extensions-from-cmd-1588)
+- [AI Warehouse Slotting &amp; Dynamic Pick Path Travel Reduction](https://dev.to/veduis/ai-warehouse-slotting-dynamic-pick-path-travel-reduction-3ke0)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
