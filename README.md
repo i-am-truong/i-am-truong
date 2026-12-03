@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [From Kubernetes to OpenJDK: Investigating a timing issue on Windows](https://dev.to/flrnd/from-kubernetes-to-openjdk-investigating-a-timing-issue-on-windows-1b4p)
-- [GitLab&#39;s 28% night: the ARR curve jumped, the P&amp;L didn&#39;t](https://dev.to/dicaria_data/gitlabs-28-night-the-arr-curve-jumped-the-pl-didnt-88p)
-- [ClamAV&#39;s phishing URL parser can overrun a stack buffer](https://dev.to/jeffreyciend/clamavs-phishing-url-parser-can-overrun-a-stack-buffer-2e61)
-- [Windows REN Command: Rename Files and Change Extensions From CMD](https://dev.to/arnostorg/windows-ren-command-rename-files-and-change-extensions-from-cmd-1588)
-- [AI Warehouse Slotting &amp; Dynamic Pick Path Travel Reduction](https://dev.to/veduis/ai-warehouse-slotting-dynamic-pick-path-travel-reduction-3ke0)
+- [AI/TLDR अब हिंदी में उपलब्ध है](https://dev.to/alexmorgan_finwriter/aitldr-ab-hindii-men-uplbdh-hai-3pon)
+- [How I built background jobs for my desktop AI companion: 32 at once, 64 KB of output, and the beginning you can never read back](https://dev.to/krish_verma_77e28d3fd63ca/how-i-built-background-jobs-for-my-desktop-ai-companion-32-at-once-64-kb-of-output-and-the-207k)
+- [Preventing Cross-Account Cache Leaks and Hardening TTL Parsing in JavaScript &lpar;With Vitest&rpar;](https://dev.to/rishi919/preventing-cross-account-cache-leaks-and-hardening-ttl-parsing-in-javascript-with-vitest-bbm)
+- [Flutter or React Native for an internal business app: how to choose](https://dev.to/ankur_kumar_75b0be936c97c/flutter-or-react-native-for-an-internal-business-app-how-to-choose-pjm)
+- [Anyone can be a founder by Sunday night.](https://dev.to/startupcafe/anyone-can-be-a-founder-by-sunday-night-35m4)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
