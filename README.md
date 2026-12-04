@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [AI/TLDR अब हिंदी में उपलब्ध है](https://dev.to/alexmorgan_finwriter/aitldr-ab-hindii-men-uplbdh-hai-3pon)
-- [How I built background jobs for my desktop AI companion: 32 at once, 64 KB of output, and the beginning you can never read back](https://dev.to/krish_verma_77e28d3fd63ca/how-i-built-background-jobs-for-my-desktop-ai-companion-32-at-once-64-kb-of-output-and-the-207k)
-- [Preventing Cross-Account Cache Leaks and Hardening TTL Parsing in JavaScript &lpar;With Vitest&rpar;](https://dev.to/rishi919/preventing-cross-account-cache-leaks-and-hardening-ttl-parsing-in-javascript-with-vitest-bbm)
-- [Flutter or React Native for an internal business app: how to choose](https://dev.to/ankur_kumar_75b0be936c97c/flutter-or-react-native-for-an-internal-business-app-how-to-choose-pjm)
-- [Anyone can be a founder by Sunday night.](https://dev.to/startupcafe/anyone-can-be-a-founder-by-sunday-night-35m4)
+- [15 Git Commands I Wish Every Developer Knew Before Their First Job 🚀](https://dev.to/yash_sonawane25/15-git-commands-i-wish-every-developer-knew-before-their-first-job-2gaf)
+- [Why Stripe webhook signature verification fails &lpar;and how to find which input is wrong&rpar;](https://dev.to/shubbu03/why-stripe-webhook-signature-verification-fails-and-how-to-find-which-input-is-wrong-1dag)
+- [Modern Customer Discovery Approaches for SaaS Builders: Turning Customer Insights into Better Products](https://dev.to/tanisha_mittal_2504/modern-customer-discovery-approaches-for-saas-builders-turning-customer-insights-into-better-5fa0)
+- [Your About page should be a scene, not a resume](https://dev.to/fablevane/your-about-page-should-be-a-scene-not-a-resume-1eaj)
+- [Best Bench Power Supply for Electronics Lab Testing: What &quot;Best&quot; Actually Means on a Real Bench](https://dev.to/vincent_lai_c63859fb85f57/best-bench-power-supply-for-electronics-lab-testing-what-best-actually-means-on-a-real-bench-1e7d)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
