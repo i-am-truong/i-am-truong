@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [15 Git Commands I Wish Every Developer Knew Before Their First Job 🚀](https://dev.to/yash_sonawane25/15-git-commands-i-wish-every-developer-knew-before-their-first-job-2gaf)
-- [Why Stripe webhook signature verification fails &lpar;and how to find which input is wrong&rpar;](https://dev.to/shubbu03/why-stripe-webhook-signature-verification-fails-and-how-to-find-which-input-is-wrong-1dag)
-- [Modern Customer Discovery Approaches for SaaS Builders: Turning Customer Insights into Better Products](https://dev.to/tanisha_mittal_2504/modern-customer-discovery-approaches-for-saas-builders-turning-customer-insights-into-better-5fa0)
-- [Your About page should be a scene, not a resume](https://dev.to/fablevane/your-about-page-should-be-a-scene-not-a-resume-1eaj)
-- [Best Bench Power Supply for Electronics Lab Testing: What &quot;Best&quot; Actually Means on a Real Bench](https://dev.to/vincent_lai_c63859fb85f57/best-bench-power-supply-for-electronics-lab-testing-what-best-actually-means-on-a-real-bench-1e7d)
+- [PanePilot: a native Rust window manager for macOS with on-device AI](https://dev.to/stevenmathew/panepilot-a-native-rust-window-manager-for-macos-with-on-device-ai-4end)
+- [Aurora PostgreSQL Limitless Database: Sharding Without Building Your Own Sharding Layer](https://dev.to/arvind_toorpu/aurora-postgresql-limitless-database-sharding-without-building-your-own-sharding-layer-p0j)
+- [Make your docs readable by AI agents: five checks with tests](https://dev.to/tej_pandya_a973bc2256ba93/make-your-docs-readable-by-ai-agents-five-checks-with-tests-581p)
+- [What I learned building a Windows viewer for Tapo cameras &lpar;Electron + go2rtc&rpar;](https://dev.to/data755/what-i-learned-building-a-windows-viewer-for-tapo-cameras-electron-go2rtc-2jom)
+- [Sinking funds are cron jobs: a budget system for developers who hate budgeting](https://dev.to/debtfreetoolkit/sinking-funds-are-cron-jobs-a-budget-system-for-developers-who-hate-budgeting-kb4)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
