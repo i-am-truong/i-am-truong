@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [The State of Voice AI in 2026: Trends and Predictions](https://dev.to/voice_developer/the-state-of-voice-ai-in-2026-trends-and-predictions-2pca)
-- [Webhooks Tutorial: Receive and Verify Them in Python](https://dev.to/practicaldevblog/webhooks-tutorial-receive-and-verify-them-in-python-2e02)
-- [Avoiding Wall-Clock Jitter in Android Reaction Games: Monotonic Timing &amp; 4x4 Chimp Spatial Memory in Pure Java](https://dev.to/bn_gun_cb9b3ad0c9e7312ec/avoiding-wall-clock-jitter-in-android-reaction-games-monotonic-timing-4x4-chimp-spatial-memory-4hn7)
-- [Spam-free forms for NGO websites, no CAPTCHA, no trackers: a free WordPress plugin &lpar;open source&rpar;](https://dev.to/silasantosh/spam-free-forms-for-ngo-websites-no-captcha-no-trackers-a-free-wordpress-plugin-open-source-108a)
-- [Shopify Hide Shipping Method with a Delivery Customization Function &lpar;2027&rpar;](https://dev.to/fayyaz_ahmed_59771a838089/shopify-hide-shipping-method-with-a-delivery-customization-function-2027-3bd3)
+- [OBS Recording Settings That Actually Fix Blurry Footage](https://dev.to/9romit/obs-recording-settings-that-actually-fix-blurry-footage-76m)
+- [Atlas: an open-source architecture editor that checks your diagrams against the firewall &lpar;with an MCP server for your agent&rpar;](https://dev.to/hi3ris/atlas-an-open-source-architecture-editor-that-checks-your-diagrams-against-the-firewall-with-an-3g1p)
+- [The EU Now Wants a 24-Hour Warning: CRA Vulnerability Reporting for Anyone Selling Software Into Europe](https://dev.to/arknetdigital/the-eu-now-wants-a-24-hour-warning-cra-vulnerability-reporting-for-anyone-selling-software-into-2ebk)
+- [Chrome P-256 Certificate Distrust: How to Check Your Chain &lpar;Google&#39;s Fails Too&rpar;](https://dev.to/alanwest/chrome-p-256-certificate-distrust-how-to-check-your-chain-googles-fails-too-160g)
+- [Undo `sed -i` Edits from AI Agents + 3 Hook Pitfalls Building SafeLatch](https://dev.to/joejibewater/undo-sed-i-edits-from-ai-agents-3-hook-pitfalls-building-safelatch-cai)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
