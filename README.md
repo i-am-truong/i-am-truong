@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [OBS Recording Settings That Actually Fix Blurry Footage](https://dev.to/9romit/obs-recording-settings-that-actually-fix-blurry-footage-76m)
-- [Atlas: an open-source architecture editor that checks your diagrams against the firewall &lpar;with an MCP server for your agent&rpar;](https://dev.to/hi3ris/atlas-an-open-source-architecture-editor-that-checks-your-diagrams-against-the-firewall-with-an-3g1p)
-- [The EU Now Wants a 24-Hour Warning: CRA Vulnerability Reporting for Anyone Selling Software Into Europe](https://dev.to/arknetdigital/the-eu-now-wants-a-24-hour-warning-cra-vulnerability-reporting-for-anyone-selling-software-into-2ebk)
-- [Chrome P-256 Certificate Distrust: How to Check Your Chain &lpar;Google&#39;s Fails Too&rpar;](https://dev.to/alanwest/chrome-p-256-certificate-distrust-how-to-check-your-chain-googles-fails-too-160g)
-- [Undo `sed -i` Edits from AI Agents + 3 Hook Pitfalls Building SafeLatch](https://dev.to/joejibewater/undo-sed-i-edits-from-ai-agents-3-hook-pitfalls-building-safelatch-cai)
+- [Tempo 1.6.0: Sample-Accurate Audio Engine, Rhythm Pattern Editor, Accents &amp; Swing](https://dev.to/tobagin/tempo-160-sample-accurate-audio-engine-rhythm-pattern-editor-accents-swing-4d3k)
+- [Consensus without centralization: voting patterns actually work for agent fleets — Byzantine fault-tolerant consensus mechanisms adapted.](https://dev.to/alex_aslam/consensus-without-centralization-voting-patterns-actually-work-for-agent-fleets-byzantine-ga9)
+- [DoorDash cut LLM search costs 98% by moving search out of the model](https://dev.to/mrsaynothing/doordash-cut-llm-search-costs-98-by-moving-search-out-of-the-model-5hmb)
+- [Building OpsDesk: one platform to replace WhatsApp and spreadsheets for service businesses](https://dev.to/bazibaziaghan/building-opsdesk-one-platform-to-replace-whatsapp-and-spreadsheets-for-service-businesses-2ena)
+- [AI Can Build Your Website, But Can You Trust the Code?](https://dev.to/ayanexia-connect/ai-can-build-your-website-but-can-you-trust-the-code-2mkc)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
