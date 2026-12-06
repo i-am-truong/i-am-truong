@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Hiding control flow inside exception filters](https://dev.to/zero_heartbeat_06a3625d7a/hiding-control-flow-inside-exception-filters-2baj)
-- [How I keep LLMs from taking my app down in production](https://dev.to/vinicius_werneck/how-i-keep-llms-from-taking-my-app-down-in-production-233g)
-- [What an in-app VPN can show during a streaming support call](https://dev.to/ottsolutions/what-an-in-app-vpn-can-show-during-a-streaming-support-call-fa5)
-- [Teach the Ledger Part 3: Trust Lines, Reserves, and a Bahasa Indonesia Recap](https://dev.to/boss_asdav1_cd4b3e02b0276/teach-the-ledger-part-3-trust-lines-reserves-and-a-bahasa-indonesia-recap-17p9)
-- [SaaS: prueba emails sin perder señales de producto](https://dev.to/hannahdev56/saas-prueba-emails-sin-perder-senales-de-producto-5011)
+- [Aware, naive and the repeated hour: time zones in Python, read from the docs](https://dev.to/mosalah_iot/aware-naive-and-the-repeated-hour-time-zones-in-python-read-from-the-docs-10p9)
+- [This is a fantastic open-source project! I love that you’ve included nine different styles for every icon, which makes maintaining visual consistency so much easier. Providing an MCP server for coding](https://dev.to/localrankify/this-is-a-fantastic-open-source-project-i-love-that-youve-included-nine-different-styles-for-2e1h)
+- [Position sizing for F&amp;O lots is a floor&lpar;&rpar; problem: the arithmetic behind a small calculator](https://dev.to/jsoneditorfree/position-sizing-for-fo-lots-is-a-floor-problem-the-arithmetic-behind-a-small-calculator-50bi)
+- [Welcome Back, Not Catch Up: How to Plan a Return from Parental Leave](https://dev.to/sascha-ms/welcome-back-not-catch-up-how-to-plan-a-return-from-parental-leave-phb)
+- [Under $200 a month, the typical app has 2 paying subscribers. At $1,000, it has about 100.](https://dev.to/panchei/under-200-a-month-the-typical-app-has-2-paying-subscribers-at-1000-it-has-about-100-330n)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
