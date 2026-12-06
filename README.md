@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Aware, naive and the repeated hour: time zones in Python, read from the docs](https://dev.to/mosalah_iot/aware-naive-and-the-repeated-hour-time-zones-in-python-read-from-the-docs-10p9)
-- [This is a fantastic open-source project! I love that you’ve included nine different styles for every icon, which makes maintaining visual consistency so much easier. Providing an MCP server for coding](https://dev.to/localrankify/this-is-a-fantastic-open-source-project-i-love-that-youve-included-nine-different-styles-for-2e1h)
-- [Position sizing for F&amp;O lots is a floor&lpar;&rpar; problem: the arithmetic behind a small calculator](https://dev.to/jsoneditorfree/position-sizing-for-fo-lots-is-a-floor-problem-the-arithmetic-behind-a-small-calculator-50bi)
-- [Welcome Back, Not Catch Up: How to Plan a Return from Parental Leave](https://dev.to/sascha-ms/welcome-back-not-catch-up-how-to-plan-a-return-from-parental-leave-phb)
-- [Under $200 a month, the typical app has 2 paying subscribers. At $1,000, it has about 100.](https://dev.to/panchei/under-200-a-month-the-typical-app-has-2-paying-subscribers-at-1000-it-has-about-100-330n)
+- [Automating Multi-Site Webflow SEO &amp; AEO Audits &lpar;llms.txt, Bulk CMS Sync &amp; MCP Server&rpar; Without a Bridge App](https://dev.to/andrii_kholomieiev_508ed9/automating-multi-site-webflow-seo-aeo-audits-llmstxt-bulk-cms-sync-mcp-server-without-a-ikk)
+- [Preparing video for multimodal LLMs with one API call](https://dev.to/sawfish_labs_c87e64999cf5/preparing-video-for-multimodal-llms-with-one-api-call-2n7b)
+- [Sync Remotion scenes to the words of a voiceover](https://dev.to/keyframes/sync-remotion-scenes-to-the-words-of-a-voiceover-1hci)
+- [Your .env.example is a password everyone already knows](https://dev.to/salnor/your-envexample-is-a-password-everyone-already-knows-50b4)
+- [The bytes the driver threw away](https://dev.to/aft3r_d0t/the-bytes-the-driver-threw-away-3i1o)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
