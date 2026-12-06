@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Tempo 1.6.0: Sample-Accurate Audio Engine, Rhythm Pattern Editor, Accents &amp; Swing](https://dev.to/tobagin/tempo-160-sample-accurate-audio-engine-rhythm-pattern-editor-accents-swing-4d3k)
-- [Consensus without centralization: voting patterns actually work for agent fleets — Byzantine fault-tolerant consensus mechanisms adapted.](https://dev.to/alex_aslam/consensus-without-centralization-voting-patterns-actually-work-for-agent-fleets-byzantine-ga9)
-- [DoorDash cut LLM search costs 98% by moving search out of the model](https://dev.to/mrsaynothing/doordash-cut-llm-search-costs-98-by-moving-search-out-of-the-model-5hmb)
-- [Building OpsDesk: one platform to replace WhatsApp and spreadsheets for service businesses](https://dev.to/bazibaziaghan/building-opsdesk-one-platform-to-replace-whatsapp-and-spreadsheets-for-service-businesses-2ena)
-- [AI Can Build Your Website, But Can You Trust the Code?](https://dev.to/ayanexia-connect/ai-can-build-your-website-but-can-you-trust-the-code-2mkc)
+- [Hiding control flow inside exception filters](https://dev.to/zero_heartbeat_06a3625d7a/hiding-control-flow-inside-exception-filters-2baj)
+- [How I keep LLMs from taking my app down in production](https://dev.to/vinicius_werneck/how-i-keep-llms-from-taking-my-app-down-in-production-233g)
+- [What an in-app VPN can show during a streaming support call](https://dev.to/ottsolutions/what-an-in-app-vpn-can-show-during-a-streaming-support-call-fa5)
+- [Teach the Ledger Part 3: Trust Lines, Reserves, and a Bahasa Indonesia Recap](https://dev.to/boss_asdav1_cd4b3e02b0276/teach-the-ledger-part-3-trust-lines-reserves-and-a-bahasa-indonesia-recap-17p9)
+- [SaaS: prueba emails sin perder señales de producto](https://dev.to/hannahdev56/saas-prueba-emails-sin-perder-senales-de-producto-5011)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
