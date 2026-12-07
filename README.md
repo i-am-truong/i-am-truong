@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Automating Multi-Site Webflow SEO &amp; AEO Audits &lpar;llms.txt, Bulk CMS Sync &amp; MCP Server&rpar; Without a Bridge App](https://dev.to/andrii_kholomieiev_508ed9/automating-multi-site-webflow-seo-aeo-audits-llmstxt-bulk-cms-sync-mcp-server-without-a-ikk)
-- [Preparing video for multimodal LLMs with one API call](https://dev.to/sawfish_labs_c87e64999cf5/preparing-video-for-multimodal-llms-with-one-api-call-2n7b)
-- [Sync Remotion scenes to the words of a voiceover](https://dev.to/keyframes/sync-remotion-scenes-to-the-words-of-a-voiceover-1hci)
-- [Your .env.example is a password everyone already knows](https://dev.to/salnor/your-envexample-is-a-password-everyone-already-knows-50b4)
-- [The bytes the driver threw away](https://dev.to/aft3r_d0t/the-bytes-the-driver-threw-away-3i1o)
+- [Check Android 16 KB ELF Page-Size Alignment Directly in Your Browser &lpar;Drag-and-Drop .aab / .so, Zero Upload&rpar;](https://dev.to/3_ryn_f2925c0b9204201cea2/check-android-16-kb-elf-page-size-alignment-directly-in-your-browser-drag-and-drop-aab-so-3h58)
+- [More Security Rules Are Not Automatically Better: Reflecting on Policy Bloat](https://dev.to/nsecsoft-filelink/more-security-rules-are-not-automatically-better-reflecting-on-policy-bloat-3p86)
+- [How to check SEC filings for a list of companies at once](https://dev.to/kinako_muse/how-to-check-sec-filings-for-a-list-of-companies-at-once-dmh)
+- [How We Hash-Chain Cloud Compliance Evidence for Offline Assessor Verification](https://dev.to/leonardesere/how-we-hash-chain-cloud-compliance-evidence-for-offline-assessor-verification-1d93)
+- [Verify AI Coding Agents&#39; Work: Headron v3.65.0, Provenance Receipts, and Gates That Cannot Be Skipped](https://dev.to/headronlayer/verify-ai-coding-agents-work-headron-v3650-provenance-receipts-and-gates-that-cannot-be-5f4e)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
