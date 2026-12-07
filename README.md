@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Building a Precision Brew Calculator: Slider State, Presets, and Float Rounding That Doesn&#39;t Lie](https://dev.to/kandz/building-a-precision-brew-calculator-slider-state-presets-and-float-rounding-that-doesnt-lie-3bla)
-- [Split the Fee Before You Start: Deposits, Milestones, and a Smaller Worst Case](https://dev.to/devjin/split-the-fee-before-you-start-deposits-milestones-and-a-smaller-worst-case-428j)
-- [Fine-Tuning vs RAG: A Decision Guide from a Project That Used Both](https://dev.to/malavnaik_0381711024683d4/fine-tuning-vs-rag-a-decision-guide-from-a-project-that-used-both-3pnh)
-- [How I Built a Zero-Backend 7-Language Bingo Card Generator &lpar;and 5 Edge Cases That Bit Me&rpar;](https://dev.to/kevin_7caaf66e77e93c4c3d9/how-i-built-a-zero-backend-7-language-bingo-card-generator-and-5-edge-cases-that-bit-me-36dh)
-- [FastAPI Runs json.loads Before Pydantic. Your Decimal Price Was Already a float](https://dev.to/gabrielanhaia/fastapi-runs-jsonloads-before-pydantic-your-decimal-price-was-already-a-float-46ko)
+- [Oracle 19c CPU at 94% After Nightly Stats? A 4-Step Read-Only Triage Checklist &lpar;Before Touching CURSOR_SHARING&rpar;](https://dev.to/masterdatatraining/oracle-19c-cpu-at-94-after-nightly-stats-a-4-step-read-only-triage-checklist-before-touching-26ek)
+- [Splits and bonus shares quietly break price history for the Casablanca Stock Exchange.](https://dev.to/adam_elfaqir_da9c8c379d9c/splits-and-bonus-shares-quietly-break-price-history-for-the-casablanca-stock-exchange-c5m)
+- [FastAPI Checkout: How to Choose Searchable Error Tracking API Events](https://dev.to/holdenfox8476/fastapi-checkout-how-to-choose-searchable-error-tracking-api-events-2gem)
+- [I Turned On My Firewall and It Turned Me Off](https://dev.to/digiapex_83e73b1ca343c8ff/i-turned-on-my-firewall-and-it-turned-me-off-39nl)
+- [Your LLC Filing Might Be Publishing Your Apartment Number to Google](https://dev.to/fankare/your-llc-filing-might-be-publishing-your-apartment-number-to-google-22i9)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
