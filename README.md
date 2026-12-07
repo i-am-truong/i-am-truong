@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Check Android 16 KB ELF Page-Size Alignment Directly in Your Browser &lpar;Drag-and-Drop .aab / .so, Zero Upload&rpar;](https://dev.to/3_ryn_f2925c0b9204201cea2/check-android-16-kb-elf-page-size-alignment-directly-in-your-browser-drag-and-drop-aab-so-3h58)
-- [More Security Rules Are Not Automatically Better: Reflecting on Policy Bloat](https://dev.to/nsecsoft-filelink/more-security-rules-are-not-automatically-better-reflecting-on-policy-bloat-3p86)
-- [How to check SEC filings for a list of companies at once](https://dev.to/kinako_muse/how-to-check-sec-filings-for-a-list-of-companies-at-once-dmh)
-- [How We Hash-Chain Cloud Compliance Evidence for Offline Assessor Verification](https://dev.to/leonardesere/how-we-hash-chain-cloud-compliance-evidence-for-offline-assessor-verification-1d93)
-- [Verify AI Coding Agents&#39; Work: Headron v3.65.0, Provenance Receipts, and Gates That Cannot Be Skipped](https://dev.to/headronlayer/verify-ai-coding-agents-work-headron-v3650-provenance-receipts-and-gates-that-cannot-be-5f4e)
+- [Building a Precision Brew Calculator: Slider State, Presets, and Float Rounding That Doesn&#39;t Lie](https://dev.to/kandz/building-a-precision-brew-calculator-slider-state-presets-and-float-rounding-that-doesnt-lie-3bla)
+- [Split the Fee Before You Start: Deposits, Milestones, and a Smaller Worst Case](https://dev.to/devjin/split-the-fee-before-you-start-deposits-milestones-and-a-smaller-worst-case-428j)
+- [Fine-Tuning vs RAG: A Decision Guide from a Project That Used Both](https://dev.to/malavnaik_0381711024683d4/fine-tuning-vs-rag-a-decision-guide-from-a-project-that-used-both-3pnh)
+- [How I Built a Zero-Backend 7-Language Bingo Card Generator &lpar;and 5 Edge Cases That Bit Me&rpar;](https://dev.to/kevin_7caaf66e77e93c4c3d9/how-i-built-a-zero-backend-7-language-bingo-card-generator-and-5-edge-cases-that-bit-me-36dh)
+- [FastAPI Runs json.loads Before Pydantic. Your Decimal Price Was Already a float](https://dev.to/gabrielanhaia/fastapi-runs-jsonloads-before-pydantic-your-decimal-price-was-already-a-float-46ko)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
