@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Mistral Vibe vs Claude Code : quel agent pour les grandes bases de code ?](https://dev.to/antoine_laurentt/mistral-vibe-vs-claude-code-quel-agent-pour-les-grandes-bases-de-code--4non)
-- [Retrying only the failures that can succeed: why I never retry a 404 from a provider](https://dev.to/mobeenahmedgondal/retrying-only-the-failures-that-can-succeed-why-i-never-retry-a-404-from-a-provider-dg0)
-- [A Day of Boot Loops: Forcing a Pure Android 12 GSI onto a Lenovo Tab M10](https://dev.to/dasred/a-day-of-boot-loops-forcing-a-pure-android-12-gsi-onto-a-lenovo-tab-m10-pgf)
-- [Chạy AI Coding Agents trong Docker: Hướng dẫn cùng Sharkly Computer](https://dev.to/sebbasstian/chay-ai-coding-agents-trong-docker-huong-dan-cung-sharkly-computer-26n)
-- [What does Codex remember between sessions, and what does your team actually share?](https://dev.to/mindmux/what-does-codex-remember-between-sessions-and-what-does-your-team-actually-share-lh2)
+- [How to Show Live Auction Bids on Your Own Wix CMS List Page &lpar;2026&rpar;](https://dev.to/kayabyte/how-to-show-live-auction-bids-on-your-own-wix-cms-list-page-2026-7fg)
+- [Side-Channel Attack Mechanics: CPU Cache Vulnerabilities Explained](https://dev.to/nextstack/side-channel-attack-mechanics-cpu-cache-vulnerabilities-explained-4nei)
+- [Retaining Hosted Metrics Query API Evidence for Dashboard Cards &lpar;Before Migration&rpar;](https://dev.to/tony_chen_2026/retaining-hosted-metrics-query-api-evidence-for-dashboard-cards-before-migration-416e)
+- [Como testar se o checkout recalcula o frete depois de trocar o CEP](https://dev.to/carlos_william_45a3748960/como-testar-se-o-checkout-recalcula-o-frete-depois-de-trocar-o-cep-4ab4)
+- [GPT-5 and o3 API shutdown on 11 Dec 2026: what breaks if you only swap the model name](https://dev.to/abheesht_builds/gpt-5-and-o3-api-shutdown-on-11-dec-2026-what-breaks-if-you-only-swap-the-model-name-3kjp)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
