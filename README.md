@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Oracle 19c CPU at 94% After Nightly Stats? A 4-Step Read-Only Triage Checklist &lpar;Before Touching CURSOR_SHARING&rpar;](https://dev.to/masterdatatraining/oracle-19c-cpu-at-94-after-nightly-stats-a-4-step-read-only-triage-checklist-before-touching-26ek)
-- [Splits and bonus shares quietly break price history for the Casablanca Stock Exchange.](https://dev.to/adam_elfaqir_da9c8c379d9c/splits-and-bonus-shares-quietly-break-price-history-for-the-casablanca-stock-exchange-c5m)
-- [FastAPI Checkout: How to Choose Searchable Error Tracking API Events](https://dev.to/holdenfox8476/fastapi-checkout-how-to-choose-searchable-error-tracking-api-events-2gem)
-- [I Turned On My Firewall and It Turned Me Off](https://dev.to/digiapex_83e73b1ca343c8ff/i-turned-on-my-firewall-and-it-turned-me-off-39nl)
-- [Your LLC Filing Might Be Publishing Your Apartment Number to Google](https://dev.to/fankare/your-llc-filing-might-be-publishing-your-apartment-number-to-google-22i9)
+- [Mistral Vibe vs Claude Code : quel agent pour les grandes bases de code ?](https://dev.to/antoine_laurentt/mistral-vibe-vs-claude-code-quel-agent-pour-les-grandes-bases-de-code--4non)
+- [Retrying only the failures that can succeed: why I never retry a 404 from a provider](https://dev.to/mobeenahmedgondal/retrying-only-the-failures-that-can-succeed-why-i-never-retry-a-404-from-a-provider-dg0)
+- [A Day of Boot Loops: Forcing a Pure Android 12 GSI onto a Lenovo Tab M10](https://dev.to/dasred/a-day-of-boot-loops-forcing-a-pure-android-12-gsi-onto-a-lenovo-tab-m10-pgf)
+- [Chạy AI Coding Agents trong Docker: Hướng dẫn cùng Sharkly Computer](https://dev.to/sebbasstian/chay-ai-coding-agents-trong-docker-huong-dan-cung-sharkly-computer-26n)
+- [What does Codex remember between sessions, and what does your team actually share?](https://dev.to/mindmux/what-does-codex-remember-between-sessions-and-what-does-your-team-actually-share-lh2)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
