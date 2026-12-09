@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Azure Face API Limited Access: who can use face recognition, and what to do if you can&#39;t](https://dev.to/sightradar/azure-face-api-limited-access-who-can-use-face-recognition-and-what-to-do-if-you-cant-40f)
-- [AWS Rekognition alternatives in 2026: 7 options for face search and face comparison](https://dev.to/sightradar/aws-rekognition-alternatives-in-2026-7-options-for-face-search-and-face-comparison-jep)
-- [Kotlin Contracts Explained: returns implies, callsInPlace and What the Compiler Checks &lpar;Tested on 2.5.0&rpar;](https://dev.to/byteorbit/kotlin-contracts-explained-returns-implies-callsinplace-and-what-the-compiler-checks-tested-on-2ok7)
-- [Bilingual Laravel sites: an hreflang, canonical and sitemap checklist](https://dev.to/arespinto/bilingual-laravel-sites-an-hreflang-canonical-and-sitemap-checklist-2e0j)
-- [Stop letting your LLM do the math: make it write the code &lpar;Wednesday AI Opinion&rpar;](https://dev.to/m_t_ramkrushna/stop-letting-your-llm-do-the-math-make-it-write-the-code-wednesday-ai-opinion-7k6)
+- [windows-headless Alpha: An SSH-ready Windows 11 VM from a Retail ISO](https://dev.to/jzombie/windows-headless-alpha-an-ssh-ready-windows-11-vm-from-a-retail-iso-17i8)
+- [Mười chín ngôn ngữ, năm lỗi cấu trúc: cánh cổng QA bắt được chúng](https://dev.to/whale3csourcing/muoi-chin-ngon-ngu-nam-loi-cau-truc-canh-cong-qa-bat-duoc-chung-29ag)
+- [Autonomy Until Drift: How I Design Automation](https://dev.to/aruntito/autonomy-until-drift-how-i-design-automation-3gfe)
+- [Show an MCP server&#39;s own UI in your agent chat: Excalidraw with MCP Apps](https://dev.to/deenuu1/show-an-mcp-servers-own-ui-in-your-agent-chat-excalidraw-with-mcp-apps-4ebk)
+- [열아홉 개 언어, 다섯 개의 구조적 버그: 그것을 잡아내는 QA 게이트](https://dev.to/whale3csourcing/yeolahob-gae-eoneo-daseos-gaeyi-gujojeog-beogeu-geugeoseul-jabanaeneun-qa-geiteu-4lg0)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
