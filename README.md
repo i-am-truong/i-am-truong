@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [How to Show Live Auction Bids on Your Own Wix CMS List Page &lpar;2026&rpar;](https://dev.to/kayabyte/how-to-show-live-auction-bids-on-your-own-wix-cms-list-page-2026-7fg)
-- [Side-Channel Attack Mechanics: CPU Cache Vulnerabilities Explained](https://dev.to/nextstack/side-channel-attack-mechanics-cpu-cache-vulnerabilities-explained-4nei)
-- [Retaining Hosted Metrics Query API Evidence for Dashboard Cards &lpar;Before Migration&rpar;](https://dev.to/tony_chen_2026/retaining-hosted-metrics-query-api-evidence-for-dashboard-cards-before-migration-416e)
-- [Como testar se o checkout recalcula o frete depois de trocar o CEP](https://dev.to/carlos_william_45a3748960/como-testar-se-o-checkout-recalcula-o-frete-depois-de-trocar-o-cep-4ab4)
-- [GPT-5 and o3 API shutdown on 11 Dec 2026: what breaks if you only swap the model name](https://dev.to/abheesht_builds/gpt-5-and-o3-api-shutdown-on-11-dec-2026-what-breaks-if-you-only-swap-the-model-name-3kjp)
+- [Azure Face API Limited Access: who can use face recognition, and what to do if you can&#39;t](https://dev.to/sightradar/azure-face-api-limited-access-who-can-use-face-recognition-and-what-to-do-if-you-cant-40f)
+- [AWS Rekognition alternatives in 2026: 7 options for face search and face comparison](https://dev.to/sightradar/aws-rekognition-alternatives-in-2026-7-options-for-face-search-and-face-comparison-jep)
+- [Kotlin Contracts Explained: returns implies, callsInPlace and What the Compiler Checks &lpar;Tested on 2.5.0&rpar;](https://dev.to/byteorbit/kotlin-contracts-explained-returns-implies-callsinplace-and-what-the-compiler-checks-tested-on-2ok7)
+- [Bilingual Laravel sites: an hreflang, canonical and sitemap checklist](https://dev.to/arespinto/bilingual-laravel-sites-an-hreflang-canonical-and-sitemap-checklist-2e0j)
+- [Stop letting your LLM do the math: make it write the code &lpar;Wednesday AI Opinion&rpar;](https://dev.to/m_t_ramkrushna/stop-letting-your-llm-do-the-math-make-it-write-the-code-wednesday-ai-opinion-7k6)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
