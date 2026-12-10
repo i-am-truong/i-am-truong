@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [windows-headless Alpha: An SSH-ready Windows 11 VM from a Retail ISO](https://dev.to/jzombie/windows-headless-alpha-an-ssh-ready-windows-11-vm-from-a-retail-iso-17i8)
-- [Mười chín ngôn ngữ, năm lỗi cấu trúc: cánh cổng QA bắt được chúng](https://dev.to/whale3csourcing/muoi-chin-ngon-ngu-nam-loi-cau-truc-canh-cong-qa-bat-duoc-chung-29ag)
-- [Autonomy Until Drift: How I Design Automation](https://dev.to/aruntito/autonomy-until-drift-how-i-design-automation-3gfe)
-- [Show an MCP server&#39;s own UI in your agent chat: Excalidraw with MCP Apps](https://dev.to/deenuu1/show-an-mcp-servers-own-ui-in-your-agent-chat-excalidraw-with-mcp-apps-4ebk)
-- [열아홉 개 언어, 다섯 개의 구조적 버그: 그것을 잡아내는 QA 게이트](https://dev.to/whale3csourcing/yeolahob-gae-eoneo-daseos-gaeyi-gujojeog-beogeu-geugeoseul-jabanaeneun-qa-geiteu-4lg0)
+- [A BLE Pairing State Machine for a Flutter Pet Collar App](https://dev.to/videostrong_liu_df527f3bb/a-ble-pairing-state-machine-for-a-flutter-pet-collar-app-3ond)
+- [The Neutral Is Not Half of Anything: Zero-Sequence in One Paragraph](https://dev.to/gridcircuits/the-neutral-is-not-half-of-anything-zero-sequence-in-one-paragraph-4kjd)
+- [Recompute the Freight Class Before You Pay the Reclass: A Density Check for LTL Invoices](https://dev.to/hasnainqureshi/recompute-the-freight-class-before-you-pay-the-reclass-a-density-check-for-ltl-invoices-21c1)
+- [Half the Fault, Twice the Time? No — IDMT Does Not Scale Linearly](https://dev.to/gridcircuits/half-the-fault-twice-the-time-no-idmt-does-not-scale-linearly-1e6b)
+- [Directing the Awkward Pause: How I Get AI Video to Do Nothing &lpar;Funny&rpar;](https://dev.to/miryandnaty/directing-the-awkward-pause-how-i-get-ai-video-to-do-nothing-funny-a78)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
