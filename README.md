@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [A BLE Pairing State Machine for a Flutter Pet Collar App](https://dev.to/videostrong_liu_df527f3bb/a-ble-pairing-state-machine-for-a-flutter-pet-collar-app-3ond)
-- [The Neutral Is Not Half of Anything: Zero-Sequence in One Paragraph](https://dev.to/gridcircuits/the-neutral-is-not-half-of-anything-zero-sequence-in-one-paragraph-4kjd)
-- [Recompute the Freight Class Before You Pay the Reclass: A Density Check for LTL Invoices](https://dev.to/hasnainqureshi/recompute-the-freight-class-before-you-pay-the-reclass-a-density-check-for-ltl-invoices-21c1)
-- [Half the Fault, Twice the Time? No — IDMT Does Not Scale Linearly](https://dev.to/gridcircuits/half-the-fault-twice-the-time-no-idmt-does-not-scale-linearly-1e6b)
-- [Directing the Awkward Pause: How I Get AI Video to Do Nothing &lpar;Funny&rpar;](https://dev.to/miryandnaty/directing-the-awkward-pause-how-i-get-ai-video-to-do-nothing-funny-a78)
+- [Prayer times and a qibla bearing, computed on-device: the astronomy, the angle tables, and the compass drift](https://dev.to/chobonggi3/prayer-times-and-a-qibla-bearing-computed-on-device-the-astronomy-the-angle-tables-and-the-2663)
+- [Claude Duet Is Out of Preview: A Proactive Agent on Pro, Max, Ultra and Team](https://dev.to/paullovelace/claude-duet-is-out-of-preview-a-proactive-agent-on-pro-max-ultra-and-team-3c1k)
+- [Your AI Code Reviewer Reads Untrusted Input: Practical Prompt Injection Defense for CI/CD Pipelines](https://dev.to/eme_gug_0821b41b948be6516/your-ai-code-reviewer-reads-untrusted-input-practical-prompt-injection-defense-for-cicd-pipelines-57i9)
+- [I Built Zoren — a Memory-Safe Systems Language Focused on Performance](https://dev.to/juniorsir/i-built-zoren-a-memory-safe-systems-language-focused-on-performance-k83)
+- [ERR_PNPM_MINIMUM_RELEASE_AGE_VIOLATION failed my Cloudflare build while GitHub stayed green](https://dev.to/mohamedgado/errpnpmminimumreleaseageviolation-failed-my-cloudflare-build-while-github-stayed-green-2i6b)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
