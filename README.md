@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Prayer times and a qibla bearing, computed on-device: the astronomy, the angle tables, and the compass drift](https://dev.to/chobonggi3/prayer-times-and-a-qibla-bearing-computed-on-device-the-astronomy-the-angle-tables-and-the-2663)
-- [Claude Duet Is Out of Preview: A Proactive Agent on Pro, Max, Ultra and Team](https://dev.to/paullovelace/claude-duet-is-out-of-preview-a-proactive-agent-on-pro-max-ultra-and-team-3c1k)
-- [Your AI Code Reviewer Reads Untrusted Input: Practical Prompt Injection Defense for CI/CD Pipelines](https://dev.to/eme_gug_0821b41b948be6516/your-ai-code-reviewer-reads-untrusted-input-practical-prompt-injection-defense-for-cicd-pipelines-57i9)
-- [I Built Zoren — a Memory-Safe Systems Language Focused on Performance](https://dev.to/juniorsir/i-built-zoren-a-memory-safe-systems-language-focused-on-performance-k83)
-- [ERR_PNPM_MINIMUM_RELEASE_AGE_VIOLATION failed my Cloudflare build while GitHub stayed green](https://dev.to/mohamedgado/errpnpmminimumreleaseageviolation-failed-my-cloudflare-build-while-github-stayed-green-2i6b)
+- [Hosted builder, WordPress or a static site for a small organisation? Which camp are you in](https://dev.to/wbcomdesigns/hosted-builder-wordpress-or-a-static-site-for-a-small-organisation-which-camp-are-you-in-4lhk)
+- [The most useful thing an AI product can do is tell you when not to trust it](https://dev.to/the_saint_dac63e343ee8704/the-most-useful-thing-an-ai-product-can-do-is-tell-you-when-not-to-trust-it-3n75)
+- [Your client&#39;s brief was written with AI. What we check before we quote](https://dev.to/wbcomdesigns/your-clients-brief-was-written-with-ai-what-we-check-before-we-quote-50pj)
+- [Adding Brazilian Portuguese and two Chinese scripts to a Chrome extension: what chrome.i18n won&#39;t do for you](https://dev.to/tabzipsa/adding-brazilian-portuguese-and-two-chinese-scripts-to-a-chrome-extension-what-chromei18n-wont-3496)
+- [Chain-of-Thought Data Exfiltration: The Hidden Flaw in DeepSeek-R1](https://dev.to/w8mej/chain-of-thought-data-exfiltration-the-hidden-flaw-in-deepseek-r1-2m2d)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
