@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Hosted builder, WordPress or a static site for a small organisation? Which camp are you in](https://dev.to/wbcomdesigns/hosted-builder-wordpress-or-a-static-site-for-a-small-organisation-which-camp-are-you-in-4lhk)
-- [The most useful thing an AI product can do is tell you when not to trust it](https://dev.to/the_saint_dac63e343ee8704/the-most-useful-thing-an-ai-product-can-do-is-tell-you-when-not-to-trust-it-3n75)
-- [Your client&#39;s brief was written with AI. What we check before we quote](https://dev.to/wbcomdesigns/your-clients-brief-was-written-with-ai-what-we-check-before-we-quote-50pj)
-- [Adding Brazilian Portuguese and two Chinese scripts to a Chrome extension: what chrome.i18n won&#39;t do for you](https://dev.to/tabzipsa/adding-brazilian-portuguese-and-two-chinese-scripts-to-a-chrome-extension-what-chromei18n-wont-3496)
-- [Chain-of-Thought Data Exfiltration: The Hidden Flaw in DeepSeek-R1](https://dev.to/w8mej/chain-of-thought-data-exfiltration-the-hidden-flaw-in-deepseek-r1-2m2d)
+- [win-dev-doctor v0.4.6: 1,013 Passing Tests, Docker Port Mapping, SARIF Export, and Windsurf/Zed/Cline MCP Support](https://dev.to/reillywalter/win-dev-doctor-v046-1013-passing-tests-docker-port-mapping-sarif-export-and-5dp5)
+- [AI Agent UX: Your Agent Harness Has Two Users](https://dev.to/deenuu1/ai-agent-ux-your-agent-harness-has-two-users-353p)
+- [19 AI Agent Work Items Were Waiting for Me. Only 3 Needed Me.](https://dev.to/suirindo/19-ai-agent-work-items-were-waiting-for-me-only-3-needed-me-2618)
+- [Growth-Stage Product Launch Playbook for Logistics Startups](https://dev.to/papai_das_52f14569b4b699c/growth-stage-product-launch-playbook-for-logistics-startups-430f)
+- [Permanent PDF Redaction &amp; Safe ID Watermarking: Why Black Boxes Are Not Enough](https://dev.to/adityamulawarman/permanent-pdf-redaction-safe-id-watermarking-why-black-boxes-are-not-enough-om6)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
