@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [win-dev-doctor v0.4.6: 1,013 Passing Tests, Docker Port Mapping, SARIF Export, and Windsurf/Zed/Cline MCP Support](https://dev.to/reillywalter/win-dev-doctor-v046-1013-passing-tests-docker-port-mapping-sarif-export-and-5dp5)
-- [AI Agent UX: Your Agent Harness Has Two Users](https://dev.to/deenuu1/ai-agent-ux-your-agent-harness-has-two-users-353p)
-- [19 AI Agent Work Items Were Waiting for Me. Only 3 Needed Me.](https://dev.to/suirindo/19-ai-agent-work-items-were-waiting-for-me-only-3-needed-me-2618)
-- [Growth-Stage Product Launch Playbook for Logistics Startups](https://dev.to/papai_das_52f14569b4b699c/growth-stage-product-launch-playbook-for-logistics-startups-430f)
-- [Permanent PDF Redaction &amp; Safe ID Watermarking: Why Black Boxes Are Not Enough](https://dev.to/adityamulawarman/permanent-pdf-redaction-safe-id-watermarking-why-black-boxes-are-not-enough-om6)
+- [Switch from PayGate.to to Caravel Pay in 60 Seconds &lpar;1-URL Drop-In API + WooCommerce Importer&rpar;](https://dev.to/caravelpay/switch-from-paygateto-to-caravel-pay-in-60-seconds-1-url-drop-in-api-woocommerce-importer-257p)
+- [Ich kenne das Gesicht. Der Name kommt nur nicht.](https://dev.to/kasamiworks/ich-kenne-das-gesicht-der-name-kommt-nur-nicht-3lb4)
+- [Taking a machine out, a symlink through the guard, and [ rewritten to match dash](https://dev.to/ilya_mozerov_867dbdd91feb/taking-a-machine-out-a-symlink-through-the-guard-and-rewritten-to-match-dash-53i4)
+- [How Pogclip Picks Clips: Blind-Tested on 39 Videos](https://dev.to/alex_zheng_49d3089c0d3fdf/how-pogclip-picks-clips-blind-tested-on-39-videos-348n)
+- [I know the face. The name just won&#39;t come.](https://dev.to/kasamiworks/i-know-the-face-the-name-just-wont-come-34lk)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
