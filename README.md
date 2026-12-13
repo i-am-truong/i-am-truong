@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Switch from PayGate.to to Caravel Pay in 60 Seconds &lpar;1-URL Drop-In API + WooCommerce Importer&rpar;](https://dev.to/caravelpay/switch-from-paygateto-to-caravel-pay-in-60-seconds-1-url-drop-in-api-woocommerce-importer-257p)
-- [Ich kenne das Gesicht. Der Name kommt nur nicht.](https://dev.to/kasamiworks/ich-kenne-das-gesicht-der-name-kommt-nur-nicht-3lb4)
-- [Taking a machine out, a symlink through the guard, and [ rewritten to match dash](https://dev.to/ilya_mozerov_867dbdd91feb/taking-a-machine-out-a-symlink-through-the-guard-and-rewritten-to-match-dash-53i4)
-- [How Pogclip Picks Clips: Blind-Tested on 39 Videos](https://dev.to/alex_zheng_49d3089c0d3fdf/how-pogclip-picks-clips-blind-tested-on-39-videos-348n)
-- [I know the face. The name just won&#39;t come.](https://dev.to/kasamiworks/i-know-the-face-the-name-just-wont-come-34lk)
+- [Orca runs ten agents at once. Here is how udctl orchestrates them](https://dev.to/oatnil/orca-runs-ten-agents-at-once-here-is-how-udctl-orchestrates-them-4m93)
+- [Hard Declines Need a Branch, Not a Retry Counter](https://dev.to/swipe-again/hard-declines-need-a-branch-not-a-retry-counter-24f5)
+- [Reverse Prompt Injection: Passive Context Inversion - Injecting Context to Defend Against AI Hijacking &lpar;Part 4&rpar;](https://dev.to/yonijd/reverse-prompt-injection-passive-context-inversion-injecting-context-to-defend-against-ai-e81)
+- [How to Build a Bible Chat That Quotes Scripture Word for Word and Refuses to Invent Verses](https://dev.to/jay_biblestudylab/how-to-build-a-bible-chat-that-quotes-scripture-word-for-word-and-refuses-to-invent-verses-37j8)
+- [CVE-2026-146490 exploitation requirements for defenders](https://dev.to/alexanderhollingsworth/cve-2026-146490-exploitation-requirements-for-defenders-dp8)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
