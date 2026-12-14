@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Orca runs ten agents at once. Here is how udctl orchestrates them](https://dev.to/oatnil/orca-runs-ten-agents-at-once-here-is-how-udctl-orchestrates-them-4m93)
-- [Hard Declines Need a Branch, Not a Retry Counter](https://dev.to/swipe-again/hard-declines-need-a-branch-not-a-retry-counter-24f5)
-- [Reverse Prompt Injection: Passive Context Inversion - Injecting Context to Defend Against AI Hijacking &lpar;Part 4&rpar;](https://dev.to/yonijd/reverse-prompt-injection-passive-context-inversion-injecting-context-to-defend-against-ai-e81)
-- [How to Build a Bible Chat That Quotes Scripture Word for Word and Refuses to Invent Verses](https://dev.to/jay_biblestudylab/how-to-build-a-bible-chat-that-quotes-scripture-word-for-word-and-refuses-to-invent-verses-37j8)
-- [CVE-2026-146490 exploitation requirements for defenders](https://dev.to/alexanderhollingsworth/cve-2026-146490-exploitation-requirements-for-defenders-dp8)
+- [TDAMerch: A MERN Store in a Bun Monorepo](https://dev.to/thedarkartist/tdamerch-a-mern-store-in-a-bun-monorepo-l96)
+- [Agents with permission: how I give an AI hands without losing control](https://dev.to/alexguardiola/agents-with-permission-how-i-give-an-ai-hands-without-losing-control-3bd8)
+- [Undo File Overwrites and Deletes With Supabase Storage Versioning](https://dev.to/tomozilla/undo-file-overwrites-and-deletes-with-supabase-storage-versioning-o2l)
+- [Barracuda gateways in ZoomEye: using title evidence to shorten an appliance review](https://dev.to/alexanderthornbury/barracuda-gateways-in-zoomeye-using-title-evidence-to-shorten-an-appliance-review-284i)
+- [Trommel. The AI agent filter for malicious trash.](https://dev.to/redcastleproducts/trommel-the-ai-agent-filter-for-malicious-trash-178i)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
