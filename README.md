@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [TDAMerch: A MERN Store in a Bun Monorepo](https://dev.to/thedarkartist/tdamerch-a-mern-store-in-a-bun-monorepo-l96)
-- [Agents with permission: how I give an AI hands without losing control](https://dev.to/alexguardiola/agents-with-permission-how-i-give-an-ai-hands-without-losing-control-3bd8)
-- [Undo File Overwrites and Deletes With Supabase Storage Versioning](https://dev.to/tomozilla/undo-file-overwrites-and-deletes-with-supabase-storage-versioning-o2l)
-- [Barracuda gateways in ZoomEye: using title evidence to shorten an appliance review](https://dev.to/alexanderthornbury/barracuda-gateways-in-zoomeye-using-title-evidence-to-shorten-an-appliance-review-284i)
-- [Trommel. The AI agent filter for malicious trash.](https://dev.to/redcastleproducts/trommel-the-ai-agent-filter-for-malicious-trash-178i)
+- [Not Every Pull Request Needs a Human to Read It](https://dev.to/pixel-wraith/not-every-pull-request-needs-a-human-to-read-it-583h)
+- [Build a WordPress SEO meta tag generator with GPT-4 and the REST API](https://dev.to/ai_automationblueprint_8/build-a-wordpress-seo-meta-tag-generator-with-gpt-4-and-the-rest-api-5elh)
+- [I built 10 ready-to-use website templates and launched them on Gumroad](https://dev.to/_a815dc683b2d6388b21/i-built-10-ready-to-use-website-templates-and-launched-them-on-gumroad-40d0)
+- [We saved 5 test images as PNG, JPG and WebP. Here&#39;s what actually came out.](https://dev.to/av4hamza/we-saved-5-test-images-as-png-jpg-and-webp-heres-what-actually-came-out-55ff)
+- [A timeout that wasn&#39;t yours: when an outage times out every candidate at once](https://dev.to/ilya_mozerov_867dbdd91feb/a-timeout-that-wasnt-yours-when-an-outage-times-out-every-candidate-at-once-2npm)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
