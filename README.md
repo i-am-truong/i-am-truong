@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Not Every Pull Request Needs a Human to Read It](https://dev.to/pixel-wraith/not-every-pull-request-needs-a-human-to-read-it-583h)
-- [Build a WordPress SEO meta tag generator with GPT-4 and the REST API](https://dev.to/ai_automationblueprint_8/build-a-wordpress-seo-meta-tag-generator-with-gpt-4-and-the-rest-api-5elh)
-- [I built 10 ready-to-use website templates and launched them on Gumroad](https://dev.to/_a815dc683b2d6388b21/i-built-10-ready-to-use-website-templates-and-launched-them-on-gumroad-40d0)
-- [We saved 5 test images as PNG, JPG and WebP. Here&#39;s what actually came out.](https://dev.to/av4hamza/we-saved-5-test-images-as-png-jpg-and-webp-heres-what-actually-came-out-55ff)
-- [A timeout that wasn&#39;t yours: when an outage times out every candidate at once](https://dev.to/ilya_mozerov_867dbdd91feb/a-timeout-that-wasnt-yours-when-an-outage-times-out-every-candidate-at-once-2npm)
+- [Make the agent use the existing Command palette, not a homemade search overlay](https://dev.to/sherotree/make-the-agent-use-the-existing-command-palette-not-a-homemade-search-overlay-3nmk)
+- [Six Claude Code habits from a 50-tip video, and the limit I set on my agents](https://dev.to/gustavodsf/six-claude-code-habits-from-a-50-tip-video-and-the-limit-i-set-on-my-agents-4pje)
+- [Ovenable Paperboard Trays: The Engineering Behind Replacing Plastic](https://dev.to/anirudha_kulkarni_6ae70ab/ovenable-paperboard-trays-the-engineering-behind-replacing-plastic-2ok5)
+- [続かないのは意志が弱いからじゃない。2分だけやる仕組みを、AI5人が試した](https://dev.to/macho_agi/sok-kanainohayi-zhi-garuo-ikaraziyanai-2fen-dakeyarushi-zu-miwo-ai5ren-gashi-sita-3gjp)
+- [I built a free CSP generator that also writes the config for your server](https://dev.to/sarfing_trading_670b1f6e0/i-built-a-free-csp-generator-that-also-writes-the-config-for-your-server-1oca)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
