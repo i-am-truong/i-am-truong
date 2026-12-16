@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [How to Integrate Microsoft Foundry Agents into Your Applications](https://dev.to/msnmongare/how-to-integrate-microsoft-foundry-agents-into-your-applications-595f)
-- [TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles](https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7)
-- [Awesome Discoveries #1: TryHackMe &amp; Hacksplaining](https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh)
-- [Four-times cheaper drift-free image edits](https://dev.to/olaughter/four-times-cheaper-drift-free-image-edits-3ofc)
-- [Google Play Policy Deadlines 2027: What App Owners Need to Change](https://dev.to/orientaltechsolutions/google-play-policy-deadlines-2027-what-app-owners-need-to-change-5f6h)
+- [SQL For Marketers: Turning Ad Spend And CRM Exports Into A Cost Per Closed Sale Report](https://dev.to/bmu_socialmedia_e78f256ff/sql-for-marketers-turning-ad-spend-and-crm-exports-into-a-cost-per-closed-sale-report-gc)
+- [Building Vatsa AI: One Workspace for Multiple AI Models](https://dev.to/vatsaai/building-vatsa-ai-one-workspace-for-multiple-ai-models-hk9)
+- [Your Skills Section Is in the Resume. The Parser Still Cannot Find It.](https://dev.to/jordanvance/your-skills-section-is-in-the-resume-the-parser-still-cannot-find-it-48l)
+- [How to ask for app ratings on iOS and Android &lpar;2026 APIs&rpar;](https://dev.to/appsupa/how-to-ask-for-app-ratings-on-ios-and-android-2026-apis-3c22)
+- [Group Grants or Member Grants? A Model Access Triage Debate](https://dev.to/jamesclarke943/group-grants-or-member-grants-a-model-access-triage-debate-2b40)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
