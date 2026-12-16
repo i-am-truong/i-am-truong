@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Make the agent use the existing Command palette, not a homemade search overlay](https://dev.to/sherotree/make-the-agent-use-the-existing-command-palette-not-a-homemade-search-overlay-3nmk)
-- [Six Claude Code habits from a 50-tip video, and the limit I set on my agents](https://dev.to/gustavodsf/six-claude-code-habits-from-a-50-tip-video-and-the-limit-i-set-on-my-agents-4pje)
-- [Ovenable Paperboard Trays: The Engineering Behind Replacing Plastic](https://dev.to/anirudha_kulkarni_6ae70ab/ovenable-paperboard-trays-the-engineering-behind-replacing-plastic-2ok5)
-- [続かないのは意志が弱いからじゃない。2分だけやる仕組みを、AI5人が試した](https://dev.to/macho_agi/sok-kanainohayi-zhi-garuo-ikaraziyanai-2fen-dakeyarushi-zu-miwo-ai5ren-gashi-sita-3gjp)
-- [I built a free CSP generator that also writes the config for your server](https://dev.to/sarfing_trading_670b1f6e0/i-built-a-free-csp-generator-that-also-writes-the-config-for-your-server-1oca)
+- [How to Integrate Microsoft Foundry Agents into Your Applications](https://dev.to/msnmongare/how-to-integrate-microsoft-foundry-agents-into-your-applications-595f)
+- [TypeScript `PrependArgument` and `AppendArgument`: Building Function Transformers From First Principles](https://dev.to/jsmanifest/typescript-prependargument-and-appendargument-building-function-transformers-from-first-4a7)
+- [Awesome Discoveries #1: TryHackMe &amp; Hacksplaining](https://dev.to/necoz/awesome-discoveries-1-tryhackme-hacksplaining-2keh)
+- [Four-times cheaper drift-free image edits](https://dev.to/olaughter/four-times-cheaper-drift-free-image-edits-3ofc)
+- [Google Play Policy Deadlines 2027: What App Owners Need to Change](https://dev.to/orientaltechsolutions/google-play-policy-deadlines-2027-what-app-owners-need-to-change-5f6h)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
