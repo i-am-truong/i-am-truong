@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Claude Duet vs a Home-Built Agent Setup](https://dev.to/sazm_/claude-duet-vs-a-home-built-agent-setup-5hed)
-- [A Group ID Under memberIds: Auditing a MonkeyAI Model Grant](https://dev.to/byteio_3726/a-group-id-under-memberids-auditing-a-monkeyai-model-grant-5dj5)
-- [Meta Muse Realtime Voice Is Live for Developers at 2 Cents a Minute: Silence Is Billed, Reasoning Is Extra](https://dev.to/paullovelace/meta-muse-realtime-voice-is-live-for-developers-at-2-cents-a-minute-silence-is-billed-reasoning-3f75)
-- [Add a Chats tab to an existing SwiftUI app with Ethora](https://dev.to/ethora/add-a-chats-tab-to-an-existing-swiftui-app-with-ethora-3kfg)
-- [The Model Editor Lists Groups, Not Their Members](https://dev.to/codepro_3283/the-model-editor-lists-groups-not-their-members-5gji)
+- [Setting Up Dual-Stack BGP Sessions for a Leased IPv4 /24 and Free IPv6 /48 in BIRD 2](https://dev.to/ipye_com/setting-up-dual-stack-bgp-sessions-for-a-leased-ipv4-24-and-free-ipv6-48-in-bird-2-2cpo)
+- [Building Automated BGP Route-Leak Alerts for Your Leased IPv4 /24 with RIPEstat](https://dev.to/ipye_com/building-automated-bgp-route-leak-alerts-for-your-leased-ipv4-24-with-ripestat-10c3)
+- [Kafka consumer groups explained](https://dev.to/abdeldjalilchougui/kafka-consumer-groups-explained-2p0e)
+- [MonkeyAI Billing Filters: An Empty Result Is Not Zero Activity](https://dev.to/jiwoozhang577/monkeyai-billing-filters-an-empty-result-is-not-zero-activity-4aga)
+- [Deploy Keycloak OIDC and SAML SSO over IPv6 on a Free /48](https://dev.to/ipye_com/deploy-keycloak-oidc-and-saml-sso-over-ipv6-on-a-free-48-5ai6)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
