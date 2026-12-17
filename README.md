@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Can a 9:16 crop keep the whole band? A Python framing check](https://dev.to/best-sites/can-a-916-crop-keep-the-whole-band-a-python-framing-check-3o6n)
-- [I just earned my Harvard CS50P certificate!](https://dev.to/henderson01/i-just-earned-my-harvard-cs50p-certificate-199c)
-- [Designing Hindsight Memory Around Failed Fixes.](https://dev.to/mailtosaiakshitha_10be89b/designing-hindsight-memory-around-failed-fixes-3id8)
-- [Why Letting Users Paste a docker-compose.yml Is Root Access on Your VPS &lpar;and 7 Escapes Nitrobase Blocks&rpar;](https://dev.to/hoagminh/why-letting-users-paste-a-docker-composeyml-is-root-access-on-your-vps-and-7-escapes-nitrobase-gcn)
-- [Tracking Zestimate Spreads and Price Cuts Across US Markets with Python](https://dev.to/pro100chok/tracking-zestimate-spreads-and-price-cuts-across-us-markets-with-python-2f96)
+- [Claude Duet vs a Home-Built Agent Setup](https://dev.to/sazm_/claude-duet-vs-a-home-built-agent-setup-5hed)
+- [A Group ID Under memberIds: Auditing a MonkeyAI Model Grant](https://dev.to/byteio_3726/a-group-id-under-memberids-auditing-a-monkeyai-model-grant-5dj5)
+- [Meta Muse Realtime Voice Is Live for Developers at 2 Cents a Minute: Silence Is Billed, Reasoning Is Extra](https://dev.to/paullovelace/meta-muse-realtime-voice-is-live-for-developers-at-2-cents-a-minute-silence-is-billed-reasoning-3f75)
+- [Add a Chats tab to an existing SwiftUI app with Ethora](https://dev.to/ethora/add-a-chats-tab-to-an-existing-swiftui-app-with-ethora-3kfg)
+- [The Model Editor Lists Groups, Not Their Members](https://dev.to/codepro_3283/the-model-editor-lists-groups-not-their-members-5gji)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
