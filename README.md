@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [What to automate first in a small business](https://dev.to/hassan_aziz_88b11714fef8b/what-to-automate-first-in-a-small-business-2lce)
-- [Hold-Up Time: A Number That Only Holds at One Voltage](https://dev.to/zerounolightingofficial/hold-up-time-a-number-that-only-holds-at-one-voltage-4p3p)
-- [At 390px our 38 pages have 1,198 tap targets, 532 are the same 14 footer links at 17px, and making them 24px costs 11 pixels](https://dev.to/daniel_pertu/at-390px-our-38-pages-have-1198-tap-targets-532-are-the-same-14-footer-links-at-17px-and-making-dfh)
-- [SVG refused, pixels checked first: what happens to a logo uploaded to a crypto checkout](https://dev.to/coldtill/svg-refused-pixels-checked-first-what-happens-to-a-logo-uploaded-to-a-crypto-checkout-l8d)
-- [A Practical Checklist for Auditing Third-Party Magento Extensions](https://dev.to/mcsventures/a-practical-checklist-for-auditing-third-party-magento-extensions-5ge9)
+- [Can a 9:16 crop keep the whole band? A Python framing check](https://dev.to/best-sites/can-a-916-crop-keep-the-whole-band-a-python-framing-check-3o6n)
+- [I just earned my Harvard CS50P certificate!](https://dev.to/henderson01/i-just-earned-my-harvard-cs50p-certificate-199c)
+- [Designing Hindsight Memory Around Failed Fixes.](https://dev.to/mailtosaiakshitha_10be89b/designing-hindsight-memory-around-failed-fixes-3id8)
+- [Why Letting Users Paste a docker-compose.yml Is Root Access on Your VPS &lpar;and 7 Escapes Nitrobase Blocks&rpar;](https://dev.to/hoagminh/why-letting-users-paste-a-docker-composeyml-is-root-access-on-your-vps-and-7-escapes-nitrobase-gcn)
+- [Tracking Zestimate Spreads and Price Cuts Across US Markets with Python](https://dev.to/pro100chok/tracking-zestimate-spreads-and-price-cuts-across-us-markets-with-python-2f96)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
