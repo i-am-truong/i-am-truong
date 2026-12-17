@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [I built a couples compatibility quiz with zero backend and zero user accounts](https://dev.to/lyyluca/i-built-a-couples-compatibility-quiz-with-zero-backend-and-zero-user-accounts-2o98)
-- [Jira&#39;s most-reported problem is speed, not price: 26 reports across 33 public threads](https://dev.to/grain64/jiras-most-reported-problem-is-speed-not-price-26-reports-across-33-public-threads-5e6c)
-- [AI writes the code now. here&#39;s what still makes someone senior &lpar;from an SRE who runs agents all day&rpar;](https://dev.to/fajarhide/ai-writes-the-code-now-heres-what-still-makes-someone-senior-from-an-sre-who-runs-agents-all-day-2l77)
-- [Configuring IP Mapping for gcluster_rsynctool Between Private-Network GBase 8a Clusters](https://dev.to/michaelfv/configuring-ip-mapping-for-gclusterrsynctool-between-private-network-gbase-8a-clusters-1jak)
-- [Full Signal, Dropped Packets: 7 Real Causes of LoRaWAN Uplink Loss and How to Trace Them](https://dev.to/manthink/full-signal-dropped-packets-7-real-causes-of-lorawan-uplink-loss-and-how-to-trace-them-1mk1)
+- [What to automate first in a small business](https://dev.to/hassan_aziz_88b11714fef8b/what-to-automate-first-in-a-small-business-2lce)
+- [Hold-Up Time: A Number That Only Holds at One Voltage](https://dev.to/zerounolightingofficial/hold-up-time-a-number-that-only-holds-at-one-voltage-4p3p)
+- [At 390px our 38 pages have 1,198 tap targets, 532 are the same 14 footer links at 17px, and making them 24px costs 11 pixels](https://dev.to/daniel_pertu/at-390px-our-38-pages-have-1198-tap-targets-532-are-the-same-14-footer-links-at-17px-and-making-dfh)
+- [SVG refused, pixels checked first: what happens to a logo uploaded to a crypto checkout](https://dev.to/coldtill/svg-refused-pixels-checked-first-what-happens-to-a-logo-uploaded-to-a-crypto-checkout-l8d)
+- [A Practical Checklist for Auditing Third-Party Magento Extensions](https://dev.to/mcsventures/a-practical-checklist-for-auditing-third-party-magento-extensions-5ge9)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
