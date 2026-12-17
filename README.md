@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [بعتت من 16 فورم تواصل في مصر والخليج: صفر رسائل وصلت](https://dev.to/ziadtaha/btt-mn-16-fwrm-twsl-fy-msr-wlkhlyj-sfr-rsyl-wslt-46e7)
-- [A Failure-First Email Test Harness](https://dev.to/mrdapperx/a-failure-first-email-test-harness-4nm1)
-- [How to Trim Audio for a Tetrapentacontadecadecahectahectohectodecahectaspore Timelapse Video — Free, in Your Browser](https://dev.to/zjch022/how-to-trim-audio-for-a-tetrapentacontadecadecahectahectohectodecahectaspore-timelapse-video--9in)
-- [SaaS Account Consent Preferences — Revoke Safely with Server Ownership Proof](https://dev.to/benedictvance6863/saas-account-consent-preferences-revoke-safely-with-server-ownership-proof-5geg)
-- [Rules instead of data: the science behind procedural buildings](https://dev.to/semenklenov/rules-instead-of-data-the-science-behind-procedural-buildings-2cpp)
+- [I built a couples compatibility quiz with zero backend and zero user accounts](https://dev.to/lyyluca/i-built-a-couples-compatibility-quiz-with-zero-backend-and-zero-user-accounts-2o98)
+- [Jira&#39;s most-reported problem is speed, not price: 26 reports across 33 public threads](https://dev.to/grain64/jiras-most-reported-problem-is-speed-not-price-26-reports-across-33-public-threads-5e6c)
+- [AI writes the code now. here&#39;s what still makes someone senior &lpar;from an SRE who runs agents all day&rpar;](https://dev.to/fajarhide/ai-writes-the-code-now-heres-what-still-makes-someone-senior-from-an-sre-who-runs-agents-all-day-2l77)
+- [Configuring IP Mapping for gcluster_rsynctool Between Private-Network GBase 8a Clusters](https://dev.to/michaelfv/configuring-ip-mapping-for-gclusterrsynctool-between-private-network-gbase-8a-clusters-1jak)
+- [Full Signal, Dropped Packets: 7 Real Causes of LoRaWAN Uplink Loss and How to Trace Them](https://dev.to/manthink/full-signal-dropped-packets-7-real-causes-of-lorawan-uplink-loss-and-how-to-trace-them-1mk1)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
