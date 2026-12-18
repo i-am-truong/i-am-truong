@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Setting Up Dual-Stack BGP Sessions for a Leased IPv4 /24 and Free IPv6 /48 in BIRD 2](https://dev.to/ipye_com/setting-up-dual-stack-bgp-sessions-for-a-leased-ipv4-24-and-free-ipv6-48-in-bird-2-2cpo)
-- [Building Automated BGP Route-Leak Alerts for Your Leased IPv4 /24 with RIPEstat](https://dev.to/ipye_com/building-automated-bgp-route-leak-alerts-for-your-leased-ipv4-24-with-ripestat-10c3)
-- [Kafka consumer groups explained](https://dev.to/abdeldjalilchougui/kafka-consumer-groups-explained-2p0e)
-- [MonkeyAI Billing Filters: An Empty Result Is Not Zero Activity](https://dev.to/jiwoozhang577/monkeyai-billing-filters-an-empty-result-is-not-zero-activity-4aga)
-- [Deploy Keycloak OIDC and SAML SSO over IPv6 on a Free /48](https://dev.to/ipye_com/deploy-keycloak-oidc-and-saml-sso-over-ipv6-on-a-free-48-5ai6)
+- [Hands-On Teardown: Offline Field Punch Lists, PencilKit Photo Markup, and Client-Signed PDFs in SiteProof on iOS](https://dev.to/leotechstack/hands-on-teardown-offline-field-punch-lists-pencilkit-photo-markup-and-client-signed-pdfs-in-1e4o)
+- [When AI starts working autonomously, how does it ask a person for input? Introducing Instant Page MCP](https://dev.to/joinwell52/when-ai-starts-working-autonomously-how-does-it-ask-a-person-for-input-introducing-instant-page-47do)
+- [Telling an AI to cite its sources is not the same as checking that it did](https://dev.to/adammatthewsteinberger/telling-an-ai-to-cite-its-sources-is-not-the-same-as-checking-that-it-did-e11)
+- [Filming the Hydra-versus-Opus cost gap: where the 9-cent claim actually comes from](https://dev.to/imapphelp/filming-the-hydra-versus-opus-cost-gap-where-the-9-cent-claim-actually-comes-from-54en)
+- [VACUUM FULL, CLUSTER and REINDEX take the table offline: what to run instead](https://dev.to/yamenebrahim/vacuum-full-cluster-and-reindex-take-the-table-offline-what-to-run-instead-4jd2)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
