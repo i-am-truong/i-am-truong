@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Hands-On Teardown: Offline Field Punch Lists, PencilKit Photo Markup, and Client-Signed PDFs in SiteProof on iOS](https://dev.to/leotechstack/hands-on-teardown-offline-field-punch-lists-pencilkit-photo-markup-and-client-signed-pdfs-in-1e4o)
-- [When AI starts working autonomously, how does it ask a person for input? Introducing Instant Page MCP](https://dev.to/joinwell52/when-ai-starts-working-autonomously-how-does-it-ask-a-person-for-input-introducing-instant-page-47do)
-- [Telling an AI to cite its sources is not the same as checking that it did](https://dev.to/adammatthewsteinberger/telling-an-ai-to-cite-its-sources-is-not-the-same-as-checking-that-it-did-e11)
-- [Filming the Hydra-versus-Opus cost gap: where the 9-cent claim actually comes from](https://dev.to/imapphelp/filming-the-hydra-versus-opus-cost-gap-where-the-9-cent-claim-actually-comes-from-54en)
-- [VACUUM FULL, CLUSTER and REINDEX take the table offline: what to run instead](https://dev.to/yamenebrahim/vacuum-full-cluster-and-reindex-take-the-table-offline-what-to-run-instead-4jd2)
+- [Our Mac app&#39;s server answers 0.4 seconds after launch, its window opens at 2.47, and the gap between them is one setTimeout](https://dev.to/daniel_pertu/our-mac-apps-server-answers-04-seconds-after-launch-its-window-opens-at-247-and-the-gap-49kg)
+- [TypeScript Dependency Injection Without a Framework](https://dev.to/argsoftware/typescript-dependency-injection-without-a-framework-2fmc)
+- [Cloud Bill Stories #5 — Savings Plans que restan: cómo leer un compromiso en la factura](https://dev.to/juliandegracia/cloud-bill-stories-5-savings-plans-que-restan-como-leer-un-compromiso-en-la-factura-5588)
+- [เครื่องมือ Load Testing สำหรับ gRPC: วิธีทดสอบโหลด gRPC API อย่างมืออาชีพ](https://dev.to/thanawat_wonchai/ekhruuengmuue-load-testing-samhrab-grpc-withiithdsbohld-grpc-api-yaangmuueaachiiph-42p2)
+- [Hello DEV — a small security checklist before you automate anything with AI](https://dev.to/md_mehedy_hasan/hello-dev-a-small-security-checklist-before-you-automate-anything-with-ai-iel)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
