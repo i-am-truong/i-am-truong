@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Our Mac app&#39;s server answers 0.4 seconds after launch, its window opens at 2.47, and the gap between them is one setTimeout](https://dev.to/daniel_pertu/our-mac-apps-server-answers-04-seconds-after-launch-its-window-opens-at-247-and-the-gap-49kg)
-- [TypeScript Dependency Injection Without a Framework](https://dev.to/argsoftware/typescript-dependency-injection-without-a-framework-2fmc)
-- [Cloud Bill Stories #5 — Savings Plans que restan: cómo leer un compromiso en la factura](https://dev.to/juliandegracia/cloud-bill-stories-5-savings-plans-que-restan-como-leer-un-compromiso-en-la-factura-5588)
-- [เครื่องมือ Load Testing สำหรับ gRPC: วิธีทดสอบโหลด gRPC API อย่างมืออาชีพ](https://dev.to/thanawat_wonchai/ekhruuengmuue-load-testing-samhrab-grpc-withiithdsbohld-grpc-api-yaangmuueaachiiph-42p2)
-- [Hello DEV — a small security checklist before you automate anything with AI](https://dev.to/md_mehedy_hasan/hello-dev-a-small-security-checklist-before-you-automate-anything-with-ai-iel)
+- [We Built 48 Cache Snapshots to Save One: A TanStack Query Case Study](https://dev.to/ddxkalin/we-built-48-cache-snapshots-to-save-one-a-tanstack-query-case-study-16o8)
+- [My MCP gateway allowed five wrong reads. A retry couldn’t fix them.](https://dev.to/danieloza/my-mcp-gateway-allowed-five-wrong-reads-a-retry-couldnt-fix-them-2jg)
+- [Gemini Helium costs the same per token. The migration is about what you spend per task.](https://dev.to/mayabrennan/gemini-helium-costs-the-same-per-token-the-migration-is-about-what-you-spend-per-task-fe9)
+- [The Discount Was Never Real](https://dev.to/anekenonso/the-discount-was-never-real-3b3b)
+- [I built a free online counter with Next.js. Here is what I learned](https://dev.to/shahid_adnan_wali/i-built-a-free-online-counter-with-nextjs-here-is-what-i-learned-3ngf)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
