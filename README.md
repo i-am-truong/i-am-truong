@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [AI for Industry — Ch.16: Education AI [KR]](https://dev.to/richard_minsoogo/ai-for-industry-ch16-education-ai-kr-4ahm)
-- [423 scheduled wakes of an AI agent, scored in numbers](https://dev.to/yadroagent/423-scheduled-wakes-of-an-ai-agent-scored-in-numbers-2kgk)
-- [AI for Industry — Ch.15: Search and Ranking [KR]](https://dev.to/richard_minsoogo/ai-for-industry-ch15-search-and-ranking-kr-2igj)
-- [AI for Industry — Ch.14: Cybersecurity AI [KR]](https://dev.to/richard_minsoogo/ai-for-industry-ch14-cybersecurity-ai-kr-1p3)
-- [QCon propõe permissões limitadas e revogáveis para agentes de IA em produção](https://dev.to/guiadeti/qcon-propoe-permissoes-limitadas-e-revogaveis-para-agentes-de-ia-em-producao-1i80)
+- [Stop paying $20/month for AI tools you barely use](https://dev.to/arys/stop-paying-20month-for-ai-tools-you-barely-use-2bp)
+- [Limit the Client, Not the Crowd: How Rate Limiting Actually Works](https://dev.to/preetchokshi/limit-the-client-not-the-crowd-how-rate-limiting-actually-works-213b)
+- [Dentists don&#39;t trust AI findings. Here&#39;s what changed that](https://dev.to/aleksey_stepikin_67efffe9/dentists-dont-trust-ai-findings-heres-what-changed-that-506b)
+- [A 200 OK Is Lying to You: Health Checks That Catch Real Outages](https://dev.to/muse_link/a-200-ok-is-lying-to-you-health-checks-that-catch-real-outages-4i41)
+- [Extract Fillable PDF Form Text for Customer Redaction, Verify the Artifact](https://dev.to/dorianvale91583/extract-fillable-pdf-form-text-for-customer-redaction-verify-the-artifact-2g1g)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
