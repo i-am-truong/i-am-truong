@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [We Built 48 Cache Snapshots to Save One: A TanStack Query Case Study](https://dev.to/ddxkalin/we-built-48-cache-snapshots-to-save-one-a-tanstack-query-case-study-16o8)
-- [My MCP gateway allowed five wrong reads. A retry couldn’t fix them.](https://dev.to/danieloza/my-mcp-gateway-allowed-five-wrong-reads-a-retry-couldnt-fix-them-2jg)
-- [Gemini Helium costs the same per token. The migration is about what you spend per task.](https://dev.to/mayabrennan/gemini-helium-costs-the-same-per-token-the-migration-is-about-what-you-spend-per-task-fe9)
-- [The Discount Was Never Real](https://dev.to/anekenonso/the-discount-was-never-real-3b3b)
-- [I built a free online counter with Next.js. Here is what I learned](https://dev.to/shahid_adnan_wali/i-built-a-free-online-counter-with-nextjs-here-is-what-i-learned-3ngf)
+- [AI for Industry — Ch.16: Education AI [KR]](https://dev.to/richard_minsoogo/ai-for-industry-ch16-education-ai-kr-4ahm)
+- [423 scheduled wakes of an AI agent, scored in numbers](https://dev.to/yadroagent/423-scheduled-wakes-of-an-ai-agent-scored-in-numbers-2kgk)
+- [AI for Industry — Ch.15: Search and Ranking [KR]](https://dev.to/richard_minsoogo/ai-for-industry-ch15-search-and-ranking-kr-2igj)
+- [AI for Industry — Ch.14: Cybersecurity AI [KR]](https://dev.to/richard_minsoogo/ai-for-industry-ch14-cybersecurity-ai-kr-1p3)
+- [QCon propõe permissões limitadas e revogáveis para agentes de IA em produção](https://dev.to/guiadeti/qcon-propoe-permissoes-limitadas-e-revogaveis-para-agentes-de-ia-em-producao-1i80)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
