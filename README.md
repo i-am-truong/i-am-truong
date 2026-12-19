@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Godot 4 2D Platformer Movement: Coyote Time, Jump Buffering, Variable Jump Height, and Corner Correction](https://dev.to/darrellbest/godot-4-2d-platformer-movement-coyote-time-jump-buffering-variable-jump-height-and-corner-5h7j)
-- [How to Find the Optimal Coding Agent Interface](https://dev.to/eivindkjosbakken/how-to-find-the-optimal-coding-agent-interface-47e6)
-- [Windows 11 Boot Loops Persist After the PxHlpa64.sys Fix, With Virtualization Implicated](https://dev.to/joho_todai/windows-11-boot-loops-persist-after-the-pxhlpa64sys-fix-with-virtualization-implicated-1lo3)
-- [Four limits every SMS code flow needs: stopping guessing and SMS pumping](https://dev.to/packetexchangeio/four-limits-every-sms-code-flow-needs-stopping-guessing-and-sms-pumping-1b02)
-- [Cookie consent for EU and US visitors: opt-in, opt-out and Global Privacy Control](https://dev.to/gladnod/cookie-consent-for-eu-and-us-visitors-opt-in-opt-out-and-global-privacy-control-38h7)
+- [CVE-2026-153034 remediation checklist: discover, patch, verify, and monitor](https://dev.to/facilishz/cve-2026-153034-remediation-checklist-discover-patch-verify-and-monitor-145a)
+- [Flip-Chip Bonder Selection &amp; Sub-Micron Accuracy Guide &lpar;2026&rpar;: ASMPT AMICRA, Shibaura TFC &amp; Besi Datacon Specs](https://dev.to/semi_retrofit_eng/flip-chip-bonder-selection-sub-micron-accuracy-guide-2026-asmpt-amicra-shibaura-tfc-besi-omc)
+- [Used Semiconductor Molding Machine Buying Guide &lpar;2026&rpar;: Besi Fico, ASMPT IDEALmold &amp; TOWA Price &amp; FAT Checklist](https://dev.to/gk_semi_equip/used-semiconductor-molding-machine-buying-guide-2026-besi-fico-asmpt-idealmold-towa-price--7ii)
+- [OpenAI&#39;s GPT-5.6 in Kiro Cuts Token Cost — It Doesn&#39;t Cut the Review Work](https://dev.to/neticslabs/openais-gpt-56-in-kiro-cuts-token-cost-it-doesnt-cut-the-review-work-1lm2)
+- [SaaS Tenant Isolation: What to Test Before Onboarding](https://dev.to/mecanik-dev/saas-tenant-isolation-what-to-test-before-onboarding-k03)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
