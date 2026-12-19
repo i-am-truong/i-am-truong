@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [CVE-2026-153034 remediation checklist: discover, patch, verify, and monitor](https://dev.to/facilishz/cve-2026-153034-remediation-checklist-discover-patch-verify-and-monitor-145a)
-- [Flip-Chip Bonder Selection &amp; Sub-Micron Accuracy Guide &lpar;2026&rpar;: ASMPT AMICRA, Shibaura TFC &amp; Besi Datacon Specs](https://dev.to/semi_retrofit_eng/flip-chip-bonder-selection-sub-micron-accuracy-guide-2026-asmpt-amicra-shibaura-tfc-besi-omc)
-- [Used Semiconductor Molding Machine Buying Guide &lpar;2026&rpar;: Besi Fico, ASMPT IDEALmold &amp; TOWA Price &amp; FAT Checklist](https://dev.to/gk_semi_equip/used-semiconductor-molding-machine-buying-guide-2026-besi-fico-asmpt-idealmold-towa-price--7ii)
-- [OpenAI&#39;s GPT-5.6 in Kiro Cuts Token Cost — It Doesn&#39;t Cut the Review Work](https://dev.to/neticslabs/openais-gpt-56-in-kiro-cuts-token-cost-it-doesnt-cut-the-review-work-1lm2)
-- [SaaS Tenant Isolation: What to Test Before Onboarding](https://dev.to/mecanik-dev/saas-tenant-isolation-what-to-test-before-onboarding-k03)
+- [3 months to 6, 21 million to 31.5 million won: rebuilding Korea&#39;s 2026 wage-guarantee calculator in a spreadsheet](https://dev.to/ohsemin78/3-months-to-6-21-million-to-315-million-won-rebuilding-koreas-2026-wage-guarantee-calculator-in-2236)
+- [How I Add Access Control to a Multi-Tenant RAG App So Users Only See Their Own Documents - By Gopi Gugan](https://dev.to/gopigugan/how-i-add-access-control-to-a-multi-tenant-rag-app-so-users-only-see-their-own-documents-by-gopi-4bjl)
+- [Modeling Schengen visa photo rules: one base spec, five country overrides](https://dev.to/passportsizephoto/modeling-schengen-visa-photo-rules-one-base-spec-five-country-overrides-1afc)
+- [Which AI Coding Agent Should a Beginner Choose?](https://dev.to/kami_butt_69b922ade8de012/which-ai-coding-agent-should-a-beginner-choose-27il)
+- [Four States Ask Federal Court to Install Safety Monitors at OpenAI, Anthropic, Google and Meta](https://dev.to/yanming_liu_e0e17dd6bf1be/four-states-ask-federal-court-to-install-safety-monitors-at-openai-anthropic-google-and-meta-3ko4)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
