@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Mistral 5 Nano &amp; Flash: What It Means for AI Infrastructure Engineers](https://dev.to/naveenmalothu/mistral-5-nano-flash-what-it-means-for-ai-infrastructure-engineers-4o9)
-- [Three passes that fix most weak resume bullets — and the one number you should never add](https://dev.to/yiheng_que_842829cfe3aa29/three-passes-that-fix-most-weak-resume-bullets-and-the-one-number-you-should-never-add-1c42)
-- [Our inbound spam check has two outside calls, I tried all 18 ways they can answer, and only 4 end in a discarded email](https://dev.to/daniel_pertu/our-inbound-spam-check-has-two-outside-calls-i-tried-all-18-ways-they-can-answer-and-only-4-end-gl3)
-- [Building Liquidity Sentinel AI: What We Learned About Evidence-Driven AI Agents on Solana](https://dev.to/inna-tris/building-liquidity-sentinel-ai-what-we-learned-about-evidence-driven-ai-agents-on-solana-21m1)
-- [Yapay Zekâ Çağında Ticaret: Deepfake CEO&#39;lar, Sahte Faturalar ve Yeni Savunma Hattı](https://dev.to/yusufalper/yapay-zeka-caginda-ticaret-deepfake-ceolar-sahte-faturalar-ve-yeni-savunma-hatti-50ae)
+- [Godot 4 2D Platformer Movement: Coyote Time, Jump Buffering, Variable Jump Height, and Corner Correction](https://dev.to/darrellbest/godot-4-2d-platformer-movement-coyote-time-jump-buffering-variable-jump-height-and-corner-5h7j)
+- [How to Find the Optimal Coding Agent Interface](https://dev.to/eivindkjosbakken/how-to-find-the-optimal-coding-agent-interface-47e6)
+- [Windows 11 Boot Loops Persist After the PxHlpa64.sys Fix, With Virtualization Implicated](https://dev.to/joho_todai/windows-11-boot-loops-persist-after-the-pxhlpa64sys-fix-with-virtualization-implicated-1lo3)
+- [Four limits every SMS code flow needs: stopping guessing and SMS pumping](https://dev.to/packetexchangeio/four-limits-every-sms-code-flow-needs-stopping-guessing-and-sms-pumping-1b02)
+- [Cookie consent for EU and US visitors: opt-in, opt-out and Global Privacy Control](https://dev.to/gladnod/cookie-consent-for-eu-and-us-visitors-opt-in-opt-out-and-global-privacy-control-38h7)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
