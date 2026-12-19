@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Stop paying $20/month for AI tools you barely use](https://dev.to/arys/stop-paying-20month-for-ai-tools-you-barely-use-2bp)
-- [Limit the Client, Not the Crowd: How Rate Limiting Actually Works](https://dev.to/preetchokshi/limit-the-client-not-the-crowd-how-rate-limiting-actually-works-213b)
-- [Dentists don&#39;t trust AI findings. Here&#39;s what changed that](https://dev.to/aleksey_stepikin_67efffe9/dentists-dont-trust-ai-findings-heres-what-changed-that-506b)
-- [A 200 OK Is Lying to You: Health Checks That Catch Real Outages](https://dev.to/muse_link/a-200-ok-is-lying-to-you-health-checks-that-catch-real-outages-4i41)
-- [Extract Fillable PDF Form Text for Customer Redaction, Verify the Artifact](https://dev.to/dorianvale91583/extract-fillable-pdf-form-text-for-customer-redaction-verify-the-artifact-2g1g)
+- [Your AI Agent Needs the Web. Self-Host Firecrawl Instead of Paying Per Scrape](https://dev.to/ylemoncoder/your-ai-agent-needs-the-web-self-host-firecrawl-instead-of-paying-per-scrape-3848)
+- [recoloring svg avatar parts with css variables in the browser](https://dev.to/squarefacegen/recoloring-svg-avatar-parts-with-css-variables-in-the-browser-5hmf)
+- [How Hidden Prompt Injections Hide in PDF Resumes &lpar;and How to Spot Them&rpar;](https://dev.to/aastha_agnihotri/how-hidden-prompt-injections-hide-in-pdf-resumes-and-how-to-spot-them-3820)
+- [Eleven olsrd Banners: A Small Signal for Mesh Routing Inventory](https://dev.to/nathanieldunderwood/eleven-olsrd-banners-a-small-signal-for-mesh-routing-inventory-35jd)
+- [OpenCode by the numbers: 227 releases, latest 2.6.4 | Havoptic](https://dev.to/scotthavird/opencode-by-the-numbers-227-releases-latest-264-havoptic-2a1e)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
