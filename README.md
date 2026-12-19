@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Your AI Agent Needs the Web. Self-Host Firecrawl Instead of Paying Per Scrape](https://dev.to/ylemoncoder/your-ai-agent-needs-the-web-self-host-firecrawl-instead-of-paying-per-scrape-3848)
-- [recoloring svg avatar parts with css variables in the browser](https://dev.to/squarefacegen/recoloring-svg-avatar-parts-with-css-variables-in-the-browser-5hmf)
-- [How Hidden Prompt Injections Hide in PDF Resumes &lpar;and How to Spot Them&rpar;](https://dev.to/aastha_agnihotri/how-hidden-prompt-injections-hide-in-pdf-resumes-and-how-to-spot-them-3820)
-- [Eleven olsrd Banners: A Small Signal for Mesh Routing Inventory](https://dev.to/nathanieldunderwood/eleven-olsrd-banners-a-small-signal-for-mesh-routing-inventory-35jd)
-- [OpenCode by the numbers: 227 releases, latest 2.6.4 | Havoptic](https://dev.to/scotthavird/opencode-by-the-numbers-227-releases-latest-264-havoptic-2a1e)
+- [Mistral 5 Nano &amp; Flash: What It Means for AI Infrastructure Engineers](https://dev.to/naveenmalothu/mistral-5-nano-flash-what-it-means-for-ai-infrastructure-engineers-4o9)
+- [Three passes that fix most weak resume bullets — and the one number you should never add](https://dev.to/yiheng_que_842829cfe3aa29/three-passes-that-fix-most-weak-resume-bullets-and-the-one-number-you-should-never-add-1c42)
+- [Our inbound spam check has two outside calls, I tried all 18 ways they can answer, and only 4 end in a discarded email](https://dev.to/daniel_pertu/our-inbound-spam-check-has-two-outside-calls-i-tried-all-18-ways-they-can-answer-and-only-4-end-gl3)
+- [Building Liquidity Sentinel AI: What We Learned About Evidence-Driven AI Agents on Solana](https://dev.to/inna-tris/building-liquidity-sentinel-ai-what-we-learned-about-evidence-driven-ai-agents-on-solana-21m1)
+- [Yapay Zekâ Çağında Ticaret: Deepfake CEO&#39;lar, Sahte Faturalar ve Yeni Savunma Hattı](https://dev.to/yusufalper/yapay-zeka-caginda-ticaret-deepfake-ceolar-sahte-faturalar-ve-yeni-savunma-hatti-50ae)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
