@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Does AI actually recommend your project? I built GEO Evidence to check](https://dev.to/jethro_liu/does-ai-actually-recommend-your-project-i-built-geo-evidence-to-check-dp4)
-- [Your website is tested on the wrong phone](https://dev.to/techfieldsolution/your-website-is-tested-on-the-wrong-phone-600)
-- [Exit code 0, wrong answer: the silent parser failure hiding in my max-flow solver](https://dev.to/minglun_liu_a9d7119539d46/exit-code-0-wrong-answer-the-silent-parser-failure-hiding-in-my-max-flow-solver-4n0o)
-- [Same Post Everywhere Is Not Content. It&#39;s a Copy.](https://dev.to/bishal_paul_ai/same-post-everywhere-is-not-content-its-a-copy-1oih)
-- [Split your growth into what you bought and what you earned](https://dev.to/sidbuilding/split-your-growth-into-what-you-bought-and-what-you-earned-4p0i)
+- [Zero-server Instagram and chat analytics with CSP connect-src &#39;none&#39;](https://dev.to/craftdesk/zero-server-instagram-and-chat-analytics-with-csp-connect-src-none-15ci)
+- [Credential stuffing: lo que enseñan las cuentas robadas de Roku](https://dev.to/josemgloc/credential-stuffing-lo-que-ensenan-las-cuentas-robadas-de-roku-2eok)
+- [I Started Building Financial Calculators and Somehow Ended Up Building a Free Open Data API](https://dev.to/guy_lavy_1a9b115a48a460eb/i-started-building-financial-calculators-and-somehow-ended-up-building-a-free-open-data-api-25m3)
+- [Unix timestamps: seconds, milliseconds, and the timezone trap](https://dev.to/farazfreetools/unix-timestamps-seconds-milliseconds-and-the-timezone-trap-3cig)
+- [How We Built an RFC 3161 Cryptographically Verifiable Web Archiver + 51-Tool OAuth MCP Server in Node.js](https://dev.to/creasework/how-we-built-an-rfc-3161-cryptographically-verifiable-web-archiver-51-tool-oauth-mcp-server-in-pei)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
