@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Private Stored File Workflow — Delete Selected Batches with Tenant Ownership Checks](https://dev.to/seraphinalyn7139/private-stored-file-workflow-delete-selected-batches-with-tenant-ownership-checks-3lm)
-- [FFmpeg loudnorm Tested: Single-Pass vs Two-Pass vs dynaudnorm &lpar;-14 &amp; -16 LUFS&rpar;](https://dev.to/jadenvo259/ffmpeg-loudnorm-tested-single-pass-vs-two-pass-vs-dynaudnorm-14-16-lufs-1o3d)
-- [The two lines that decide whether a long page gets read](https://dev.to/annafu_video/the-two-lines-that-decide-whether-a-long-page-gets-read-ik2)
-- [I added TCI Express tracking to my parcel tracker without an API. Here&#39;s what nearly went wrong](https://dev.to/hitesh_gupta/i-added-tci-express-tracking-to-my-parcel-tracker-without-an-api-heres-what-nearly-went-wrong-2f37)
-- [Passing a Compliance Audit Says Little About the Risks You Actually Carry](https://dev.to/cyrus_470f9201d07f2e01484/passing-a-compliance-audit-says-little-about-the-risks-you-actually-carry-438n)
+- [Does AI actually recommend your project? I built GEO Evidence to check](https://dev.to/jethro_liu/does-ai-actually-recommend-your-project-i-built-geo-evidence-to-check-dp4)
+- [Your website is tested on the wrong phone](https://dev.to/techfieldsolution/your-website-is-tested-on-the-wrong-phone-600)
+- [Exit code 0, wrong answer: the silent parser failure hiding in my max-flow solver](https://dev.to/minglun_liu_a9d7119539d46/exit-code-0-wrong-answer-the-silent-parser-failure-hiding-in-my-max-flow-solver-4n0o)
+- [Same Post Everywhere Is Not Content. It&#39;s a Copy.](https://dev.to/bishal_paul_ai/same-post-everywhere-is-not-content-its-a-copy-1oih)
+- [Split your growth into what you bought and what you earned](https://dev.to/sidbuilding/split-your-growth-into-what-you-bought-and-what-you-earned-4p0i)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
