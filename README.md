@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [3 months to 6, 21 million to 31.5 million won: rebuilding Korea&#39;s 2026 wage-guarantee calculator in a spreadsheet](https://dev.to/ohsemin78/3-months-to-6-21-million-to-315-million-won-rebuilding-koreas-2026-wage-guarantee-calculator-in-2236)
-- [How I Add Access Control to a Multi-Tenant RAG App So Users Only See Their Own Documents - By Gopi Gugan](https://dev.to/gopigugan/how-i-add-access-control-to-a-multi-tenant-rag-app-so-users-only-see-their-own-documents-by-gopi-4bjl)
-- [Modeling Schengen visa photo rules: one base spec, five country overrides](https://dev.to/passportsizephoto/modeling-schengen-visa-photo-rules-one-base-spec-five-country-overrides-1afc)
-- [Which AI Coding Agent Should a Beginner Choose?](https://dev.to/kami_butt_69b922ade8de012/which-ai-coding-agent-should-a-beginner-choose-27il)
-- [Four States Ask Federal Court to Install Safety Monitors at OpenAI, Anthropic, Google and Meta](https://dev.to/yanming_liu_e0e17dd6bf1be/four-states-ask-federal-court-to-install-safety-monitors-at-openai-anthropic-google-and-meta-3ko4)
+- [Private Stored File Workflow — Delete Selected Batches with Tenant Ownership Checks](https://dev.to/seraphinalyn7139/private-stored-file-workflow-delete-selected-batches-with-tenant-ownership-checks-3lm)
+- [FFmpeg loudnorm Tested: Single-Pass vs Two-Pass vs dynaudnorm &lpar;-14 &amp; -16 LUFS&rpar;](https://dev.to/jadenvo259/ffmpeg-loudnorm-tested-single-pass-vs-two-pass-vs-dynaudnorm-14-16-lufs-1o3d)
+- [The two lines that decide whether a long page gets read](https://dev.to/annafu_video/the-two-lines-that-decide-whether-a-long-page-gets-read-ik2)
+- [I added TCI Express tracking to my parcel tracker without an API. Here&#39;s what nearly went wrong](https://dev.to/hitesh_gupta/i-added-tci-express-tracking-to-my-parcel-tracker-without-an-api-heres-what-nearly-went-wrong-2f37)
+- [Passing a Compliance Audit Says Little About the Risks You Actually Carry](https://dev.to/cyrus_470f9201d07f2e01484/passing-a-compliance-audit-says-little-about-the-risks-you-actually-carry-438n)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
