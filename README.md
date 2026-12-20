@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Two People Edited the Same Document. Your App Picked a Winner in Silence.](https://dev.to/penciltale/two-people-edited-the-same-document-your-app-picked-a-winner-in-silence-49c)
-- [I built an open-source voice assistant for developers that runs on the AI you choose](https://dev.to/devcatropa/i-built-an-open-source-voice-assistant-for-developers-that-runs-on-the-ai-you-choose-2hb2)
-- [Build a panel extension for a desktop app](https://dev.to/ricky_ff_16878ab8c0b0d4d8/build-a-panel-extension-for-a-desktop-app-109c)
-- [Unpinned GitHub Actions: 17 refs found and how to pin them by SHA](https://dev.to/0xcindersec/unpinned-github-actions-17-refs-found-and-how-to-pin-them-by-sha-3pl4)
-- [How to write a website brief a developer can actually price](https://dev.to/codepilot_studio/how-to-write-a-website-brief-a-developer-can-actually-price-31pj)
+- [720 Or 600 600: How Pack_Product.py Renders Both Covers And Thumbnails With Pillow](https://dev.to/revanzart/720-or-600-600-how-packproductpy-renders-both-covers-and-thumbnails-with-pillow-hde)
+- [List Queue Messages After Worker Retries: Fintech Dead-Letter Replay Review](https://dev.to/fitzgeraldblake3561/list-queue-messages-after-worker-retries-fintech-dead-letter-replay-review-56i5)
+- [Seedance 2.6 Just Dropped—Here&#39;s How to Run AI Video Workflows Without Burning Your Budget](https://dev.to/germey/seedance-26-just-dropped-heres-how-to-run-ai-video-workflows-without-burning-your-budget-jjo)
+- [Why ZoomEye counts cannot inventory SIBIONICS GS3 BLE sensors](https://dev.to/andreagomez/why-zoomeye-counts-cannot-inventory-sibionics-gs3-ble-sensors-24e3)
+- [Appreciating apt-src](https://dev.to/one_girl_one_vintage_tube_amp/appreciating-apt-src-cgf)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
