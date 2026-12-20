@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [CVE-2026-155920 and the Zero-Byte Tensor View Problem](https://dev.to/oliviamerriweather/cve-2026-155920-and-the-zero-byte-tensor-view-problem-29mc)
-- [Lululemon Align leggings sell for $20 on Poshmark, not $25. Pricing resale from sold listings](https://dev.to/scrapemint/lululemon-align-leggings-sell-for-20-on-poshmark-not-25-pricing-resale-from-sold-listings-3di0)
-- [One speaker, two directions: waiting for the microphone release before the reply](https://dev.to/ilya_mozerov_867dbdd91feb/one-speaker-two-directions-waiting-for-the-microphone-release-before-the-reply-1fhf)
-- [European Accessibility Act &lpar;EAA&rpar; &amp; WCAG 2.2 AA for Mobile Apps: Real TalkBack &amp; VoiceOver Checklist](https://dev.to/hangar/european-accessibility-act-eaa-wcag-22-aa-for-mobile-apps-real-talkback-voiceover-checklist-4dlh)
-- [Node 26&#39;s JSON.parse Bug Breaks try/catch. What CVE-2026-143945 Means](https://dev.to/lycore/node-26s-jsonparse-bug-breaks-trycatch-what-cve-2026-143945-means-1l75)
+- [Two People Edited the Same Document. Your App Picked a Winner in Silence.](https://dev.to/penciltale/two-people-edited-the-same-document-your-app-picked-a-winner-in-silence-49c)
+- [I built an open-source voice assistant for developers that runs on the AI you choose](https://dev.to/devcatropa/i-built-an-open-source-voice-assistant-for-developers-that-runs-on-the-ai-you-choose-2hb2)
+- [Build a panel extension for a desktop app](https://dev.to/ricky_ff_16878ab8c0b0d4d8/build-a-panel-extension-for-a-desktop-app-109c)
+- [Unpinned GitHub Actions: 17 refs found and how to pin them by SHA](https://dev.to/0xcindersec/unpinned-github-actions-17-refs-found-and-how-to-pin-them-by-sha-3pl4)
+- [How to write a website brief a developer can actually price](https://dev.to/codepilot_studio/how-to-write-a-website-brief-a-developer-can-actually-price-31pj)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
