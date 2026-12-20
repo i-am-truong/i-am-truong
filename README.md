@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Zero-server Instagram and chat analytics with CSP connect-src &#39;none&#39;](https://dev.to/craftdesk/zero-server-instagram-and-chat-analytics-with-csp-connect-src-none-15ci)
-- [Credential stuffing: lo que enseñan las cuentas robadas de Roku](https://dev.to/josemgloc/credential-stuffing-lo-que-ensenan-las-cuentas-robadas-de-roku-2eok)
-- [I Started Building Financial Calculators and Somehow Ended Up Building a Free Open Data API](https://dev.to/guy_lavy_1a9b115a48a460eb/i-started-building-financial-calculators-and-somehow-ended-up-building-a-free-open-data-api-25m3)
-- [Unix timestamps: seconds, milliseconds, and the timezone trap](https://dev.to/farazfreetools/unix-timestamps-seconds-milliseconds-and-the-timezone-trap-3cig)
-- [How We Built an RFC 3161 Cryptographically Verifiable Web Archiver + 51-Tool OAuth MCP Server in Node.js](https://dev.to/creasework/how-we-built-an-rfc-3161-cryptographically-verifiable-web-archiver-51-tool-oauth-mcp-server-in-pei)
+- [CVE-2026-155920 and the Zero-Byte Tensor View Problem](https://dev.to/oliviamerriweather/cve-2026-155920-and-the-zero-byte-tensor-view-problem-29mc)
+- [Lululemon Align leggings sell for $20 on Poshmark, not $25. Pricing resale from sold listings](https://dev.to/scrapemint/lululemon-align-leggings-sell-for-20-on-poshmark-not-25-pricing-resale-from-sold-listings-3di0)
+- [One speaker, two directions: waiting for the microphone release before the reply](https://dev.to/ilya_mozerov_867dbdd91feb/one-speaker-two-directions-waiting-for-the-microphone-release-before-the-reply-1fhf)
+- [European Accessibility Act &lpar;EAA&rpar; &amp; WCAG 2.2 AA for Mobile Apps: Real TalkBack &amp; VoiceOver Checklist](https://dev.to/hangar/european-accessibility-act-eaa-wcag-22-aa-for-mobile-apps-real-talkback-voiceover-checklist-4dlh)
+- [Node 26&#39;s JSON.parse Bug Breaks try/catch. What CVE-2026-143945 Means](https://dev.to/lycore/node-26s-jsonparse-bug-breaks-trycatch-what-cve-2026-143945-means-1l75)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
