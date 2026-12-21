@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [720 Or 600 600: How Pack_Product.py Renders Both Covers And Thumbnails With Pillow](https://dev.to/revanzart/720-or-600-600-how-packproductpy-renders-both-covers-and-thumbnails-with-pillow-hde)
-- [List Queue Messages After Worker Retries: Fintech Dead-Letter Replay Review](https://dev.to/fitzgeraldblake3561/list-queue-messages-after-worker-retries-fintech-dead-letter-replay-review-56i5)
-- [Seedance 2.6 Just Dropped—Here&#39;s How to Run AI Video Workflows Without Burning Your Budget](https://dev.to/germey/seedance-26-just-dropped-heres-how-to-run-ai-video-workflows-without-burning-your-budget-jjo)
-- [Why ZoomEye counts cannot inventory SIBIONICS GS3 BLE sensors](https://dev.to/andreagomez/why-zoomeye-counts-cannot-inventory-sibionics-gs3-ble-sensors-24e3)
-- [Appreciating apt-src](https://dev.to/one_girl_one_vintage_tube_amp/appreciating-apt-src-cgf)
+- [Calculating Closed-Cell PU Marine Buoyancy Lift, Pour-Layer Exotherm Limits &amp; Fish-Hold Insulation in Python](https://dev.to/bujavimachinery/calculating-closed-cell-pu-marine-buoyancy-lift-pour-layer-exotherm-limits-fish-hold-insulation-2g6f)
+- [Muse Glimmer 1.5: Same 30B Size, 6 Points to 31, and 1M Tokens on 32GB of RAM](https://dev.to/huang_stephen/muse-glimmer-15-same-30b-size-6-points-to-31-and-1m-tokens-on-32gb-of-ram-4i6b)
+- [5 free-tier traps I hit verifying AI APIs this month &lpar;expiring credits, dead plans, surprise cards&rpar;](https://dev.to/cheng-ka-tw/5-free-tier-traps-i-hit-verifying-ai-apis-this-month-expiring-credits-dead-plans-surprise-cards-5en9)
+- [Printing exactly one A4 page from a web page with ads on it: 7 rules](https://dev.to/guidedesknotes/printing-exactly-one-a4-page-from-a-web-page-with-ads-on-it-7-rules-pel)
+- [Claude API vs Subscription Cost: The Arbitrage Anthropic Doesn’t Advertise](https://dev.to/metechtech/claude-api-vs-subscription-cost-the-arbitrage-anthropic-doesnt-advertise-20n7)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
