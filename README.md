@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Calculating Closed-Cell PU Marine Buoyancy Lift, Pour-Layer Exotherm Limits &amp; Fish-Hold Insulation in Python](https://dev.to/bujavimachinery/calculating-closed-cell-pu-marine-buoyancy-lift-pour-layer-exotherm-limits-fish-hold-insulation-2g6f)
-- [Muse Glimmer 1.5: Same 30B Size, 6 Points to 31, and 1M Tokens on 32GB of RAM](https://dev.to/huang_stephen/muse-glimmer-15-same-30b-size-6-points-to-31-and-1m-tokens-on-32gb-of-ram-4i6b)
-- [5 free-tier traps I hit verifying AI APIs this month &lpar;expiring credits, dead plans, surprise cards&rpar;](https://dev.to/cheng-ka-tw/5-free-tier-traps-i-hit-verifying-ai-apis-this-month-expiring-credits-dead-plans-surprise-cards-5en9)
-- [Printing exactly one A4 page from a web page with ads on it: 7 rules](https://dev.to/guidedesknotes/printing-exactly-one-a4-page-from-a-web-page-with-ads-on-it-7-rules-pel)
-- [Claude API vs Subscription Cost: The Arbitrage Anthropic Doesn’t Advertise](https://dev.to/metechtech/claude-api-vs-subscription-cost-the-arbitrage-anthropic-doesnt-advertise-20n7)
+- [用確定性腳本管住 AI Coding Agent：拆解官方轉譯編譯器與 Worktree 盤點工具鏈](https://dev.to/slivenred/yong-que-ding-xing-jiao-ben-guan-zhu-ai-coding-agentchai-jie-guan-fang-zhuan-yi-bian-yi-qi-yu-worktree-pan-dian-gong-ju-lian-2g93)
+- [¿Cómo comparar puestos entre rankings de distinto tamaño? Percentil con empates en Python: Darwin-180B-RSI queda en el 1,2 % superior de MMLU-Pro](https://dev.to/_0e3192755d4df45b92/como-comparar-puestos-entre-rankings-de-distinto-tamano-percentil-con-empates-en-python-2o8e)
+- [Product image SEO: what Google actually says it reads](https://dev.to/yurii_hres/product-image-seo-what-google-actually-says-it-reads-3odn)
+- [90-Day SaaS &amp; Cloud Incident Telemetry &lpar;2026-W52&rpar;](https://dev.to/g7j-com/90-day-saas-cloud-incident-telemetry-2026-w52-2aea)
+- [Gemini Helium vs. Gemini 4 Hydrogen for Parallel Coding Agents](https://dev.to/buluo/gemini-helium-vs-gemini-4-hydrogen-for-parallel-coding-agents-570i)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
