@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [用確定性腳本管住 AI Coding Agent：拆解官方轉譯編譯器與 Worktree 盤點工具鏈](https://dev.to/slivenred/yong-que-ding-xing-jiao-ben-guan-zhu-ai-coding-agentchai-jie-guan-fang-zhuan-yi-bian-yi-qi-yu-worktree-pan-dian-gong-ju-lian-2g93)
-- [¿Cómo comparar puestos entre rankings de distinto tamaño? Percentil con empates en Python: Darwin-180B-RSI queda en el 1,2 % superior de MMLU-Pro](https://dev.to/_0e3192755d4df45b92/como-comparar-puestos-entre-rankings-de-distinto-tamano-percentil-con-empates-en-python-2o8e)
-- [Product image SEO: what Google actually says it reads](https://dev.to/yurii_hres/product-image-seo-what-google-actually-says-it-reads-3odn)
-- [90-Day SaaS &amp; Cloud Incident Telemetry &lpar;2026-W52&rpar;](https://dev.to/g7j-com/90-day-saas-cloud-incident-telemetry-2026-w52-2aea)
-- [Gemini Helium vs. Gemini 4 Hydrogen for Parallel Coding Agents](https://dev.to/buluo/gemini-helium-vs-gemini-4-hydrogen-for-parallel-coding-agents-570i)
+- [Еженедельная проверка выходного IP для каждого сохранённого профиля — одним скриптом](https://dev.to/driftstack/iezhieniedielnaia-provierka-vykhodnogho-ip-dlia-kazhdogho-sokhranionnogho-profilia-odnim-skriptom-206)
+- [Why 58% Say Checking AI Agents Takes More Effort Than Doing the Task](https://dev.to/imahsan71/why-58-say-checking-ai-agents-takes-more-effort-than-doing-the-task-3dab)
+- [One Ticket, Twice: My AI agent called the tool once. Why did it write twice?](https://dev.to/rishavrajgenx/one-ticket-twice-my-ai-agent-called-the-tool-once-why-did-it-write-twice-197j)
+- [Why Meta rejects your Conversions API events &lpar;10 mistakes and how to check a payload&rpar;](https://dev.to/volodymyr_yurkov/why-meta-rejects-your-conversions-api-events-10-mistakes-and-how-to-check-a-payload-4e9g)
+- [Node.js Browser Download Link 404 — Object Storage Export Commit Beats Job Retry](https://dev.to/yorkholloway3257/nodejs-browser-download-link-404-object-storage-export-commit-beats-job-retry-29ff)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
