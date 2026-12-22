@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Korean payment methods for indie apps: local cards, Kakao Pay, Naver Pay, and the entity question](https://dev.to/willowform/korean-payment-methods-for-indie-apps-local-cards-kakao-pay-naver-pay-and-the-entity-question-27b7)
-- [Which Linux Branches Need CVE-2026-146045? Mapping 6.17, 6.18.68, 7.3.9, and 7.4](https://dev.to/alexanderthornbury/which-linux-branches-need-cve-2026-146045-mapping-617-61868-739-and-74-49ij)
-- [SAM.gov API Tutorial: Automate Federal Contract Opportunity Alerts by NAICS and Set-Aside](https://dev.to/switchboardroom/samgov-api-tutorial-automate-federal-contract-opportunity-alerts-by-naics-and-set-aside-1e66)
-- [Assume your agent is already compromised, then test the tools](https://dev.to/mustafamasvi/assume-your-agent-is-already-compromised-then-test-the-tools-29na)
-- [Run OpenAI Codex CLI in Your Terminal: A First-Success Setup](https://dev.to/karleeov/run-openai-codex-cli-in-your-terminal-a-first-success-setup-1370)
+- [My AI microdrama took nine versions this morning. So I built it a production desk with OpenClaw.](https://dev.to/tp70227/my-ai-microdrama-took-nine-versions-this-morning-so-i-built-it-a-production-desk-with-openclaw-i5h)
+- [The Most Important Skill in Tech Might Be Asking for Help](https://dev.to/alvinwrites/the-most-important-skill-in-tech-might-be-asking-for-help-4f0i)
+- [Your extender halves your bandwidth, and it is not a defect](https://dev.to/plainguides/your-extender-halves-your-bandwidth-and-it-is-not-a-defect-5beb)
+- [Why AI search engines skip your pricing page: Offer and Product JSON-LD vs visible price mismatches](https://dev.to/ongyeollab/why-ai-search-engines-skip-your-pricing-page-offer-and-product-json-ld-vs-visible-price-mismatches-3op1)
+- [I built a creepy text generator &lpar;and no, it&#39;s not a font&rpar;](https://dev.to/brunovt1992/i-built-a-creepy-text-generator-and-no-its-not-a-font-2mb2)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
