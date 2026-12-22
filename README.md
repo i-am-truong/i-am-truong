@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Sculta: your AI agent can build 3D parts without scripting Blender](https://dev.to/dukeonai/sculta-your-ai-agent-can-build-3d-parts-without-scripting-blender-41gi)
-- [AI 개발 방식 변화 1부 — 질문에서 제작으로](https://dev.to/briefold/ai-gaebal-bangsig-byeonhwa-1bu-jilmuneseo-jejageuro-1360)
-- [TypeScript 7.1: Declare Modules by Import Attribute, Not File Extension](https://dev.to/arhan_khan/typescript-71-declare-modules-by-import-attribute-not-file-extension-527d)
-- [How to Create Powerful Loops in Claude Code](https://dev.to/eivindkjosbakken/how-to-create-powerful-loops-in-claude-code-4lae)
-- [Moderating a game that writes itself: what nobody tells you about LLM content safety](https://dev.to/inkandchoice/moderating-a-game-that-writes-itself-what-nobody-tells-you-about-llm-content-safety-5dia)
+- [A domain handover checklist for .PK website projects](https://dev.to/afifapk/a-domain-handover-checklist-for-pk-website-projects-3k9o)
+- [List Preview Database Branches: Reconcile Pull Requests for Signed-Document Retention](https://dev.to/riftg84/list-preview-database-branches-reconcile-pull-requests-for-signed-document-retention-5f9f)
+- [Moving a bot from a three-hour window to 24/7 without breaking it](https://dev.to/mamalubitlal/moving-a-bot-from-a-three-hour-window-to-247-without-breaking-it-1bgp)
+- [MonkeyAI Grant Audit: Omitted and Empty Lists Look the Same](https://dev.to/jamescooper313/monkeyai-grant-audit-omitted-and-empty-lists-look-the-same-3dn3)
+- [We probed 4,000 MCP servers. 31% speak the new stateless version.](https://dev.to/dailycronmedia/we-probed-4000-mcp-servers-31-speak-the-new-stateless-version-ni5)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
