@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [My AI microdrama took nine versions this morning. So I built it a production desk with OpenClaw.](https://dev.to/tp70227/my-ai-microdrama-took-nine-versions-this-morning-so-i-built-it-a-production-desk-with-openclaw-i5h)
-- [The Most Important Skill in Tech Might Be Asking for Help](https://dev.to/alvinwrites/the-most-important-skill-in-tech-might-be-asking-for-help-4f0i)
-- [Your extender halves your bandwidth, and it is not a defect](https://dev.to/plainguides/your-extender-halves-your-bandwidth-and-it-is-not-a-defect-5beb)
-- [Why AI search engines skip your pricing page: Offer and Product JSON-LD vs visible price mismatches](https://dev.to/ongyeollab/why-ai-search-engines-skip-your-pricing-page-offer-and-product-json-ld-vs-visible-price-mismatches-3op1)
-- [I built a creepy text generator &lpar;and no, it&#39;s not a font&rpar;](https://dev.to/brunovt1992/i-built-a-creepy-text-generator-and-no-its-not-a-font-2mb2)
+- [Sculta: your AI agent can build 3D parts without scripting Blender](https://dev.to/dukeonai/sculta-your-ai-agent-can-build-3d-parts-without-scripting-blender-41gi)
+- [AI 개발 방식 변화 1부 — 질문에서 제작으로](https://dev.to/briefold/ai-gaebal-bangsig-byeonhwa-1bu-jilmuneseo-jejageuro-1360)
+- [TypeScript 7.1: Declare Modules by Import Attribute, Not File Extension](https://dev.to/arhan_khan/typescript-71-declare-modules-by-import-attribute-not-file-extension-527d)
+- [How to Create Powerful Loops in Claude Code](https://dev.to/eivindkjosbakken/how-to-create-powerful-loops-in-claude-code-4lae)
+- [Moderating a game that writes itself: what nobody tells you about LLM content safety](https://dev.to/inkandchoice/moderating-a-game-that-writes-itself-what-nobody-tells-you-about-llm-content-safety-5dia)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
