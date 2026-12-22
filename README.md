@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Еженедельная проверка выходного IP для каждого сохранённого профиля — одним скриптом](https://dev.to/driftstack/iezhieniedielnaia-provierka-vykhodnogho-ip-dlia-kazhdogho-sokhranionnogho-profilia-odnim-skriptom-206)
-- [Why 58% Say Checking AI Agents Takes More Effort Than Doing the Task](https://dev.to/imahsan71/why-58-say-checking-ai-agents-takes-more-effort-than-doing-the-task-3dab)
-- [One Ticket, Twice: My AI agent called the tool once. Why did it write twice?](https://dev.to/rishavrajgenx/one-ticket-twice-my-ai-agent-called-the-tool-once-why-did-it-write-twice-197j)
-- [Why Meta rejects your Conversions API events &lpar;10 mistakes and how to check a payload&rpar;](https://dev.to/volodymyr_yurkov/why-meta-rejects-your-conversions-api-events-10-mistakes-and-how-to-check-a-payload-4e9g)
-- [Node.js Browser Download Link 404 — Object Storage Export Commit Beats Job Retry](https://dev.to/yorkholloway3257/nodejs-browser-download-link-404-object-storage-export-commit-beats-job-retry-29ff)
+- [Korean payment methods for indie apps: local cards, Kakao Pay, Naver Pay, and the entity question](https://dev.to/willowform/korean-payment-methods-for-indie-apps-local-cards-kakao-pay-naver-pay-and-the-entity-question-27b7)
+- [Which Linux Branches Need CVE-2026-146045? Mapping 6.17, 6.18.68, 7.3.9, and 7.4](https://dev.to/alexanderthornbury/which-linux-branches-need-cve-2026-146045-mapping-617-61868-739-and-74-49ij)
+- [SAM.gov API Tutorial: Automate Federal Contract Opportunity Alerts by NAICS and Set-Aside](https://dev.to/switchboardroom/samgov-api-tutorial-automate-federal-contract-opportunity-alerts-by-naics-and-set-aside-1e66)
+- [Assume your agent is already compromised, then test the tools](https://dev.to/mustafamasvi/assume-your-agent-is-already-compromised-then-test-the-tools-29na)
+- [Run OpenAI Codex CLI in Your Terminal: A First-Success Setup](https://dev.to/karleeov/run-openai-codex-cli-in-your-terminal-a-first-success-setup-1370)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
