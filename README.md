@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Accessible invoices: what PDF/UA actually requires, and how to check it](https://dev.to/facturely_team/accessible-invoices-what-pdfua-actually-requires-and-how-to-check-it-4feb)
-- [7 YAML Gotchas That Break Configs &lpar;Some Without Any Error&rpar;](https://dev.to/fyxdata/7-yaml-gotchas-that-break-configs-some-without-any-error-4g9b)
-- [My Pseudo-Labels Looked Like a +0.0225 Win. Then I Found the Leak](https://dev.to/divyakush/my-pseudo-labels-looked-like-a-00225-win-then-i-found-the-leak-lnj)
-- [Your Database Has 100 Connections. Your App Wants 4,000. 🔌](https://dev.to/aheadkit/your-database-has-100-connections-your-app-wants-4000-48m3)
-- [Five CI checks for a wallet session-key policy](https://dev.to/bowthorpe_klintworth_d639/five-ci-checks-for-a-wallet-session-key-policy-32c7)
+- [I Built an Open-Source Security Scanner That Doesn&#39;t Upload Your Source Code](https://dev.to/dynatechlabs/i-built-an-open-source-security-scanner-that-doesnt-upload-your-source-code-2nbb)
+- [If You Train a Local AI on Your Journals &amp; Notes, Can It Actually Mimic You After You&#39;re Gone?](https://dev.to/jaganganesh/if-you-train-a-local-ai-on-your-journals-notes-can-it-actually-mimic-you-after-youre-gone-1kp3)
+- [System Prompt Rot: Every LLM Prompt Line Needs a Failing Test](https://dev.to/aiexplore369zoho/system-prompt-rot-every-llm-prompt-line-needs-a-failing-test-1gg8)
+- [The Domain Purchase Closed. The Payments Cutover Was Not Ready](https://dev.to/pioneerdomains/the-domain-purchase-closed-the-payments-cutover-was-not-ready-4pd1)
+- [The Best Developers Are Not the Ones Who Write the Most Code](https://dev.to/necoz/the-best-developers-are-not-the-ones-who-write-the-most-code-13ce)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
