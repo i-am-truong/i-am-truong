@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [A domain handover checklist for .PK website projects](https://dev.to/afifapk/a-domain-handover-checklist-for-pk-website-projects-3k9o)
-- [List Preview Database Branches: Reconcile Pull Requests for Signed-Document Retention](https://dev.to/riftg84/list-preview-database-branches-reconcile-pull-requests-for-signed-document-retention-5f9f)
-- [Moving a bot from a three-hour window to 24/7 without breaking it](https://dev.to/mamalubitlal/moving-a-bot-from-a-three-hour-window-to-247-without-breaking-it-1bgp)
-- [MonkeyAI Grant Audit: Omitted and Empty Lists Look the Same](https://dev.to/jamescooper313/monkeyai-grant-audit-omitted-and-empty-lists-look-the-same-3dn3)
-- [We probed 4,000 MCP servers. 31% speak the new stateless version.](https://dev.to/dailycronmedia/we-probed-4000-mcp-servers-31-speak-the-new-stateless-version-ni5)
+- [Google Rebuilt Gemini&#39;s Post-Training Loop. The Rubric Is the Interesting Part](https://dev.to/kartalioai/google-rebuilt-geminis-post-training-loop-the-rubric-is-the-interesting-part-226)
+- [Illinois AI in employment notice rules and NYC Local Law 144: a practical compliance checklist for hiring teams](https://dev.to/infyva/illinois-ai-in-employment-notice-rules-and-nyc-local-law-144-a-practical-compliance-checklist-for-11e6)
+- [How to Take Full-Page Screenshots of 1,000 Websites &lpar;No Code, or 10 Lines of Python&rpar;](https://dev.to/tdargenio/how-to-take-full-page-screenshots-of-1000-websites-no-code-or-10-lines-of-python-6fe)
+- [Sibling discount, monthly churn and contribution per student: modelling a kids lesson academy in plain JavaScript](https://dev.to/dampoostudio/sibling-discount-monthly-churn-and-contribution-per-student-modelling-a-kids-lesson-academy-in-3g7p)
+- [Software engineer interview questions: a 20-question technical screening bank with 1–5 scoring anchors](https://dev.to/infyva/software-engineer-interview-questions-a-20-question-technical-screening-bank-with-1-5-scoring-35a1)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
