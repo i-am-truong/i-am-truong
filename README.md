@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [I Built an Open-Source Security Scanner That Doesn&#39;t Upload Your Source Code](https://dev.to/dynatechlabs/i-built-an-open-source-security-scanner-that-doesnt-upload-your-source-code-2nbb)
-- [If You Train a Local AI on Your Journals &amp; Notes, Can It Actually Mimic You After You&#39;re Gone?](https://dev.to/jaganganesh/if-you-train-a-local-ai-on-your-journals-notes-can-it-actually-mimic-you-after-youre-gone-1kp3)
-- [System Prompt Rot: Every LLM Prompt Line Needs a Failing Test](https://dev.to/aiexplore369zoho/system-prompt-rot-every-llm-prompt-line-needs-a-failing-test-1gg8)
-- [The Domain Purchase Closed. The Payments Cutover Was Not Ready](https://dev.to/pioneerdomains/the-domain-purchase-closed-the-payments-cutover-was-not-ready-4pd1)
-- [The Best Developers Are Not the Ones Who Write the Most Code](https://dev.to/necoz/the-best-developers-are-not-the-ones-who-write-the-most-code-13ce)
+- [CVE-2026-158251: Interpreting ZoomEye Exposure for Proxmox VE](https://dev.to/nathanieldunderwood/cve-2026-158251-interpreting-zoomeye-exposure-for-proxmox-ve-50f4)
+- [Where Should Your Flutter App Save Data?](https://dev.to/tl77/where-should-your-flutter-app-save-data-h3e)
+- [SyncVerse 0.3.0 for Unity: voice grants signed by the node](https://dev.to/ahmed_qaddoura/syncverse-030-for-unity-voice-grants-signed-by-the-node-3277)
+- [One of my agents never started. The lead agent replaced it while I was at dinner](https://dev.to/miletskiy/one-of-my-agents-never-started-the-lead-agent-replaced-it-while-i-was-at-dinner-1da2)
+- [19 Views, 0 Sales, 7 Products: Why I&#39;m Not Rewriting My Copy](https://dev.to/willowform/19-views-0-sales-7-products-why-im-not-rewriting-my-copy-26op)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
