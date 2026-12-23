@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Google Rebuilt Gemini&#39;s Post-Training Loop. The Rubric Is the Interesting Part](https://dev.to/kartalioai/google-rebuilt-geminis-post-training-loop-the-rubric-is-the-interesting-part-226)
-- [Illinois AI in employment notice rules and NYC Local Law 144: a practical compliance checklist for hiring teams](https://dev.to/infyva/illinois-ai-in-employment-notice-rules-and-nyc-local-law-144-a-practical-compliance-checklist-for-11e6)
-- [How to Take Full-Page Screenshots of 1,000 Websites &lpar;No Code, or 10 Lines of Python&rpar;](https://dev.to/tdargenio/how-to-take-full-page-screenshots-of-1000-websites-no-code-or-10-lines-of-python-6fe)
-- [Sibling discount, monthly churn and contribution per student: modelling a kids lesson academy in plain JavaScript](https://dev.to/dampoostudio/sibling-discount-monthly-churn-and-contribution-per-student-modelling-a-kids-lesson-academy-in-3g7p)
-- [Software engineer interview questions: a 20-question technical screening bank with 1–5 scoring anchors](https://dev.to/infyva/software-engineer-interview-questions-a-20-question-technical-screening-bank-with-1-5-scoring-35a1)
+- [Accessible invoices: what PDF/UA actually requires, and how to check it](https://dev.to/facturely_team/accessible-invoices-what-pdfua-actually-requires-and-how-to-check-it-4feb)
+- [7 YAML Gotchas That Break Configs &lpar;Some Without Any Error&rpar;](https://dev.to/fyxdata/7-yaml-gotchas-that-break-configs-some-without-any-error-4g9b)
+- [My Pseudo-Labels Looked Like a +0.0225 Win. Then I Found the Leak](https://dev.to/divyakush/my-pseudo-labels-looked-like-a-00225-win-then-i-found-the-leak-lnj)
+- [Your Database Has 100 Connections. Your App Wants 4,000. 🔌](https://dev.to/aheadkit/your-database-has-100-connections-your-app-wants-4000-48m3)
+- [Five CI checks for a wallet session-key policy](https://dev.to/bowthorpe_klintworth_d639/five-ci-checks-for-a-wallet-session-key-policy-32c7)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
