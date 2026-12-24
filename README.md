@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [JPEG 4:2:0 keeps every luma edge of coloured Hangul — and halves the colour: measured at 32 px and 16 px](https://dev.to/chobonggi3/jpeg-420-keeps-every-luma-edge-of-coloured-hangul-and-halves-the-colour-measured-at-32-px-and-42o1)
-- [What We Learned Building a Stock Market Learning Game](https://dev.to/saashwat_fintech/what-we-learned-building-a-stock-market-learning-game-i6i)
-- [Puppet Enterprise Body Counts Give an Initial Control-Plane Inventory](https://dev.to/katherinewestbrook/puppet-enterprise-body-counts-give-an-initial-control-plane-inventory-2jk9)
-- [Running Mistral 5 Flash on 8 H100s — what a one-cent generated game cost us](https://dev.to/imapphelp/running-mistral-5-flash-on-8-h100s-what-a-one-cent-generated-game-cost-us-1m44)
-- [Odysseus AI Agent&#39;s Prompt Injection Flaw: RSS, CalDAV, MCP](https://dev.to/sharathjapa/odysseus-ai-agents-prompt-injection-flaw-rss-caldav-mcp-4dfl)
+- [The glue-code tax of running browser agents in real accounts](https://dev.to/ethosbrowser/the-glue-code-tax-of-running-browser-agents-in-real-accounts-11kf)
+- [LinkedIn API in 2026: Access, Limits and Public Data](https://dev.to/thirdwatch/linkedin-api-in-2026-access-limits-and-public-data-36m5)
+- [A Node.js Webhook Receiver That Doesn&#39;t Lose Events: Verify, Store, Acknowledge, Process](https://dev.to/sushil_barwal_5981fe7efc0/a-nodejs-webhook-receiver-that-doesnt-lose-events-verify-store-acknowledge-process-5dcf)
+- [Inspect Model Routing Preferences for Small SaaS Admins — Bound Credential Blast Radius](https://dev.to/kiernanberg3867/inspect-model-routing-preferences-for-small-saas-admins-bound-credential-blast-radius-1485)
+- [Ever run DROP TABLE in ClickHouse and get rejected with Error 359?](https://dev.to/kanishga_subramani_49ad73/ever-run-drop-table-in-clickhouse-and-get-rejected-with-error-359-1kfh)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
