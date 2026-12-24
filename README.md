@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [The glue-code tax of running browser agents in real accounts](https://dev.to/ethosbrowser/the-glue-code-tax-of-running-browser-agents-in-real-accounts-11kf)
-- [LinkedIn API in 2026: Access, Limits and Public Data](https://dev.to/thirdwatch/linkedin-api-in-2026-access-limits-and-public-data-36m5)
-- [A Node.js Webhook Receiver That Doesn&#39;t Lose Events: Verify, Store, Acknowledge, Process](https://dev.to/sushil_barwal_5981fe7efc0/a-nodejs-webhook-receiver-that-doesnt-lose-events-verify-store-acknowledge-process-5dcf)
-- [Inspect Model Routing Preferences for Small SaaS Admins — Bound Credential Blast Radius](https://dev.to/kiernanberg3867/inspect-model-routing-preferences-for-small-saas-admins-bound-credential-blast-radius-1485)
-- [Ever run DROP TABLE in ClickHouse and get rejected with Error 359?](https://dev.to/kanishga_subramani_49ad73/ever-run-drop-table-in-clickhouse-and-get-rejected-with-error-359-1kfh)
+- [Can compact log summaries help Claude use context more efficiently?](https://dev.to/chongqi/can-compact-log-summaries-help-claude-use-context-more-efficiently-8o9)
+- [Can a Small Shop Afford AI Video? Pricing Out Seedance 2.6 on Japan&#39;s genas.ai](https://dev.to/komugipapa/can-a-small-shop-afford-ai-video-pricing-out-seedance-26-on-japans-genasai-2p42)
+- [ESP32 ADC2 Stops Working When Wi-Fi Is On: Which Pins to Use and How to Calibrate the ADC](https://dev.to/carresed/esp32-adc2-stops-working-when-wi-fi-is-on-which-pins-to-use-and-how-to-calibrate-the-adc-491a)
+- [From Arduino Prototype to Production Firmware: What Changes and What It Costs You](https://dev.to/carresed/from-arduino-prototype-to-production-firmware-what-changes-and-what-it-costs-you-3ai8)
+- [What 100+ repairs in Asan taught me about iPhone charging ports · swollen batteries · and buying used](https://dev.to/gomgomhi/what-100-repairs-in-asan-taught-me-about-iphone-charging-ports-swollen-batteries-and-buying-19f3)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
