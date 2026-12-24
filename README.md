@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [CVE-2026-158251: Interpreting ZoomEye Exposure for Proxmox VE](https://dev.to/nathanieldunderwood/cve-2026-158251-interpreting-zoomeye-exposure-for-proxmox-ve-50f4)
-- [Where Should Your Flutter App Save Data?](https://dev.to/tl77/where-should-your-flutter-app-save-data-h3e)
-- [SyncVerse 0.3.0 for Unity: voice grants signed by the node](https://dev.to/ahmed_qaddoura/syncverse-030-for-unity-voice-grants-signed-by-the-node-3277)
-- [One of my agents never started. The lead agent replaced it while I was at dinner](https://dev.to/miletskiy/one-of-my-agents-never-started-the-lead-agent-replaced-it-while-i-was-at-dinner-1da2)
-- [19 Views, 0 Sales, 7 Products: Why I&#39;m Not Rewriting My Copy](https://dev.to/willowform/19-views-0-sales-7-products-why-im-not-rewriting-my-copy-26op)
+- [JPEG 4:2:0 keeps every luma edge of coloured Hangul — and halves the colour: measured at 32 px and 16 px](https://dev.to/chobonggi3/jpeg-420-keeps-every-luma-edge-of-coloured-hangul-and-halves-the-colour-measured-at-32-px-and-42o1)
+- [What We Learned Building a Stock Market Learning Game](https://dev.to/saashwat_fintech/what-we-learned-building-a-stock-market-learning-game-i6i)
+- [Puppet Enterprise Body Counts Give an Initial Control-Plane Inventory](https://dev.to/katherinewestbrook/puppet-enterprise-body-counts-give-an-initial-control-plane-inventory-2jk9)
+- [Running Mistral 5 Flash on 8 H100s — what a one-cent generated game cost us](https://dev.to/imapphelp/running-mistral-5-flash-on-8-h100s-what-a-one-cent-generated-game-cost-us-1m44)
+- [Odysseus AI Agent&#39;s Prompt Injection Flaw: RSS, CalDAV, MCP](https://dev.to/sharathjapa/odysseus-ai-agents-prompt-injection-flaw-rss-caldav-mcp-4dfl)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
