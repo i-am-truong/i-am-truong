@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Can compact log summaries help Claude use context more efficiently?](https://dev.to/chongqi/can-compact-log-summaries-help-claude-use-context-more-efficiently-8o9)
-- [Can a Small Shop Afford AI Video? Pricing Out Seedance 2.6 on Japan&#39;s genas.ai](https://dev.to/komugipapa/can-a-small-shop-afford-ai-video-pricing-out-seedance-26-on-japans-genasai-2p42)
-- [ESP32 ADC2 Stops Working When Wi-Fi Is On: Which Pins to Use and How to Calibrate the ADC](https://dev.to/carresed/esp32-adc2-stops-working-when-wi-fi-is-on-which-pins-to-use-and-how-to-calibrate-the-adc-491a)
-- [From Arduino Prototype to Production Firmware: What Changes and What It Costs You](https://dev.to/carresed/from-arduino-prototype-to-production-firmware-what-changes-and-what-it-costs-you-3ai8)
-- [What 100+ repairs in Asan taught me about iPhone charging ports · swollen batteries · and buying used](https://dev.to/gomgomhi/what-100-repairs-in-asan-taught-me-about-iphone-charging-ports-swollen-batteries-and-buying-19f3)
+- [W3C Security Breach Exposes Risks of the Nu HTML Checker RCE Flaw](https://dev.to/loginsoft/w3c-security-breach-exposes-risks-of-the-nu-html-checker-rce-flaw-5bjn)
+- [The hobble audit: finding the rules in my own harness that stopped earning their place](https://dev.to/galagent/the-hobble-audit-finding-the-rules-in-my-own-harness-that-stopped-earning-their-place-2b9l)
+- [imapsync-docker: migrate an IMAP mailbox with one docker run command](https://dev.to/alfiosalanitri/imapsync-docker-migrate-an-imap-mailbox-with-one-docker-run-command-2367)
+- [Quante collisioni tra sessioni parallele di Claude Code intercetta il set_status di osFoundry?](https://dev.to/bbt-it/quante-collisioni-tra-sessioni-parallele-di-claude-code-intercetta-il-setstatus-di-osfoundry-4cga)
+- [Booking business travel from Claude, ChatGPT or Cursor: how the Travel Code MCP server works](https://dev.to/egorceo/booking-business-travel-from-claude-chatgpt-or-cursor-how-the-travel-code-mcp-server-works-30n)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
