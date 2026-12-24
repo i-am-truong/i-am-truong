@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [W3C Security Breach Exposes Risks of the Nu HTML Checker RCE Flaw](https://dev.to/loginsoft/w3c-security-breach-exposes-risks-of-the-nu-html-checker-rce-flaw-5bjn)
-- [The hobble audit: finding the rules in my own harness that stopped earning their place](https://dev.to/galagent/the-hobble-audit-finding-the-rules-in-my-own-harness-that-stopped-earning-their-place-2b9l)
-- [imapsync-docker: migrate an IMAP mailbox with one docker run command](https://dev.to/alfiosalanitri/imapsync-docker-migrate-an-imap-mailbox-with-one-docker-run-command-2367)
-- [Quante collisioni tra sessioni parallele di Claude Code intercetta il set_status di osFoundry?](https://dev.to/bbt-it/quante-collisioni-tra-sessioni-parallele-di-claude-code-intercetta-il-setstatus-di-osfoundry-4cga)
-- [Booking business travel from Claude, ChatGPT or Cursor: how the Travel Code MCP server works](https://dev.to/egorceo/booking-business-travel-from-claude-chatgpt-or-cursor-how-the-travel-code-mcp-server-works-30n)
+- [How to run AI-generated HTML without trusting it](https://dev.to/vincent_39/how-to-run-ai-generated-html-without-trusting-it-4c5l)
+- [I built a cinematic colour grading editor for iPhone because CapCut mobile could not import my LUTs](https://dev.to/bukunmia_dev/i-built-a-cinematic-colour-grading-editor-for-iphone-because-capcut-mobile-could-not-import-my-luts-edk)
+- [Node.js Phone OTP Migration: Server-Side Ownership Checks That Stay Replaceable](https://dev.to/xandercross2748/nodejs-phone-otp-migration-server-side-ownership-checks-that-stay-replaceable-4dj1)
+- [Verification Is the Bottleneck: Why Our AI-Native Dev Environments Run on TiDB Branches](https://dev.to/ryantsuji/verification-is-the-bottleneck-why-our-ai-native-dev-environments-run-on-tidb-branches-2369)
+- [Why TCP 445 Filtering Is Not a Fix for CVE-2026-126983](https://dev.to/andreagomez/why-tcp-445-filtering-is-not-a-fix-for-cve-2026-126983-4d97)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
