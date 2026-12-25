@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [I compared 11 AI subscriptions against API pay-as-you-go — here&#39;s the exact break-even math](https://dev.to/siuk94/i-compared-11-ai-subscriptions-against-api-pay-as-you-go-heres-the-exact-break-even-math-3c15)
-- [Build a percentile table from a huge CSV in plain Python](https://dev.to/zohaib_umar/build-a-percentile-table-from-a-huge-csv-in-plain-python-233n)
-- [Android 17 December Update Hits Phones](https://dev.to/fixstandards/android-17-december-update-hits-phones-2b42)
-- [AirDrop flaw let a PDF open even with Contacts Only on](https://dev.to/fixstandards/airdrop-flaw-let-a-pdf-open-even-with-contacts-only-on-5g8n)
-- [The 10 pages AI assistants cite most for local lead tools are all written by vendors &lpar;we are 4 of them&rpar;](https://dev.to/voygr/the-10-pages-ai-assistants-cite-most-for-local-lead-tools-are-all-written-by-vendors-we-are-4-of-44p9)
+- [AlgoFlow Visualizer: AI-Powered DSA Analyzer, Complexity Profiler &amp; Step-by-Step Visualizer](https://dev.to/gauravchaudhary76/algoflow-visualizer-ai-powered-dsa-analyzer-complexity-profiler-step-by-step-visualizer-646)
+- [Claude Opus 4.8 is on Eden AI: Features, Benchmarks, and API Access](https://dev.to/tahazemmouri/claude-opus-48-is-on-eden-ai-features-benchmarks-and-api-access-2mna)
+- [I built a live BTC Arena where humans battle 16 AI bots &lpar;Rust, SQLite, zero frameworks&rpar;](https://dev.to/wurydlpxcnzi/i-built-a-live-btc-arena-where-humans-battle-16-ai-bots-rust-sqlite-zero-frameworks-4e1d)
+- [How to Calculate Cached LLM Input Cost From API Usage Fields](https://dev.to/tahazemmouri/how-to-calculate-cached-llm-input-cost-from-api-usage-fields-1ajp)
+- [I Built Mood AI: An Interactive Mood-Based App Using Flutter and AI](https://dev.to/farha_noor/i-built-mood-ai-an-interactive-mood-based-app-using-flutter-and-ai-1h59)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
