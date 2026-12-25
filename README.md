@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [AlgoFlow Visualizer: AI-Powered DSA Analyzer, Complexity Profiler &amp; Step-by-Step Visualizer](https://dev.to/gauravchaudhary76/algoflow-visualizer-ai-powered-dsa-analyzer-complexity-profiler-step-by-step-visualizer-646)
-- [Claude Opus 4.8 is on Eden AI: Features, Benchmarks, and API Access](https://dev.to/tahazemmouri/claude-opus-48-is-on-eden-ai-features-benchmarks-and-api-access-2mna)
-- [I built a live BTC Arena where humans battle 16 AI bots &lpar;Rust, SQLite, zero frameworks&rpar;](https://dev.to/wurydlpxcnzi/i-built-a-live-btc-arena-where-humans-battle-16-ai-bots-rust-sqlite-zero-frameworks-4e1d)
-- [How to Calculate Cached LLM Input Cost From API Usage Fields](https://dev.to/tahazemmouri/how-to-calculate-cached-llm-input-cost-from-api-usage-fields-1ajp)
-- [I Built Mood AI: An Interactive Mood-Based App Using Flutter and AI](https://dev.to/farha_noor/i-built-mood-ai-an-interactive-mood-based-app-using-flutter-and-ai-1h59)
+- [current_setting&lpar;&rpar;::uuid fails only after SET LOCAL: the setting comes back as an empty string, not NULL](https://dev.to/mer_go_2e02357bc2e0ccdaf3/currentsettinguuid-fails-only-after-set-local-the-setting-comes-back-as-an-empty-string-not-3oj9)
+- [What GitHub&#39;s Staged npm Publishing Plans Change for Monorepo CI/CD](https://dev.to/mango7777/what-githubs-staged-npm-publishing-plans-change-for-monorepo-cicd-4pf4)
+- [Testing an MCP pivot table when the total is right but the cells are wrong](https://dev.to/serverside_pivot/testing-an-mcp-pivot-table-when-the-total-is-right-but-the-cells-are-wrong-db1)
+- [How I Decide When Not to Use an LLM and Write Plain Code Instead - By Gopi Gugan](https://dev.to/gopigugan/how-i-decide-when-not-to-use-an-llm-and-write-plain-code-instead-by-gopi-gugan-1p78)
+- [Name the files before you process them: a SKU manifest for 1,000 product photos](https://dev.to/yurii_hres/name-the-files-before-you-process-them-a-sku-manifest-for-1000-product-photos-58fa)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
