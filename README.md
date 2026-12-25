@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [When an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge](https://dev.to/sandbaseai/when-an-ai-agent-phone-number-service-became-a-verification-code-shortcut-the-agentphone-china-57g0)
-- [Why 35% Markup Is Only 25.9% Margin: Building Zero-Login Trade Calculators in Static Astro](https://dev.to/fujiale/why-35-markup-is-only-259-margin-building-zero-login-trade-calculators-in-static-astro-130n)
-- [An Onboarding Agent&#39;s JSON Can Pass Schema and Still Skip the Model Grant](https://dev.to/devcpp_268/an-onboarding-agents-json-can-pass-schema-and-still-skip-the-model-grant-347b)
-- [Create a Signup CAPTCHA Widget Before Accepting Public Form Submissions: Server Boundary](https://dev.to/crimsonwave9361502/create-a-signup-captcha-widget-before-accepting-public-form-submissions-server-boundary-1e3f)
-- [Auditing HTTP Security Headers and TLS Certificates in CI with Node.js](https://dev.to/robert_screenshotrender/auditing-http-security-headers-and-tls-certificates-in-ci-with-nodejs-3m9c)
+- [I compared 11 AI subscriptions against API pay-as-you-go — here&#39;s the exact break-even math](https://dev.to/siuk94/i-compared-11-ai-subscriptions-against-api-pay-as-you-go-heres-the-exact-break-even-math-3c15)
+- [Build a percentile table from a huge CSV in plain Python](https://dev.to/zohaib_umar/build-a-percentile-table-from-a-huge-csv-in-plain-python-233n)
+- [Android 17 December Update Hits Phones](https://dev.to/fixstandards/android-17-december-update-hits-phones-2b42)
+- [AirDrop flaw let a PDF open even with Contacts Only on](https://dev.to/fixstandards/airdrop-flaw-let-a-pdf-open-even-with-contacts-only-on-5g8n)
+- [The 10 pages AI assistants cite most for local lead tools are all written by vendors &lpar;we are 4 of them&rpar;](https://dev.to/voygr/the-10-pages-ai-assistants-cite-most-for-local-lead-tools-are-all-written-by-vendors-we-are-4-of-44p9)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
