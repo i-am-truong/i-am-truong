@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [How to run AI-generated HTML without trusting it](https://dev.to/vincent_39/how-to-run-ai-generated-html-without-trusting-it-4c5l)
-- [I built a cinematic colour grading editor for iPhone because CapCut mobile could not import my LUTs](https://dev.to/bukunmia_dev/i-built-a-cinematic-colour-grading-editor-for-iphone-because-capcut-mobile-could-not-import-my-luts-edk)
-- [Node.js Phone OTP Migration: Server-Side Ownership Checks That Stay Replaceable](https://dev.to/xandercross2748/nodejs-phone-otp-migration-server-side-ownership-checks-that-stay-replaceable-4dj1)
-- [Verification Is the Bottleneck: Why Our AI-Native Dev Environments Run on TiDB Branches](https://dev.to/ryantsuji/verification-is-the-bottleneck-why-our-ai-native-dev-environments-run-on-tidb-branches-2369)
-- [Why TCP 445 Filtering Is Not a Fix for CVE-2026-126983](https://dev.to/andreagomez/why-tcp-445-filtering-is-not-a-fix-for-cve-2026-126983-4d97)
+- [When an AI Agent Phone Number Service Became a Verification-Code Shortcut: The AgentPhone China Surge](https://dev.to/sandbaseai/when-an-ai-agent-phone-number-service-became-a-verification-code-shortcut-the-agentphone-china-57g0)
+- [Why 35% Markup Is Only 25.9% Margin: Building Zero-Login Trade Calculators in Static Astro](https://dev.to/fujiale/why-35-markup-is-only-259-margin-building-zero-login-trade-calculators-in-static-astro-130n)
+- [An Onboarding Agent&#39;s JSON Can Pass Schema and Still Skip the Model Grant](https://dev.to/devcpp_268/an-onboarding-agents-json-can-pass-schema-and-still-skip-the-model-grant-347b)
+- [Create a Signup CAPTCHA Widget Before Accepting Public Form Submissions: Server Boundary](https://dev.to/crimsonwave9361502/create-a-signup-captcha-widget-before-accepting-public-form-submissions-server-boundary-1e3f)
+- [Auditing HTTP Security Headers and TLS Certificates in CI with Node.js](https://dev.to/robert_screenshotrender/auditing-http-security-headers-and-tls-certificates-in-ci-with-nodejs-3m9c)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
