@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [One Twig template, a different email for every customer](https://dev.to/typefoundry/one-twig-template-a-different-email-for-every-customer-1h8h)
-- [3 Debugging Habits That Fix Most Agent Failures](https://dev.to/golflover2023/3-debugging-habits-that-fix-most-agent-failures-mfk)
-- [Ein PostToolUse-Hook für Claude Code, der fehlende Menüeinträge auf einer osFoundry-Website findet](https://dev.to/bbt-de/ein-posttooluse-hook-fur-claude-code-der-fehlende-menueintrage-auf-einer-osfoundry-website-findet-4617)
-- [MonkeyAI Access: What a Model Editor Screenshot Cannot Prove](https://dev.to/bytepro_2631/monkeyai-access-what-a-model-editor-screenshot-cannot-prove-4el)
-- [A client wants net 60. Here is the number to put in the quote](https://dev.to/yahyayeager/a-client-wants-net-60-here-is-the-number-to-put-in-the-quote-57od)
+- [Bitbucket Deleted Years-Old Repos Without Warning: How to Back Yours Up](https://dev.to/alanwest/bitbucket-deleted-years-old-repos-without-warning-how-to-back-yours-up-15h6)
+- [Lookup and Formatting Should Be Separate &lpar;A Citation Lesson&rpar;](https://dev.to/disankyo/lookup-and-formatting-should-be-separate-a-citation-lesson-hon)
+- [The agent read a passing test, then said it never ran](https://dev.to/darkfulqy/the-agent-read-a-passing-test-then-said-it-never-ran-3ddh)
+- [I quick-formatted a FAT32 card and ran PhotoRec: what came back, megabyte by megabyte](https://dev.to/ricco020/i-quick-formatted-a-fat32-card-and-ran-photorec-what-came-back-megabyte-by-megabyte-1obn)
+- [Moving Chat Completions, Anthropic Messages, Responses and media tasks to one AI gateway](https://dev.to/emerald1977/moving-chat-completions-anthropic-messages-responses-and-media-tasks-to-one-ai-gateway-3mo9)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
