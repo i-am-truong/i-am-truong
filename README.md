@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [I built TableSnap: a tiny browser tool to turn messy HTML &amp; CSV tables into clean JSON and Google Sheets](https://dev.to/salah_bou/i-built-tablesnap-a-tiny-browser-tool-to-turn-messy-html-csv-tables-into-clean-json-and-google-3ccn)
-- [Fail-Closed AI Guardrails &amp; LegalOps Architecture: Inside All 11 JurisTech Vaults + Live Benchmarks](https://dev.to/juristechsolutions/fail-closed-ai-guardrails-legalops-architecture-inside-all-11-juristech-vaults-live-benchmarks-4gcp)
-- [AI Captions in a Social Media Scheduler: A Python Gate That Blocks Prices and Dates the Brief Never Gave](https://dev.to/danidiemzy/ai-captions-in-a-social-media-scheduler-a-python-gate-that-blocks-prices-and-dates-the-brief-never-2lj7)
-- [Doraemon: A Magical World That Tries to Look Scientific](https://dev.to/sumit0rn/doraemon-a-magical-world-that-tries-to-look-scientific-1i1b)
-- [What Can Google Apps Script Do in Google Sheets?](https://dev.to/biznel/what-can-google-apps-script-do-in-google-sheets-imp)
+- [Your Coding Agent&#39;s &quot;Don&#39;t Ask Again&quot; Can Save a Password in the Repo](https://dev.to/toolpotion/your-coding-agents-dont-ask-again-can-save-a-password-in-the-repo-2p0b)
+- [How Tenant Custom Domain Inspection Works During Onboarding Explained](https://dev.to/engelbertpierce7942/how-tenant-custom-domain-inspection-works-during-onboarding-explained-2alk)
+- [user_ids Maps to memberIds: Check the Model Editor Before You Escalate](https://dev.to/apppro_5726/userids-maps-to-memberids-check-the-model-editor-before-you-escalate-43ao)
+- [Google Play Won&#39;t Publish Your App Until 12 Strangers Use It for 14 Days](https://dev.to/scriptmasterlabs01/google-play-wont-publish-your-app-until-12-strangers-use-it-for-14-days-fe)
+- [Discord Community Year-in-Review &amp; Engagement Benchmarks 2027 &lpar;Zero-PII&rpar;](https://dev.to/rj_70/discord-community-year-in-review-engagement-benchmarks-2027-zero-pii-2dh8)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
