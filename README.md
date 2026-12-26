@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Bitbucket Deleted Years-Old Repos Without Warning: How to Back Yours Up](https://dev.to/alanwest/bitbucket-deleted-years-old-repos-without-warning-how-to-back-yours-up-15h6)
-- [Lookup and Formatting Should Be Separate &lpar;A Citation Lesson&rpar;](https://dev.to/disankyo/lookup-and-formatting-should-be-separate-a-citation-lesson-hon)
-- [The agent read a passing test, then said it never ran](https://dev.to/darkfulqy/the-agent-read-a-passing-test-then-said-it-never-ran-3ddh)
-- [I quick-formatted a FAT32 card and ran PhotoRec: what came back, megabyte by megabyte](https://dev.to/ricco020/i-quick-formatted-a-fat32-card-and-ran-photorec-what-came-back-megabyte-by-megabyte-1obn)
-- [Moving Chat Completions, Anthropic Messages, Responses and media tasks to one AI gateway](https://dev.to/emerald1977/moving-chat-completions-anthropic-messages-responses-and-media-tasks-to-one-ai-gateway-3mo9)
+- [I built TableSnap: a tiny browser tool to turn messy HTML &amp; CSV tables into clean JSON and Google Sheets](https://dev.to/salah_bou/i-built-tablesnap-a-tiny-browser-tool-to-turn-messy-html-csv-tables-into-clean-json-and-google-3ccn)
+- [Fail-Closed AI Guardrails &amp; LegalOps Architecture: Inside All 11 JurisTech Vaults + Live Benchmarks](https://dev.to/juristechsolutions/fail-closed-ai-guardrails-legalops-architecture-inside-all-11-juristech-vaults-live-benchmarks-4gcp)
+- [AI Captions in a Social Media Scheduler: A Python Gate That Blocks Prices and Dates the Brief Never Gave](https://dev.to/danidiemzy/ai-captions-in-a-social-media-scheduler-a-python-gate-that-blocks-prices-and-dates-the-brief-never-2lj7)
+- [Doraemon: A Magical World That Tries to Look Scientific](https://dev.to/sumit0rn/doraemon-a-magical-world-that-tries-to-look-scientific-1i1b)
+- [What Can Google Apps Script Do in Google Sheets?](https://dev.to/biznel/what-can-google-apps-script-do-in-google-sheets-imp)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
