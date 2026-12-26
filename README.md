@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [De XML CFDI 4.0 a Excel: cómo convertir un lote de facturas y auditarlo con Node.js](https://dev.to/carlosanayaruiz/de-xml-cfdi-40-a-excel-como-convertir-un-lote-de-facturas-y-auditarlo-con-nodejs-312)
-- [Zero-Downtime Asynchronous State Synchronization in Distributed AI Systems](https://dev.to/aman179102/zero-downtime-asynchronous-state-synchronization-in-distributed-ai-systems-48ce)
-- [Gemini Decision 2: A $0.10 Judge for Your RAG Evals?](https://dev.to/shipsoloai/gemini-decision-2-a-010-judge-for-your-rag-evals-1aci)
-- [两条相同的 og:title，为什么用集合检查会漏报？](https://dev.to/brown_27/liang-tiao-xiang-tong-de-ogtitlewei-shi-yao-yong-ji-he-jian-cha-hui-lou-bao--18p7)
-- [osFoundry में Claude Code और Codex CLI को worker के रूप में चलाना, और किसे कौन सा काम देना है](https://dev.to/bbt-hi/osfoundry-men-claude-code-aur-codex-cli-ko-worker-ke-ruup-men-claanaa-aur-kise-kaun-saa-kaam-denaa-hai-51c1)
+- [One Twig template, a different email for every customer](https://dev.to/typefoundry/one-twig-template-a-different-email-for-every-customer-1h8h)
+- [3 Debugging Habits That Fix Most Agent Failures](https://dev.to/golflover2023/3-debugging-habits-that-fix-most-agent-failures-mfk)
+- [Ein PostToolUse-Hook für Claude Code, der fehlende Menüeinträge auf einer osFoundry-Website findet](https://dev.to/bbt-de/ein-posttooluse-hook-fur-claude-code-der-fehlende-menueintrage-auf-einer-osfoundry-website-findet-4617)
+- [MonkeyAI Access: What a Model Editor Screenshot Cannot Prove](https://dev.to/bytepro_2631/monkeyai-access-what-a-model-editor-screenshot-cannot-prove-4el)
+- [A client wants net 60. Here is the number to put in the quote](https://dev.to/yahyayeager/a-client-wants-net-60-here-is-the-number-to-put-in-the-quote-57od)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
