@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [current_setting&lpar;&rpar;::uuid fails only after SET LOCAL: the setting comes back as an empty string, not NULL](https://dev.to/mer_go_2e02357bc2e0ccdaf3/currentsettinguuid-fails-only-after-set-local-the-setting-comes-back-as-an-empty-string-not-3oj9)
-- [What GitHub&#39;s Staged npm Publishing Plans Change for Monorepo CI/CD](https://dev.to/mango7777/what-githubs-staged-npm-publishing-plans-change-for-monorepo-cicd-4pf4)
-- [Testing an MCP pivot table when the total is right but the cells are wrong](https://dev.to/serverside_pivot/testing-an-mcp-pivot-table-when-the-total-is-right-but-the-cells-are-wrong-db1)
-- [How I Decide When Not to Use an LLM and Write Plain Code Instead - By Gopi Gugan](https://dev.to/gopigugan/how-i-decide-when-not-to-use-an-llm-and-write-plain-code-instead-by-gopi-gugan-1p78)
-- [Name the files before you process them: a SKU manifest for 1,000 product photos](https://dev.to/yurii_hres/name-the-files-before-you-process-them-a-sku-manifest-for-1000-product-photos-58fa)
+- [De XML CFDI 4.0 a Excel: cómo convertir un lote de facturas y auditarlo con Node.js](https://dev.to/carlosanayaruiz/de-xml-cfdi-40-a-excel-como-convertir-un-lote-de-facturas-y-auditarlo-con-nodejs-312)
+- [Zero-Downtime Asynchronous State Synchronization in Distributed AI Systems](https://dev.to/aman179102/zero-downtime-asynchronous-state-synchronization-in-distributed-ai-systems-48ce)
+- [Gemini Decision 2: A $0.10 Judge for Your RAG Evals?](https://dev.to/shipsoloai/gemini-decision-2-a-010-judge-for-your-rag-evals-1aci)
+- [两条相同的 og:title，为什么用集合检查会漏报？](https://dev.to/brown_27/liang-tiao-xiang-tong-de-ogtitlewei-shi-yao-yong-ji-he-jian-cha-hui-lou-bao--18p7)
+- [osFoundry में Claude Code और Codex CLI को worker के रूप में चलाना, और किसे कौन सा काम देना है](https://dev.to/bbt-hi/osfoundry-men-claude-code-aur-codex-cli-ko-worker-ke-ruup-men-claanaa-aur-kise-kaun-saa-kaam-denaa-hai-51c1)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
