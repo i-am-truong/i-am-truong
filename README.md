@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Your dictionary is a port, not a product](https://dev.to/danielenglish1996/your-dictionary-is-a-port-not-a-product-4hfk)
-- [The Visitor Never Said &quot;Red Star&quot; and Still Got the Umbrella](https://dev.to/luan-sudo/the-visitor-never-said-red-star-and-still-got-the-umbrella-15ck)
-- [Reconciling Stripe Payouts Against Bank Deposits with Python: Fees, Refunds and Timing Gaps](https://dev.to/jessdevtools/reconciling-stripe-payouts-against-bank-deposits-with-python-fees-refunds-and-timing-gaps-19j6)
-- [Excel #SPILL! Error: 7 Causes and the Fix for Each &lpar;FILTER, UNIQUE, VLOOKUP&rpar;](https://dev.to/worktoolkitlab/excel-spill-error-7-causes-and-the-fix-for-each-filter-unique-vlookup-joc)
-- [Why .env and node_modules are missing in a Claude Code worktree, and the osFoundry setup file that adds them](https://dev.to/bbt_c84feb0f535/why-env-and-nodemodules-are-missing-in-a-claude-code-worktree-and-the-osfoundry-setup-file-that-45kh)
+- [GitHub Copilot for Writing? Here&#39;s the Mac Equivalent](https://dev.to/rudratosh/github-copilot-for-writing-heres-the-mac-equivalent-2g8l)
+- [Vex 0.3 is out: automatic memory, an HTTP server, WebSockets and async tasks](https://dev.to/anwar_nairi/vex-03-is-out-automatic-memory-an-http-server-websockets-and-async-tasks-2a0c)
+- [How Anthropic&#39;s Claude Ship Reviews, Fixes, and Approves Pull Requests](https://dev.to/mango7777/how-anthropics-claude-ship-reviews-fixes-and-approves-pull-requests-3ag7)
+- [A transit router in plain Python, load-tested on App Platform](https://dev.to/remdore/a-transit-router-in-plain-python-load-tested-on-app-platform-2cpm)
+- [OrderBy&lpar;&rpar;.First&lpar;&rpar; Never Sorted. Skip&lpar;1&rpar; Cost Me 2 MB.](https://dev.to/ssukhpinder/orderbyfirst-never-sorted-skip1-cost-me-2-mb-1hn9)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
