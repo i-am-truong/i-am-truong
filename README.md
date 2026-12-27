@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [GitHub Copilot for Writing? Here&#39;s the Mac Equivalent](https://dev.to/rudratosh/github-copilot-for-writing-heres-the-mac-equivalent-2g8l)
-- [Vex 0.3 is out: automatic memory, an HTTP server, WebSockets and async tasks](https://dev.to/anwar_nairi/vex-03-is-out-automatic-memory-an-http-server-websockets-and-async-tasks-2a0c)
-- [How Anthropic&#39;s Claude Ship Reviews, Fixes, and Approves Pull Requests](https://dev.to/mango7777/how-anthropics-claude-ship-reviews-fixes-and-approves-pull-requests-3ag7)
-- [A transit router in plain Python, load-tested on App Platform](https://dev.to/remdore/a-transit-router-in-plain-python-load-tested-on-app-platform-2cpm)
-- [OrderBy&lpar;&rpar;.First&lpar;&rpar; Never Sorted. Skip&lpar;1&rpar; Cost Me 2 MB.](https://dev.to/ssukhpinder/orderbyfirst-never-sorted-skip1-cost-me-2-mb-1hn9)
+- [Agent Costs Are Quadratic: Cache Routing Cut My Bill 88.9%](https://dev.to/aipulse_66/agent-costs-are-quadratic-cache-routing-cut-my-bill-889-1p89)
+- [Understanding Trap Handling in RISC-V](https://dev.to/harutokato/understanding-trap-handling-in-risc-v-39li)
+- [Building Model Redundancy: Multi-LLM Routing](https://dev.to/ganeshjoshi/building-model-redundancy-multi-llm-routing-1d33)
+- [Parsing Multi-Column Bank Statement PDFs Client-Side in JavaScript &lpar;PDF.js + Integer-Cent Balance Checks&rpar;](https://dev.to/lessworkapps/parsing-multi-column-bank-statement-pdfs-client-side-in-javascript-pdfjs-integer-cent-balance-4klm)
+- [Orlando Health ties hospital IT outage to the Artex AI attack tool](https://dev.to/strongthium/orlando-health-ties-hospital-it-outage-to-the-artex-ai-attack-tool-d0c)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
