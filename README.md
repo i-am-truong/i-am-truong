@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Agent Costs Are Quadratic: Cache Routing Cut My Bill 88.9%](https://dev.to/aipulse_66/agent-costs-are-quadratic-cache-routing-cut-my-bill-889-1p89)
-- [Understanding Trap Handling in RISC-V](https://dev.to/harutokato/understanding-trap-handling-in-risc-v-39li)
-- [Building Model Redundancy: Multi-LLM Routing](https://dev.to/ganeshjoshi/building-model-redundancy-multi-llm-routing-1d33)
-- [Parsing Multi-Column Bank Statement PDFs Client-Side in JavaScript &lpar;PDF.js + Integer-Cent Balance Checks&rpar;](https://dev.to/lessworkapps/parsing-multi-column-bank-statement-pdfs-client-side-in-javascript-pdfjs-integer-cent-balance-4klm)
-- [Orlando Health ties hospital IT outage to the Artex AI attack tool](https://dev.to/strongthium/orlando-health-ties-hospital-it-outage-to-the-artex-ai-attack-tool-d0c)
+- [7 errores comunes con Project Reactor y Spring WebFlux: cómo detectarlos y corregirlos](https://dev.to/ivan_suchan_300d5c23df447/7-errores-comunes-con-project-reactor-y-spring-webflux-como-detectarlos-y-corregirlos-4nj9)
+- [Inspecting Channel Presence for Collaborative App Authorization and Reconnect State](https://dev.to/jensencole5829/inspecting-channel-presence-for-collaborative-app-authorization-and-reconnect-state-4g6)
+- [Delivery Guarantees for Managed Queue Retries in Failed Node.js Shipment Fan-Out &lpar;DLQ&rpar;](https://dev.to/quentinbarrett5281/delivery-guarantees-for-managed-queue-retries-in-failed-nodejs-shipment-fan-out-dlq-24be)
+- [Meet Mortada Frank Walter &lpar;Developer Mortada&rpar;: Building Sabouna AI and 41 Engineering Labs in Public](https://dev.to/murtazaomr/meet-mortada-frank-walter-developer-mortada-building-sabouna-ai-and-41-engineering-labs-in-public-1h7i)
+- [Retire an Unused Transactional Email Template Without Breaking a Background Worker in 2026](https://dev.to/paxtonshaw1459/retire-an-unused-transactional-email-template-without-breaking-a-background-worker-in-2026-4he8)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
