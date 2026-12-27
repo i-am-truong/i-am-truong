@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Your Coding Agent&#39;s &quot;Don&#39;t Ask Again&quot; Can Save a Password in the Repo](https://dev.to/toolpotion/your-coding-agents-dont-ask-again-can-save-a-password-in-the-repo-2p0b)
-- [How Tenant Custom Domain Inspection Works During Onboarding Explained](https://dev.to/engelbertpierce7942/how-tenant-custom-domain-inspection-works-during-onboarding-explained-2alk)
-- [user_ids Maps to memberIds: Check the Model Editor Before You Escalate](https://dev.to/apppro_5726/userids-maps-to-memberids-check-the-model-editor-before-you-escalate-43ao)
-- [Google Play Won&#39;t Publish Your App Until 12 Strangers Use It for 14 Days](https://dev.to/scriptmasterlabs01/google-play-wont-publish-your-app-until-12-strangers-use-it-for-14-days-fe)
-- [Discord Community Year-in-Review &amp; Engagement Benchmarks 2027 &lpar;Zero-PII&rpar;](https://dev.to/rj_70/discord-community-year-in-review-engagement-benchmarks-2027-zero-pii-2dh8)
+- [Your dictionary is a port, not a product](https://dev.to/danielenglish1996/your-dictionary-is-a-port-not-a-product-4hfk)
+- [The Visitor Never Said &quot;Red Star&quot; and Still Got the Umbrella](https://dev.to/luan-sudo/the-visitor-never-said-red-star-and-still-got-the-umbrella-15ck)
+- [Reconciling Stripe Payouts Against Bank Deposits with Python: Fees, Refunds and Timing Gaps](https://dev.to/jessdevtools/reconciling-stripe-payouts-against-bank-deposits-with-python-fees-refunds-and-timing-gaps-19j6)
+- [Excel #SPILL! Error: 7 Causes and the Fix for Each &lpar;FILTER, UNIQUE, VLOOKUP&rpar;](https://dev.to/worktoolkitlab/excel-spill-error-7-causes-and-the-fix-for-each-filter-unique-vlookup-joc)
+- [Why .env and node_modules are missing in a Claude Code worktree, and the osFoundry setup file that adds them](https://dev.to/bbt_c84feb0f535/why-env-and-nodemodules-are-missing-in-a-claude-code-worktree-and-the-osfoundry-setup-file-that-45kh)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
