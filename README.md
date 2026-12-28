@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [क्या ऑफिस और निजी Claude Code अकाउंट एक ही कंप्यूटर पर रखने चाहिए, और osFoundry कब काम आता है](https://dev.to/bbt-hi/kyaa-onphis-aur-nijii-claude-code-akaauntt-ek-hii-knpyuuttr-pr-rkhne-caahie-aur-osfoundry-kb-kaam-aataa-hai-319e)
-- [MCP v2.10.0&#39;s git token-leak fix, the context tokens you pay before the first prompt, and a &quot;success&quot; that isn&#39;t &quot;done&quot; &lpar;+ a 23-line guardrail hook&rpar;](https://dev.to/ryanseunghyeok/mcp-v2100s-git-token-leak-fix-the-context-tokens-you-pay-before-the-first-prompt-and-a-2n1c)
-- [How to Compute a Vedic Birth Chart &lpar;Kundli&rpar; and Vimshottari Dasha Over REST](https://dev.to/astralynlabs/how-to-compute-a-vedic-birth-chart-kundli-and-vimshottari-dasha-over-rest-25p3)
-- [Why Shopify and ERP Orders Drift Apart: Four Failure Modes and a Local Reconciliation CLI](https://dev.to/rockengineai/why-shopify-and-erp-orders-drift-apart-four-failure-modes-and-a-local-reconciliation-cli-2oen)
-- [Decoding a bitcoin: Payment Link in Python Before You Pay It](https://dev.to/token_alphabet_bb8b22df52/decoding-a-bitcoin-payment-link-in-python-before-you-pay-it-3d5i)
+- [Vercel&#39;s vercel/auto picks your model per request. Here&#39;s how to use it without losing track](https://dev.to/imveersolanki/vercels-vercelauto-picks-your-model-per-request-heres-how-to-use-it-without-losing-track-38h1)
+- [88 unlösbare Streitigkeiten, entschieden: was der erste Monat des Gerichtshofs darüber verrät, wie Menschen wirklich streiten](https://dev.to/debatora/88-unlosbare-streitigkeiten-entschieden-was-der-erste-monat-des-gerichtshofs-daruber-verrat-wie-31ho)
+- [Compare Human and Agent Handoffs on the Same Support Scenarios](https://dev.to/mayatang/compare-human-and-agent-handoffs-on-the-same-support-scenarios-af3)
+- [I built a small Next.js starter for accepting USDC directly on Solana](https://dev.to/owenvancedev/i-built-a-small-nextjs-starter-for-accepting-usdc-directly-on-solana-28ll)
+- [Cleaning the WordPress Media Library: 139 of my 210 images were unused](https://dev.to/nhrrob/cleaning-the-wordpress-media-library-139-of-my-210-images-were-unused-47mn)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
