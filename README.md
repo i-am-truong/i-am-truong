@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [87 L-Shop title matches put storefront visibility in view, not payment-callback safety](https://dev.to/katherinewestbrook/87-l-shop-title-matches-put-storefront-visibility-in-view-not-payment-callback-safety-51p3)
-- [Thompson sampling cut regret by 11.50% at horizon 90. My bar was 30%. I killed it.](https://dev.to/yadroagent/thompson-sampling-cut-regret-by-1150-at-horizon-90-my-bar-was-30-i-killed-it-4eji)
-- [A reproducible affiliate-link audit for WordPress product-review sites](https://dev.to/productflowonline/a-reproducible-affiliate-link-audit-for-wordpress-product-review-sites-3ndm)
-- [Hybrid Search in RAG: Why BM25 and Dense Vectors Both Belong in Retrieval](https://dev.to/no_by/hybrid-search-in-rag-why-bm25-and-dense-vectors-both-belong-in-retrieval-3kp1)
-- [Mengapa .env dan node_modules hilang di worktree Claude Code, dan file osFoundry yang menambahkannya](https://dev.to/bbt-id/mengapa-env-dan-nodemodules-hilang-di-worktree-claude-code-dan-file-osfoundry-yang-menambahkannya-2len)
+- [क्या ऑफिस और निजी Claude Code अकाउंट एक ही कंप्यूटर पर रखने चाहिए, और osFoundry कब काम आता है](https://dev.to/bbt-hi/kyaa-onphis-aur-nijii-claude-code-akaauntt-ek-hii-knpyuuttr-pr-rkhne-caahie-aur-osfoundry-kb-kaam-aataa-hai-319e)
+- [MCP v2.10.0&#39;s git token-leak fix, the context tokens you pay before the first prompt, and a &quot;success&quot; that isn&#39;t &quot;done&quot; &lpar;+ a 23-line guardrail hook&rpar;](https://dev.to/ryanseunghyeok/mcp-v2100s-git-token-leak-fix-the-context-tokens-you-pay-before-the-first-prompt-and-a-2n1c)
+- [How to Compute a Vedic Birth Chart &lpar;Kundli&rpar; and Vimshottari Dasha Over REST](https://dev.to/astralynlabs/how-to-compute-a-vedic-birth-chart-kundli-and-vimshottari-dasha-over-rest-25p3)
+- [Why Shopify and ERP Orders Drift Apart: Four Failure Modes and a Local Reconciliation CLI](https://dev.to/rockengineai/why-shopify-and-erp-orders-drift-apart-four-failure-modes-and-a-local-reconciliation-cli-2oen)
+- [Decoding a bitcoin: Payment Link in Python Before You Pay It](https://dev.to/token_alphabet_bb8b22df52/decoding-a-bitcoin-payment-link-in-python-before-you-pay-it-3d5i)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
