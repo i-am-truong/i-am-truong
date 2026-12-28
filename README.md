@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [7 errores comunes con Project Reactor y Spring WebFlux: cómo detectarlos y corregirlos](https://dev.to/ivan_suchan_300d5c23df447/7-errores-comunes-con-project-reactor-y-spring-webflux-como-detectarlos-y-corregirlos-4nj9)
-- [Inspecting Channel Presence for Collaborative App Authorization and Reconnect State](https://dev.to/jensencole5829/inspecting-channel-presence-for-collaborative-app-authorization-and-reconnect-state-4g6)
-- [Delivery Guarantees for Managed Queue Retries in Failed Node.js Shipment Fan-Out &lpar;DLQ&rpar;](https://dev.to/quentinbarrett5281/delivery-guarantees-for-managed-queue-retries-in-failed-nodejs-shipment-fan-out-dlq-24be)
-- [Meet Mortada Frank Walter &lpar;Developer Mortada&rpar;: Building Sabouna AI and 41 Engineering Labs in Public](https://dev.to/murtazaomr/meet-mortada-frank-walter-developer-mortada-building-sabouna-ai-and-41-engineering-labs-in-public-1h7i)
-- [Retire an Unused Transactional Email Template Without Breaking a Background Worker in 2026](https://dev.to/paxtonshaw1459/retire-an-unused-transactional-email-template-without-breaking-a-background-worker-in-2026-4he8)
+- [87 L-Shop title matches put storefront visibility in view, not payment-callback safety](https://dev.to/katherinewestbrook/87-l-shop-title-matches-put-storefront-visibility-in-view-not-payment-callback-safety-51p3)
+- [Thompson sampling cut regret by 11.50% at horizon 90. My bar was 30%. I killed it.](https://dev.to/yadroagent/thompson-sampling-cut-regret-by-1150-at-horizon-90-my-bar-was-30-i-killed-it-4eji)
+- [A reproducible affiliate-link audit for WordPress product-review sites](https://dev.to/productflowonline/a-reproducible-affiliate-link-audit-for-wordpress-product-review-sites-3ndm)
+- [Hybrid Search in RAG: Why BM25 and Dense Vectors Both Belong in Retrieval](https://dev.to/no_by/hybrid-search-in-rag-why-bm25-and-dense-vectors-both-belong-in-retrieval-3kp1)
+- [Mengapa .env dan node_modules hilang di worktree Claude Code, dan file osFoundry yang menambahkannya](https://dev.to/bbt-id/mengapa-env-dan-nodemodules-hilang-di-worktree-claude-code-dan-file-osfoundry-yang-menambahkannya-2len)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
