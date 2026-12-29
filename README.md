@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Lotti e seriali: la tracciabilità si prova prima del richiamo](https://dev.to/ivanmunao/lotti-e-seriali-la-tracciabilita-si-prova-prima-del-richiamo-87j)
-- [I Built an Experimental Cybersecurity Reverse Proxy in Go Meet CobraPreta](https://dev.to/sileybatista89/i-built-an-experimental-cybersecurity-reverse-proxy-in-go-meet-cobrapreta-1kbj)
-- [Building a Zero-Upload Photo Motion Preview with HTML5 Canvas and MediaRecorder](https://dev.to/kivovideo/building-a-zero-upload-photo-motion-preview-with-html5-canvas-and-mediarecorder-2fda)
-- [Cyber Resilience Act &lpar;CRA&rpar; e RED art. 3.3: guida pragmatica per team R&amp;D e firmware](https://dev.to/danspado/cyber-resilience-act-cra-e-red-art-33-guida-pragmatica-per-team-rd-e-firmware-3pa0)
-- [Getting Started with MongoDB: A Beginner&#39;s Guide to Databases](https://dev.to/tanya_chauhan/getting-started-with-mongodb-a-beginners-guide-to-databases-1cpo)
+- [Exit codes, /fail pings and grace periods for cron monitoring](https://dev.to/dev_mate/exit-codes-fail-pings-and-grace-periods-for-cron-monitoring-343a)
+- [Remove One Member from a Model Grant Without Editing Group IDs](https://dev.to/nadiahassan694/remove-one-member-from-a-model-grant-without-editing-group-ids-16io)
+- [Check the direction of Mann-Whitney U in R with nine comparisons](https://dev.to/celeus/check-the-direction-of-mann-whitney-u-in-r-with-nine-comparisons-40p4)
+- [Billing Filters: Hand-Intersect Category and Entry-Type Selections](https://dev.to/annabianchi948/billing-filters-hand-intersect-category-and-entry-type-selections-1lmk)
+- [Florida’s AI Rules for Schools and State Colleges: Start with a Tool List](https://dev.to/thealgodev/floridas-ai-rules-for-schools-and-state-colleges-start-with-a-tool-list-4ifp)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
