@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [AdalFlow&#39;s PyPI backdoor keeps running after pip uninstall](https://dev.to/strongthium/adalflows-pypi-backdoor-keeps-running-after-pip-uninstall-41no)
-- [Cómo revisar los cambios de Codex archivo por archivo en osFoundry cuando tienes ediciones sin guardar](https://dev.to/bbt-es/como-revisar-los-cambios-de-codex-archivo-por-archivo-en-osfoundry-cuando-tienes-ediciones-sin-i2l)
-- [Comparing 5 Local macOS Dev Stacks for PHP 8.6 &amp; Laravel &lpar;Herd, Docker Sail, Valet, MAMP Pro, Stratos&rpar;](https://dev.to/stratos_mac/comparing-5-local-macos-dev-stacks-for-php-86-laravel-herd-docker-sail-valet-mamp-pro-1igi)
-- [How do you build a reliable receiver for GoHighLevel workflow webhooks?](https://dev.to/highlevel_automationteam_/how-do-you-build-a-reliable-receiver-for-gohighlevel-workflow-webhooks-3pe2)
-- [What do you think about AI and Philosophy does it make sense?](https://dev.to/edvanceinnovators/what-do-you-think-about-ai-and-philosophy-does-it-make-sense-4acn)
+- [Lotti e seriali: la tracciabilità si prova prima del richiamo](https://dev.to/ivanmunao/lotti-e-seriali-la-tracciabilita-si-prova-prima-del-richiamo-87j)
+- [I Built an Experimental Cybersecurity Reverse Proxy in Go Meet CobraPreta](https://dev.to/sileybatista89/i-built-an-experimental-cybersecurity-reverse-proxy-in-go-meet-cobrapreta-1kbj)
+- [Building a Zero-Upload Photo Motion Preview with HTML5 Canvas and MediaRecorder](https://dev.to/kivovideo/building-a-zero-upload-photo-motion-preview-with-html5-canvas-and-mediarecorder-2fda)
+- [Cyber Resilience Act &lpar;CRA&rpar; e RED art. 3.3: guida pragmatica per team R&amp;D e firmware](https://dev.to/danspado/cyber-resilience-act-cra-e-red-art-33-guida-pragmatica-per-team-rd-e-firmware-3pa0)
+- [Getting Started with MongoDB: A Beginner&#39;s Guide to Databases](https://dev.to/tanya_chauhan/getting-started-with-mongodb-a-beginners-guide-to-databases-1cpo)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
