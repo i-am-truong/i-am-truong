@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Vercel&#39;s vercel/auto picks your model per request. Here&#39;s how to use it without losing track](https://dev.to/imveersolanki/vercels-vercelauto-picks-your-model-per-request-heres-how-to-use-it-without-losing-track-38h1)
-- [88 unlösbare Streitigkeiten, entschieden: was der erste Monat des Gerichtshofs darüber verrät, wie Menschen wirklich streiten](https://dev.to/debatora/88-unlosbare-streitigkeiten-entschieden-was-der-erste-monat-des-gerichtshofs-daruber-verrat-wie-31ho)
-- [Compare Human and Agent Handoffs on the Same Support Scenarios](https://dev.to/mayatang/compare-human-and-agent-handoffs-on-the-same-support-scenarios-af3)
-- [I built a small Next.js starter for accepting USDC directly on Solana](https://dev.to/owenvancedev/i-built-a-small-nextjs-starter-for-accepting-usdc-directly-on-solana-28ll)
-- [Cleaning the WordPress Media Library: 139 of my 210 images were unused](https://dev.to/nhrrob/cleaning-the-wordpress-media-library-139-of-my-210-images-were-unused-47mn)
+- [Planning for Multiple Languages on a Swiss Directory Site](https://dev.to/directorybuilder/planning-for-multiple-languages-on-a-swiss-directory-site-jmn)
+- [I made a game where four AIs try to find the human](https://dev.to/asadullahqadir1/i-made-a-game-where-four-ais-try-to-find-the-human-2ppc)
+- [Designing Typed Boundaries: Call Python engines in C#](https://dev.to/grantwatsondev/designing-typed-boundaries-call-python-engines-in-c-elg)
+- [完全比對還是讓 Claude 當評審，以及 osFoundry 的 Eval 要幾題分數才算數](https://dev.to/bbt-zh/wan-quan-bi-dui-huan-shi-rang-claude-dang-ping-shen-yi-ji-osfoundry-de-eval-yao-ji-ti-fen-shu-cai-suan-shu-32dl)
+- [We posted 3x a day for two weeks. Median views per post: 1.](https://dev.to/feelingsiq/we-posted-3x-a-day-for-two-weeks-median-views-per-post-1-23id)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
