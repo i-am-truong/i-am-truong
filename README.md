@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Planning for Multiple Languages on a Swiss Directory Site](https://dev.to/directorybuilder/planning-for-multiple-languages-on-a-swiss-directory-site-jmn)
-- [I made a game where four AIs try to find the human](https://dev.to/asadullahqadir1/i-made-a-game-where-four-ais-try-to-find-the-human-2ppc)
-- [Designing Typed Boundaries: Call Python engines in C#](https://dev.to/grantwatsondev/designing-typed-boundaries-call-python-engines-in-c-elg)
-- [完全比對還是讓 Claude 當評審，以及 osFoundry 的 Eval 要幾題分數才算數](https://dev.to/bbt-zh/wan-quan-bi-dui-huan-shi-rang-claude-dang-ping-shen-yi-ji-osfoundry-de-eval-yao-ji-ti-fen-shu-cai-suan-shu-32dl)
-- [We posted 3x a day for two weeks. Median views per post: 1.](https://dev.to/feelingsiq/we-posted-3x-a-day-for-two-weeks-median-views-per-post-1-23id)
+- [AdalFlow&#39;s PyPI backdoor keeps running after pip uninstall](https://dev.to/strongthium/adalflows-pypi-backdoor-keeps-running-after-pip-uninstall-41no)
+- [Cómo revisar los cambios de Codex archivo por archivo en osFoundry cuando tienes ediciones sin guardar](https://dev.to/bbt-es/como-revisar-los-cambios-de-codex-archivo-por-archivo-en-osfoundry-cuando-tienes-ediciones-sin-i2l)
+- [Comparing 5 Local macOS Dev Stacks for PHP 8.6 &amp; Laravel &lpar;Herd, Docker Sail, Valet, MAMP Pro, Stratos&rpar;](https://dev.to/stratos_mac/comparing-5-local-macos-dev-stacks-for-php-86-laravel-herd-docker-sail-valet-mamp-pro-1igi)
+- [How do you build a reliable receiver for GoHighLevel workflow webhooks?](https://dev.to/highlevel_automationteam_/how-do-you-build-a-reliable-receiver-for-gohighlevel-workflow-webhooks-3pe2)
+- [What do you think about AI and Philosophy does it make sense?](https://dev.to/edvanceinnovators/what-do-you-think-about-ai-and-philosophy-does-it-make-sense-4acn)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
