@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [A Law Has a Border](https://dev.to/rohitkashyap/a-law-has-a-border-3458)
-- [A Field Test Plan for Offline Inspection Apps &lpar;Use Airplane Mode&rpar;](https://dev.to/rachel_johnson/a-field-test-plan-for-offline-inspection-apps-use-airplane-mode-4np4)
-- [I Had 4 Database Apps Open Just to Fix One Bug. So I Built One App Instead.](https://dev.to/riaj03/i-had-4-database-apps-open-just-to-fix-one-bug-so-i-built-one-app-instead-1ooi)
-- [How to Track Spending Without Linking Your Bank &lpar;A Solo Developer&#39;s Checklist for Receipt-Scanning Budget Apps&rpar;](https://dev.to/boogios/how-to-track-spending-without-linking-your-bank-a-solo-developers-checklist-for-receipt-scanning-1m86)
-- [How to Put a Note on Your iPhone Lock Screen &lpar;A Solo Developer&#39;s Checklist for Widget Memo Apps&rpar;](https://dev.to/boogios/how-to-put-a-note-on-your-iphone-lock-screen-a-solo-developers-checklist-for-widget-memo-apps-38i9)
+- [Prompt injection in coding agents: repos, issues, and web pages as attack surface](https://dev.to/drew_60e8126e2de2f177050e/prompt-injection-in-coding-agents-repos-issues-and-web-pages-as-attack-surface-44kn)
+- [A Calm First Week With ChatGPT for Complete Beginners](https://dev.to/muhammadjunaid/a-calm-first-week-with-chatgpt-for-complete-beginners-2j9p)
+- [Auditing 6 Production Claude Models with 5 Open-Source Authenticity Suites &lpar;Real Data, SVGs &amp; Caveats&rpar;](https://dev.to/latentide/auditing-6-production-claude-models-with-5-open-source-authenticity-suites-real-data-svgs--3nn8)
+- [Your First SpiderFoot Scan: A Safer, Less Noisy Workflow](https://dev.to/helloabduljabbar/your-first-spiderfoot-scan-a-safer-less-noisy-workflow-80n)
+- [The fixed-window debounce counts two presses per press &lpar;200 simulated trials&rpar;](https://dev.to/breadboardnotes/the-fixed-window-debounce-counts-two-presses-per-press-200-simulated-trials-43hn)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
