@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [One source of truth for CLAUDE.md, Cursor rules and AGENTS.md: the format differences that cause drift](https://dev.to/tidybytetools/one-source-of-truth-for-claudemd-cursor-rules-and-agentsmd-the-format-differences-that-cause-3cf7)
-- [Building Zero-AI Automotive VLT Optical Calculators &amp; Interactive SVG Glass Previews in Vanilla JS](https://dev.to/yang_pan/building-zero-ai-automotive-vlt-optical-calculators-interactive-svg-glass-previews-in-vanilla-js-2dlc)
-- [Webpage to PDF in Python: a list of URLs into clean PDFs and one file with bookmarks](https://dev.to/andriyvk/webpage-to-pdf-in-python-a-list-of-urls-into-clean-pdfs-and-one-file-with-bookmarks-3ppd)
-- [How to Inspect Used RRU/BBU Boards Before Buying: A Depot Buyer Checklist](https://dev.to/boxintelecom/how-to-inspect-used-rrubbu-boards-before-buying-a-depot-buyer-checklist-1lla)
-- [Why 90% of Online Birth Chart Apps Drift by 40 Minutes &lpar;True Solar Time &amp; Equation of Time in TypeScript&rpar;](https://dev.to/oba_hertle/why-90-of-online-birth-chart-apps-drift-by-40-minutes-true-solar-time-equation-of-time-in-3lpo)
+- [A Law Has a Border](https://dev.to/rohitkashyap/a-law-has-a-border-3458)
+- [A Field Test Plan for Offline Inspection Apps &lpar;Use Airplane Mode&rpar;](https://dev.to/rachel_johnson/a-field-test-plan-for-offline-inspection-apps-use-airplane-mode-4np4)
+- [I Had 4 Database Apps Open Just to Fix One Bug. So I Built One App Instead.](https://dev.to/riaj03/i-had-4-database-apps-open-just-to-fix-one-bug-so-i-built-one-app-instead-1ooi)
+- [How to Track Spending Without Linking Your Bank &lpar;A Solo Developer&#39;s Checklist for Receipt-Scanning Budget Apps&rpar;](https://dev.to/boogios/how-to-track-spending-without-linking-your-bank-a-solo-developers-checklist-for-receipt-scanning-1m86)
+- [How to Put a Note on Your iPhone Lock Screen &lpar;A Solo Developer&#39;s Checklist for Widget Memo Apps&rpar;](https://dev.to/boogios/how-to-put-a-note-on-your-iphone-lock-screen-a-solo-developers-checklist-for-widget-memo-apps-38i9)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
