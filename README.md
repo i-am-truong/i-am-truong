@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Prompt injection in coding agents: repos, issues, and web pages as attack surface](https://dev.to/drew_60e8126e2de2f177050e/prompt-injection-in-coding-agents-repos-issues-and-web-pages-as-attack-surface-44kn)
-- [A Calm First Week With ChatGPT for Complete Beginners](https://dev.to/muhammadjunaid/a-calm-first-week-with-chatgpt-for-complete-beginners-2j9p)
-- [Auditing 6 Production Claude Models with 5 Open-Source Authenticity Suites &lpar;Real Data, SVGs &amp; Caveats&rpar;](https://dev.to/latentide/auditing-6-production-claude-models-with-5-open-source-authenticity-suites-real-data-svgs--3nn8)
-- [Your First SpiderFoot Scan: A Safer, Less Noisy Workflow](https://dev.to/helloabduljabbar/your-first-spiderfoot-scan-a-safer-less-noisy-workflow-80n)
-- [The fixed-window debounce counts two presses per press &lpar;200 simulated trials&rpar;](https://dev.to/breadboardnotes/the-fixed-window-debounce-counts-two-presses-per-press-200-simulated-trials-43hn)
+- [RAG Pipeline Utils v4.6.1: Wrong Policy Numbers and Failed Resumes](https://dev.to/devildev/rag-pipeline-utils-v461-wrong-policy-numbers-and-failed-resumes-47b8)
+- [How I tested 78 redirects with Python after moving my site](https://dev.to/fedor_sergeev/how-i-tested-78-redirects-with-python-after-moving-my-site-4kdg)
+- [Streaming Home NAS in Your Car Without Port Forwarding](https://dev.to/hakanu_/streaming-home-nas-in-your-car-without-port-forwarding-5c4p)
+- [30 Security &amp; QA Checks Before Shipping Any Vibe-Coded App](https://dev.to/northstarqastudio/30-security-qa-checks-before-shipping-any-vibe-coded-app-36g5)
+- [Qwen Code ships as a multi-model agent with IDE and browser plugins](https://dev.to/parasxagarwal/qwen-code-ships-as-a-multi-model-agent-with-ide-and-browser-plugins-4jf2)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
