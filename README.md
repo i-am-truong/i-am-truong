@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Exit codes, /fail pings and grace periods for cron monitoring](https://dev.to/dev_mate/exit-codes-fail-pings-and-grace-periods-for-cron-monitoring-343a)
-- [Remove One Member from a Model Grant Without Editing Group IDs](https://dev.to/nadiahassan694/remove-one-member-from-a-model-grant-without-editing-group-ids-16io)
-- [Check the direction of Mann-Whitney U in R with nine comparisons](https://dev.to/celeus/check-the-direction-of-mann-whitney-u-in-r-with-nine-comparisons-40p4)
-- [Billing Filters: Hand-Intersect Category and Entry-Type Selections](https://dev.to/annabianchi948/billing-filters-hand-intersect-category-and-entry-type-selections-1lmk)
-- [Florida’s AI Rules for Schools and State Colleges: Start with a Tool List](https://dev.to/thealgodev/floridas-ai-rules-for-schools-and-state-colleges-start-with-a-tool-list-4ifp)
+- [One source of truth for CLAUDE.md, Cursor rules and AGENTS.md: the format differences that cause drift](https://dev.to/tidybytetools/one-source-of-truth-for-claudemd-cursor-rules-and-agentsmd-the-format-differences-that-cause-3cf7)
+- [Building Zero-AI Automotive VLT Optical Calculators &amp; Interactive SVG Glass Previews in Vanilla JS](https://dev.to/yang_pan/building-zero-ai-automotive-vlt-optical-calculators-interactive-svg-glass-previews-in-vanilla-js-2dlc)
+- [Webpage to PDF in Python: a list of URLs into clean PDFs and one file with bookmarks](https://dev.to/andriyvk/webpage-to-pdf-in-python-a-list-of-urls-into-clean-pdfs-and-one-file-with-bookmarks-3ppd)
+- [How to Inspect Used RRU/BBU Boards Before Buying: A Depot Buyer Checklist](https://dev.to/boxintelecom/how-to-inspect-used-rrubbu-boards-before-buying-a-depot-buyer-checklist-1lla)
+- [Why 90% of Online Birth Chart Apps Drift by 40 Minutes &lpar;True Solar Time &amp; Equation of Time in TypeScript&rpar;](https://dev.to/oba_hertle/why-90-of-online-birth-chart-apps-drift-by-40-minutes-true-solar-time-equation-of-time-in-3lpo)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
