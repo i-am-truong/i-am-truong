@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Connecting Claude, ChatGPT &amp; Cursor to Speaker-Diarized Audio Transcription via Remote Streamable HTTP MCP](https://dev.to/henryzhang/connecting-claude-chatgpt-cursor-to-speaker-diarized-audio-transcription-via-remote-streamable-37if)
-- [Inside Telegram&#39;s 35 MB TinyASR: INT4 Architecture, Local C/Rust Install &amp; Browser WASM](https://dev.to/lxz_indie/inside-telegrams-35-mb-tinyasr-int4-architecture-local-crust-install-browser-wasm-45mb)
-- [caffeinate on Mac: what -d, -i, -s, -t and -w actually do](https://dev.to/ashsoft/caffeinate-on-mac-what-d-i-s-t-and-w-actually-do-53oj)
-- [Private AI Q&amp;A: When should a business run an LLM inside its own boundary?](https://dev.to/bobby_24/private-ai-qa-when-should-a-business-run-an-llm-inside-its-own-boundary-4j55)
-- [Help test Tai 2.0, a programming language with Thai identifiers](https://dev.to/hzselrfpgunx/help-test-tai-20-a-programming-language-with-thai-identifiers-3imb)
+- [If your app needs 12 containers to run locally, it&#39;s broken](https://dev.to/adioof/if-your-app-needs-12-containers-to-run-locally-its-broken-1el9)
+- [Инфраструктура и развёртывание - The Hub 3.2.0](https://dev.to/the-hub/infrastruktura-i-razviortyvaniie-the-hub-320-2m39)
+- [Splitting a METAR weather report without a library](https://dev.to/sookdhewk/splitting-a-metar-weather-report-without-a-library-3a8j)
+- [WhatsApp shared inbox for a whole team: what to check before you pick one](https://dev.to/whats360live/whatsapp-shared-inbox-for-a-whole-team-what-to-check-before-you-pick-one-1j74)
+- [2027 LLM Token Pricing &amp; Prompt Caching Math: Cut AI API Bills 92% with RAG + 2-Tier Routing &lpar;Free Remote MCP&rpar;](https://dev.to/gabriel_nio/2027-llm-token-pricing-prompt-caching-math-cut-ai-api-bills-92-with-rag-2-tier-routing-free-3cne)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
