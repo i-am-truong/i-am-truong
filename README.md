@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [If your app needs 12 containers to run locally, it&#39;s broken](https://dev.to/adioof/if-your-app-needs-12-containers-to-run-locally-its-broken-1el9)
-- [Инфраструктура и развёртывание - The Hub 3.2.0](https://dev.to/the-hub/infrastruktura-i-razviortyvaniie-the-hub-320-2m39)
-- [Splitting a METAR weather report without a library](https://dev.to/sookdhewk/splitting-a-metar-weather-report-without-a-library-3a8j)
-- [WhatsApp shared inbox for a whole team: what to check before you pick one](https://dev.to/whats360live/whatsapp-shared-inbox-for-a-whole-team-what-to-check-before-you-pick-one-1j74)
-- [2027 LLM Token Pricing &amp; Prompt Caching Math: Cut AI API Bills 92% with RAG + 2-Tier Routing &lpar;Free Remote MCP&rpar;](https://dev.to/gabriel_nio/2027-llm-token-pricing-prompt-caching-math-cut-ai-api-bills-92-with-rag-2-tier-routing-free-3cne)
+- [My 2027 Goals: First $100 Online, Ship BriefWise, and Lead Automation Like It Matters](https://dev.to/toby_wang/my-2027-goals-first-100-online-ship-briefwise-and-lead-automation-like-it-matters-5bfg)
+- [Your Resume Has Your Phone Number. Stop Uploading It to Random Sites](https://dev.to/asad_ullah_nasir/your-resume-has-your-phone-number-stop-uploading-it-to-random-sites-45ab)
+- [My 2026 Archive: 39 Contests, 8 Projects, $0 — and Why That&#39;s the Point](https://dev.to/toby_wang/my-2026-archive-39-contests-8-projects-0-and-why-thats-the-point-31o0)
+- [A log the logged process can edit is just a suggestion](https://dev.to/galagent/a-log-the-logged-process-can-edit-is-just-a-suggestion-4nol)
+- [Cafecito 2026 Rewind: A Year in Code, Coffee, and Curiosity](https://dev.to/bertcafecito/cafecito-2026-rewind-a-year-in-code-coffee-and-curiosity-19d1)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
