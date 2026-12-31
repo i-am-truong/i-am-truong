@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Your search box shows results for what I typed two seconds ago](https://dev.to/manjeetahuja/your-search-box-shows-results-for-what-i-typed-two-seconds-ago-3bha)
-- [How many failed runs does it take to blame a Claude Code MCP server or an osFoundry plugin?](https://dev.to/bbt_c84feb0f535/how-many-failed-runs-does-it-take-to-blame-a-claude-code-mcp-server-or-an-osfoundry-plugin-3ace)
-- [[2026-12-31] Security Briefing: PaperCut Vulnerabilities Added to CISA KEV and Critical TOTOLINK Flaw](https://dev.to/jeff_shin/2026-12-31-security-briefing-papercut-vulnerabilities-added-to-cisa-kev-and-critical-totolink-3n3n)
-- [🏆 My 2026 Achievement: My First GitHub PR Got Merged! 🚀](https://dev.to/divyanshudevtalla/my-2026-achievement-my-first-github-pr-got-merged-1e8g)
-- [Book Preview — Oracle Database Performance Tuning Table of Contents](https://dev.to/yuandatabase/book-preview-oracle-database-performance-tuning-table-of-contents-e2a)
+- [Connecting Claude, ChatGPT &amp; Cursor to Speaker-Diarized Audio Transcription via Remote Streamable HTTP MCP](https://dev.to/henryzhang/connecting-claude-chatgpt-cursor-to-speaker-diarized-audio-transcription-via-remote-streamable-37if)
+- [Inside Telegram&#39;s 35 MB TinyASR: INT4 Architecture, Local C/Rust Install &amp; Browser WASM](https://dev.to/lxz_indie/inside-telegrams-35-mb-tinyasr-int4-architecture-local-crust-install-browser-wasm-45mb)
+- [caffeinate on Mac: what -d, -i, -s, -t and -w actually do](https://dev.to/ashsoft/caffeinate-on-mac-what-d-i-s-t-and-w-actually-do-53oj)
+- [Private AI Q&amp;A: When should a business run an LLM inside its own boundary?](https://dev.to/bobby_24/private-ai-qa-when-should-a-business-run-an-llm-inside-its-own-boundary-4j55)
+- [Help test Tai 2.0, a programming language with Thai identifiers](https://dev.to/hzselrfpgunx/help-test-tai-20-a-programming-language-with-thai-identifiers-3imb)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
