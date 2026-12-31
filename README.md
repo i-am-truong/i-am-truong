@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [RAG Pipeline Utils v4.6.1: Wrong Policy Numbers and Failed Resumes](https://dev.to/devildev/rag-pipeline-utils-v461-wrong-policy-numbers-and-failed-resumes-47b8)
-- [How I tested 78 redirects with Python after moving my site](https://dev.to/fedor_sergeev/how-i-tested-78-redirects-with-python-after-moving-my-site-4kdg)
-- [Streaming Home NAS in Your Car Without Port Forwarding](https://dev.to/hakanu_/streaming-home-nas-in-your-car-without-port-forwarding-5c4p)
-- [30 Security &amp; QA Checks Before Shipping Any Vibe-Coded App](https://dev.to/northstarqastudio/30-security-qa-checks-before-shipping-any-vibe-coded-app-36g5)
-- [Qwen Code ships as a multi-model agent with IDE and browser plugins](https://dev.to/parasxagarwal/qwen-code-ships-as-a-multi-model-agent-with-ide-and-browser-plugins-4jf2)
+- [Your search box shows results for what I typed two seconds ago](https://dev.to/manjeetahuja/your-search-box-shows-results-for-what-i-typed-two-seconds-ago-3bha)
+- [How many failed runs does it take to blame a Claude Code MCP server or an osFoundry plugin?](https://dev.to/bbt_c84feb0f535/how-many-failed-runs-does-it-take-to-blame-a-claude-code-mcp-server-or-an-osfoundry-plugin-3ace)
+- [[2026-12-31] Security Briefing: PaperCut Vulnerabilities Added to CISA KEV and Critical TOTOLINK Flaw](https://dev.to/jeff_shin/2026-12-31-security-briefing-papercut-vulnerabilities-added-to-cisa-kev-and-critical-totolink-3n3n)
+- [🏆 My 2026 Achievement: My First GitHub PR Got Merged! 🚀](https://dev.to/divyanshudevtalla/my-2026-achievement-my-first-github-pr-got-merged-1e8g)
+- [Book Preview — Oracle Database Performance Tuning Table of Contents](https://dev.to/yuandatabase/book-preview-oracle-database-performance-tuning-table-of-contents-e2a)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
