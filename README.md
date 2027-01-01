@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Why We Removed Our $0 Checkout Cart &lpar;and What Zero Sales Taught Us&rpar;](https://dev.to/nainshi_srivastav/why-we-removed-our-0-checkout-cart-and-what-zero-sales-taught-us-4cj)
-- [A Technical Checklist for Optimising Amazon Product Listings](https://dev.to/gohndsolutions/a-technical-checklist-for-optimising-amazon-product-listings-321m)
-- [Permission Rules for AI Coding Agents: A Practical Setup](https://dev.to/astralgeek/permission-rules-for-ai-coding-agents-a-practical-setup-4gf3)
-- [“Wait… Did I Really Wish Happy New Year in 7 Ways?”](https://dev.to/pjdeveloper896/wait-did-i-really-wish-happy-new-year-in-7-ways-5d3b)
-- [How to diagnose a vLLM chat completions 400 error](https://dev.to/mtbdorion/how-to-diagnose-a-vllm-chat-completions-400-error-56fc)
+- [A sitemap QA checklist for the week after a site migration](https://dev.to/signalquarry/a-sitemap-qa-checklist-for-the-week-after-a-site-migration-3cj4)
+- [Building Framer-Style Templates with v0 and React](https://dev.to/promptedsite/building-framer-style-templates-with-v0-and-react-4emm)
+- [Claude Code tốn bao nhiêu cho một lần sửa lỗi? Đối chiếu nhật ký API bằng Python](https://dev.to/apizvn/claude-code-ton-bao-nhieu-cho-mot-lan-sua-loi-doi-chieu-nhat-ky-api-bang-python-ehf)
+- [I Asked AI for Pants. Twelve Things Were Wrong](https://dev.to/smolabuilds/i-asked-ai-for-pants-twelve-things-were-wrong-54kj)
+- [What Is Machine Learning?](https://dev.to/nipunaupeksha/what-is-machine-learning-338b)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
