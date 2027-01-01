@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Read-Only SQL MCP Server Design: Query Allowlists, Timeouts, and Row Caps](https://dev.to/zubair933/read-only-sql-mcp-server-design-query-allowlists-timeouts-and-row-caps-2jc8)
-- [The Prompt Engineer Title Will Die. The Skill Will Not](https://dev.to/faraz_farhan_83ed23a154a2/the-prompt-engineer-title-will-die-the-skill-will-not-4gf6)
-- [ResizeObserver Loop Completed With Undelivered Notifications](https://dev.to/try_relia/resizeobserver-loop-completed-with-undelivered-notifications-3dea)
-- [01/01/27 - Intermediate HTML &amp; CSS - Forms - Form Basics &lpar;6&rpar; - Happy New Year](https://dev.to/learner666/010127-intermediate-html-css-forms-form-basics-6-happy-new-year-3njk)
-- [When Manual HTML Minification Still Beats a Full Build Step](https://dev.to/kitsto/when-manual-html-minification-still-beats-a-full-build-step-bdo)
+- [Why We Removed Our $0 Checkout Cart &lpar;and What Zero Sales Taught Us&rpar;](https://dev.to/nainshi_srivastav/why-we-removed-our-0-checkout-cart-and-what-zero-sales-taught-us-4cj)
+- [A Technical Checklist for Optimising Amazon Product Listings](https://dev.to/gohndsolutions/a-technical-checklist-for-optimising-amazon-product-listings-321m)
+- [Permission Rules for AI Coding Agents: A Practical Setup](https://dev.to/astralgeek/permission-rules-for-ai-coding-agents-a-practical-setup-4gf3)
+- [“Wait… Did I Really Wish Happy New Year in 7 Ways?”](https://dev.to/pjdeveloper896/wait-did-i-really-wish-happy-new-year-in-7-ways-5d3b)
+- [How to diagnose a vLLM chat completions 400 error](https://dev.to/mtbdorion/how-to-diagnose-a-vllm-chat-completions-400-error-56fc)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
