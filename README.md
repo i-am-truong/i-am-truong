@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [My 2027 Goals: First $100 Online, Ship BriefWise, and Lead Automation Like It Matters](https://dev.to/toby_wang/my-2027-goals-first-100-online-ship-briefwise-and-lead-automation-like-it-matters-5bfg)
-- [Your Resume Has Your Phone Number. Stop Uploading It to Random Sites](https://dev.to/asad_ullah_nasir/your-resume-has-your-phone-number-stop-uploading-it-to-random-sites-45ab)
-- [My 2026 Archive: 39 Contests, 8 Projects, $0 — and Why That&#39;s the Point](https://dev.to/toby_wang/my-2026-archive-39-contests-8-projects-0-and-why-thats-the-point-31o0)
-- [A log the logged process can edit is just a suggestion](https://dev.to/galagent/a-log-the-logged-process-can-edit-is-just-a-suggestion-4nol)
-- [Cafecito 2026 Rewind: A Year in Code, Coffee, and Curiosity](https://dev.to/bertcafecito/cafecito-2026-rewind-a-year-in-code-coffee-and-curiosity-19d1)
+- [Read-Only SQL MCP Server Design: Query Allowlists, Timeouts, and Row Caps](https://dev.to/zubair933/read-only-sql-mcp-server-design-query-allowlists-timeouts-and-row-caps-2jc8)
+- [The Prompt Engineer Title Will Die. The Skill Will Not](https://dev.to/faraz_farhan_83ed23a154a2/the-prompt-engineer-title-will-die-the-skill-will-not-4gf6)
+- [ResizeObserver Loop Completed With Undelivered Notifications](https://dev.to/try_relia/resizeobserver-loop-completed-with-undelivered-notifications-3dea)
+- [01/01/27 - Intermediate HTML &amp; CSS - Forms - Form Basics &lpar;6&rpar; - Happy New Year](https://dev.to/learner666/010127-intermediate-html-css-forms-form-basics-6-happy-new-year-3njk)
+- [When Manual HTML Minification Still Beats a Full Build Step](https://dev.to/kitsto/when-manual-html-minification-still-beats-a-full-build-step-bdo)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
