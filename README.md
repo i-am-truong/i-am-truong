@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [A sitemap QA checklist for the week after a site migration](https://dev.to/signalquarry/a-sitemap-qa-checklist-for-the-week-after-a-site-migration-3cj4)
-- [Building Framer-Style Templates with v0 and React](https://dev.to/promptedsite/building-framer-style-templates-with-v0-and-react-4emm)
-- [Claude Code tốn bao nhiêu cho một lần sửa lỗi? Đối chiếu nhật ký API bằng Python](https://dev.to/apizvn/claude-code-ton-bao-nhieu-cho-mot-lan-sua-loi-doi-chieu-nhat-ky-api-bang-python-ehf)
-- [I Asked AI for Pants. Twelve Things Were Wrong](https://dev.to/smolabuilds/i-asked-ai-for-pants-twelve-things-were-wrong-54kj)
-- [What Is Machine Learning?](https://dev.to/nipunaupeksha/what-is-machine-learning-338b)
+- [How Do You Make a Music Video for Your Song for Free, Without AI?](https://dev.to/meloband/how-do-you-make-a-music-video-for-your-song-for-free-without-ai-1l9h)
+- [🔑 Someone Searched Hugging Face for Leaked Keys, Then Read the .env Files of 52 Public Spaces](https://dev.to/wildbots/someone-searched-hugging-face-for-leaked-keys-then-read-the-env-files-of-52-public-spaces-434g)
+- [Why Black Rectangles in PDFs Still Leak Hidden Text — And How Client-Side Pixel Flattening Fixes It](https://dev.to/alzzabox/why-black-rectangles-in-pdfs-still-leak-hidden-text-and-how-client-side-pixel-flattening-fixes-it-1jnf)
+- [ReelMCP: recording, diffing, and chaos-testing MCP servers offline](https://dev.to/ductinhkzz/reelmcp-recording-diffing-and-chaos-testing-mcp-servers-offline-3b88)
+- [Masking API Keys, JWTs, and .env Secrets in Browser RAM Before Pasting into ChatGPT/Claude](https://dev.to/alzzabox/masking-api-keys-jwts-and-env-secrets-in-browser-ram-before-pasting-into-chatgptclaude-14a)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
