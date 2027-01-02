@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Before Deleting a Team Group, Audit Model groupIds by Hand](https://dev.to/weblab_5019/before-deleting-a-team-group-audit-model-groupids-by-hand-le7)
-- [Two Inputs, One Empty Field: Testing a Model Editor](https://dev.to/devio_2749/two-inputs-one-empty-field-testing-a-model-editor-56h5)
-- [Pricing a batch photo restorer: why I charge per job, not per photo](https://dev.to/shipshapetools/pricing-a-batch-photo-restorer-why-i-charge-per-job-not-per-photo-333j)
-- [The refusals have a date on them](https://dev.to/vanigamiqcoder/the-refusals-have-a-date-on-them-8m1)
-- [Stop Stashing Your Code Every Time You Switch Branches. Use Git Worktrees Instead.](https://dev.to/syed_anzar/stop-stashing-your-code-every-time-you-switch-branches-use-git-worktrees-instead-269l)
+- [gpt-4o and gpt-4.1 switch off on 14 January: what breaks when you only change the model name](https://dev.to/grokster558/gpt-4o-and-gpt-41-switch-off-on-14-january-what-breaks-when-you-only-change-the-model-name-1967)
+- [How to Make Claude Code Validate Its Own Work](https://dev.to/eivindkjosbakken/how-to-make-claude-code-validate-its-own-work-1ch7)
+- [Why a cache hit still costs the player in our LLM game — metering consumption, not computation](https://dev.to/inkandchoice/why-a-cache-hit-still-costs-the-player-in-our-llm-game-metering-consumption-not-computation-1hjh)
+- [Sending 20,000 texts without getting throttled: pacing, backoff and a ledger](https://dev.to/packetexchangeio/sending-20000-texts-without-getting-throttled-pacing-backoff-and-a-ledger-4fj3)
+- [One Dockerfile, eight stages, three images: multi-stage builds with --target](https://dev.to/rubenerangel/one-dockerfile-eight-stages-three-images-multi-stage-builds-with-target-3kal)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
