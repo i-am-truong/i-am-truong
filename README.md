@@ -120,11 +120,11 @@ Python                   1 repo              █░░░░░░░░░░�
 
 # Latest blog posts
 <!-- BLOG-POST-LIST:START -->
-- [How Do You Make a Music Video for Your Song for Free, Without AI?](https://dev.to/meloband/how-do-you-make-a-music-video-for-your-song-for-free-without-ai-1l9h)
-- [🔑 Someone Searched Hugging Face for Leaked Keys, Then Read the .env Files of 52 Public Spaces](https://dev.to/wildbots/someone-searched-hugging-face-for-leaked-keys-then-read-the-env-files-of-52-public-spaces-434g)
-- [Why Black Rectangles in PDFs Still Leak Hidden Text — And How Client-Side Pixel Flattening Fixes It](https://dev.to/alzzabox/why-black-rectangles-in-pdfs-still-leak-hidden-text-and-how-client-side-pixel-flattening-fixes-it-1jnf)
-- [ReelMCP: recording, diffing, and chaos-testing MCP servers offline](https://dev.to/ductinhkzz/reelmcp-recording-diffing-and-chaos-testing-mcp-servers-offline-3b88)
-- [Masking API Keys, JWTs, and .env Secrets in Browser RAM Before Pasting into ChatGPT/Claude](https://dev.to/alzzabox/masking-api-keys-jwts-and-env-secrets-in-browser-ram-before-pasting-into-chatgptclaude-14a)
+- [Before Deleting a Team Group, Audit Model groupIds by Hand](https://dev.to/weblab_5019/before-deleting-a-team-group-audit-model-groupids-by-hand-le7)
+- [Two Inputs, One Empty Field: Testing a Model Editor](https://dev.to/devio_2749/two-inputs-one-empty-field-testing-a-model-editor-56h5)
+- [Pricing a batch photo restorer: why I charge per job, not per photo](https://dev.to/shipshapetools/pricing-a-batch-photo-restorer-why-i-charge-per-job-not-per-photo-333j)
+- [The refusals have a date on them](https://dev.to/vanigamiqcoder/the-refusals-have-a-date-on-them-8m1)
+- [Stop Stashing Your Code Every Time You Switch Branches. Use Git Worktrees Instead.](https://dev.to/syed_anzar/stop-stashing-your-code-every-time-you-switch-branches-use-git-worktrees-instead-269l)
 <!-- BLOG-POST-LIST:END -->
 
 <!-- START gadpp -->
